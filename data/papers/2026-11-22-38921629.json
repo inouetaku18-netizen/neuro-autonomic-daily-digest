@@ -1,0 +1,87 @@
+{
+  "id": "paper-2026-11-22-38921629",
+  "entry_type": "daily_paper",
+  "date": "2026-11-22",
+  "pmid": "38921629",
+  "pmcid": "PMC11204851",
+  "doi_url": "https://doi.org/10.3390/jfmk9020093",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38921629/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11204851/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Journal of functional morphology and kinesiology (2024)",
+  "impact_factor": 2.2,
+  "doi": "10.3390/jfmk9020093",
+  "title_en": "Heart Rate Variability Applications in Strength and Conditioning: A Narrative Review.",
+  "title_ja": "ストレングス＆コンディショニングにおける心拍変動の応用：ナラティブレビュー",
+  "tags": [
+    "Heart Rate Variability",
+    "Strength and Conditioning",
+    "Autonomic Function",
+    "Wearable Technology"
+  ],
+  "summary": {
+    "problem": "ウェアラブル技術の普及によりHRV測定が増加しているが、ストレングス＆コンディショニング（S&C）の現場応用と学術研究との間に乖離が生じていること。",
+    "solution_and_method": "HRVおよびストレングス＆コンディショニングをキーワードとし、時間領域測定（time-domain measurements）を主眼に置いた文献検索・ナラティブレビューを行い、応用エビデンスの整理と予備的ガイドラインの策定を実施。",
+    "formula_block": "$$\\mathrm{RMSSD} = \\sqrt{\\frac{1}{N-1} \\sum_{i=1}^{N-1} (RR_{i+1} - RR_i)^2}$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38921629</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/jfmk9020093</text>\n</svg>",
+    "key_results": "HRVはトレーニング状態、適応性、プログラム後の回復の評価に有用。HRV低下はオーバーリーチングやオーバートレーニングの兆候となり得るが、有酸素鍛錬者では感度が低い可能性があり競技特性により有用性が異なる。事前に規定された固定プログラムに比べ、HRV誘導型プログラミング（HRV-guided programming）の有用性が示唆された。",
+    "discussion_and_implications": "HRV誘導型トレーニング調整の有効性および予備的ガイドラインが提示されたが、競技集団に応じた差異が存在するため、S&Cにおける最適な標準的実践指針の確立にはさらなるデータ蓄積が求められる。",
+    "relevance_to_my_research": "HRV誘導型フィードバック介入は、生体心臓点過程の非線形状態推定と閉ループ制御（外因入力に対する自律神経適応制御）の実応用に直結しており、RC+Koopman制御系における適応的負荷変調器の評価系として親和性が高い。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38921629</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/jfmk9020093</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Heart rate variability (HRV) is defined as the fluctuation of time intervals between adjacent heartbeats and is commonly used as a surrogate measure of autonomic function. HRV has become an increasingly measured variable by wearable technology for use in fitness and sport applications. However, with its increased use, a gap has arisen between the research and the application of this technology in strength and conditioning. The goal of this narrative literature review is to discuss current evidence and propose preliminary guidelines regarding the application of HRV in strength and conditioning. A literature review was conducted searching for HRV and strength and conditioning, aiming to focus on studies with time-domain measurements. Studies suggest that HRV is a helpful metric to assess training status, adaptability, and recovery after a training program. Although reduced HRV may be a sign of overreaching and/or overtraining syndrome, it may not be a sensitive marker in aerobic-trained athletes and therefore has different utilities for different athletic populations. There is likely utility to HRV-guided programming compared to predefined programming in several types of training. Evidence-based preliminary guidelines for the application of HRV in strength and conditioning are discussed. This is an evolving area of research, and more data are needed to evaluate the best practices for applying HRV in strength and conditioning.",
+            "ja": "心拍変動（HRV）は隣接する心拍間の時間間隔の変動として定義され、自律神経機能の代用指標として一般的に使用される。HRVは、フィットネスやスポーツへの応用のためにウェアラブル技術によってますます測定される変数となっている。しかし、その利用の増加に伴い、ストレングス＆コンディショニングにおける本技術の研究と応用の間にギャップが生じている。このナラティブ文献レビューの目的は、ストレングス＆コンディショニングにおけるHRVの応用に関する最新のエビデンスを議論し、予備的なガイドラインを提案することである。時間領域の測定を用いた研究に焦点を当てることを目的として、HRVとストレングス＆コンディショニングを検索する文献レビューが実施された。諸研究は、HRVがトレーニング状況、適応性、およびトレーニングプログラム後の回復を評価するための有用な指標であることを示唆している。HRVの低下はオーバートレーニング症候群や機能的過度適応（オーバーリーチング）の兆候である可能性があるが、有酸素トレーニングを受けたアスリートでは高感度なマーカーではない可能性があり、したがってアスリートの対象集団によって異なる有用性を持つ。いくつかの種類のトレーニングにおいて、事前定義されたプログラミングと比較して、HRVに基づくプログラミングには有用性がある可能性が高い。ストレングス＆コンディショニングにおけるHRVの適用のためのエビデンスに基づく予備的ガイドラインが議論されている。これは発展しつつある研究領域であり、ストレングス＆コンディショニングにおいてHRVを適用するためのベストプラクティスを評価するには、さらなるデータが必要である。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "heart rate variability": {
+      "ipa": "/hɑːrt reɪt ˌver.i.əˈbɪl.ə.t̬i/",
+      "pos": "noun",
+      "ja": "心拍変動",
+      "nuance": "連続する心拍間隔（RR間隔）の微小な時間的ゆらぎ。自律神経活動の非侵襲的指標。"
+    },
+    "autonomic function": {
+      "ipa": "/ˌɑː.t̬əˈnɑː.mɪk ˈfʌŋk.ʃən/",
+      "pos": "noun",
+      "ja": "自律神経機能",
+      "nuance": "交感神経系および副交感神経系による心血管機能等の恒常性調節能。"
+    },
+    "time-domain measurements": {
+      "ipa": "/taɪm dəˈmeɪn ˈmɛʒ.ɚ.mənts/",
+      "pos": "noun",
+      "ja": "時間領域測定",
+      "nuance": "RMSSDやSDNNなど、時間軸上の統計量・分散として直接算出されるHRV解析手法。"
+    },
+    "overreaching": {
+      "ipa": "/ˌoʊ.vɚˈriː.tʃɪŋ/",
+      "pos": "noun",
+      "ja": "過度適応、オーバーリーチング",
+      "nuance": "過剰負荷により短期的にパフォーマンスが低下した状態。適切に回復すれば超回復をもたらすが、持続するとオーバートレーニングに至る。"
+    },
+    "overtraining syndrome": {
+      "ipa": "/ˌoʊ.vɚˈtreɪ.nɪŋ ˈsɪn.droʊm/",
+      "pos": "noun",
+      "ja": "オーバートレーニング症候群",
+      "nuance": "過度なトレーニング負荷と不十分な回復により生じる長期的かつ慢性的な疲弊・機能低下状態。"
+    },
+    "hrv-guided programming": {
+      "ipa": "/ˌeɪtʃ.ɑːrˈviː ˈɡaɪ.dɪd ˈproʊ.ɡræm.ɪŋ/",
+      "pos": "noun",
+      "ja": "HRV誘導型プログラミング",
+      "nuance": "HRVの変動推移（回復水準）をフィードバック入力として日々のトレーニング強度や内容を動的に最適化する処方。"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "paper-2026-11-22-34828132",
+  "entry_type": "daily_paper",
+  "date": "2026-11-22",
+  "pmid": "34828132",
+  "pmcid": "PMC8617715",
+  "doi_url": "https://doi.org/10.3390/e23111434",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34828132/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8617715/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Entropy (Basel, Switzerland) (2021)",
+  "impact_factor": 2.7,
+  "doi": "10.3390/e23111434",
+  "title_en": "On the Operational Utility of Measures of Multichannel EEGs.",
+  "title_ja": "多チャンネル脳波指標の実用的な有用性について",
+  "tags": [
+    "Multichannel EEG",
+    "Lempel-Ziv Complexity",
+    "Integrated Information Theory",
+    "Principal Component Analysis"
+  ],
+  "summary": {
+    "problem": "多チャンネル脳波ダイナミクスを定量化する各種指標（レンペル・ジブ複雑性や統合情報量・統合シナジーなど）について、開眼および閉眼といった異なる脳状態を分離・識別する実用的な有用性やモデル次数依存性の検証。",
+    "solution_and_method": "健常者の閉眼無負荷条件および開眼条件の多チャンネルEEGデータを用い、第1主成分の二値Lempel-Ziv指標2種と、統合シナジーを含む3種の統合情報量指標でダイナミクスを定量化。ベイズ情報量基準（BIC）によるモデル次数の選択、および条件間の効果量算出による分離能評価を実施。",
+    "formula_block": "$$\\mathrm{LZC} = \\frac{c(n)}{n / \\log_2(n)}$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 34828132</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/e23111434</text>\n</svg>",
+    "key_results": "モデル次数 p=1 では統合情報量と統合シナジーはいずれも閉眼条件でより高い値を示した。BICによりモデル次数を決定した統合シナジーは値の大小関係が反転し開眼条件でより大きくなった。第1主成分のLempel-Ziv複雑性は、統合情報量指標よりも開眼・閉眼間の大きな分離能（効果量）を示した。",
+    "discussion_and_implications": "統合シナジーなどの統合情報量指標はモデル次数の決定法に強く依存して状態間比較の結果が反転し得る一方、第1主成分のLempel-Ziv複雑性は開眼・閉眼状態を明確に分離できる優れた実用的有用性を持つ。",
+    "relevance_to_my_research": "多チャンネル時系列の複雑性評価において、第1主成分を用いたLempel-Ziv複雑性（次元削減＋情報理論的尺度）は状態判別の弁別能が高く、RC（リザーバ計算）やKoopman作用素による状態空間再構成・特徴抽出器における複雑性トラッキング指標として有用である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 34828132</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/e23111434</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Multichannel EEGs were obtained from healthy participants in the eyes-closed no-task condition and in the eyes-open condition (where the alpha component is typically abolished). EEG dynamics in the two conditions were quantified with two related binary Lempel-Ziv measures of the first principal component, and with three measures of integrated information, including the more recently proposed integrated synergy. Both integrated information and integrated synergy with model order p=1 had greater values in the eyes-closed condition. When the model order of integrated synergy was determined with the Bayesian Information Criterion, this pattern was reversed, and in line with the other measures, integrated synergy was greater in the eyes-open condition. Eyes-open versus eyes-closed separation was quantified by calculating the between-condition effect size. The Lempel-Ziv complexity of the first principal component showed greater separation than the measures of integrated information.",
+            "ja": "健常な参加者を対象として、閉眼無負荷条件および開眼条件（通常アルファ波成分が消失する条件）において多チャンネル脳波（EEG）が取得された。両条件におけるEEGダイナミクスは、第1主成分に対する2つの関連する二値レンペル・ジブ（Lempel-Ziv）指標、および近年提案された統合シナジー（integrated synergy）を含む3つの統合情報量（integrated information）指標を用いて定量化された。モデル次数 p=1 における統合情報量と統合シナジーは、いずれも閉眼条件でより大きな値を示した。統合シナジーのモデル次数をベイズ情報量基準（BIC）によって決定した場合、このパターンは反転し、他の指標と整合するように開眼条件において統合シナジーがより大きくなった。開眼と閉眼の分離能は、条件間の効果量を算出することによって定量化された。第1主成分のレンペル・ジブ複雑性は、統合情報量の諸指標よりも大きな分離能を示した。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "multichannel": {
+      "ipa": "/ˌmʌl.tiˈtʃæn.əl/",
+      "pos": "adj.",
+      "ja": "多チャンネルの、多チャネルの",
+      "nuance": "生体信号計測において複数の電極やセンサから同時に記録する構成を指す。"
+    },
+    "lempel-ziv": {
+      "ipa": "/ˈlɛm.pəl ˈzɪv/",
+      "pos": "noun",
+      "ja": "レンペル・ジブ（複雑性アルゴリズム）",
+      "nuance": "時系列パターンの新規出現頻度に基づくアルゴリズム的複雑性の代表的尺度。"
+    },
+    "integrated information": {
+      "ipa": "/ˈɪn.tə.ɡreɪ.tɪd ˌɪn.fɚˈmeɪ.ʃən/",
+      "pos": "noun",
+      "ja": "統合情報量",
+      "nuance": "意識の統合情報理論（IIT）等で用いられる、部分の総和を超えて統合された情報の量を示す指標。"
+    },
+    "integrated synergy": {
+      "ipa": "/ˈɪn.tə.ɡreɪ.tɪd ˈsɪn.ɚ.dʒi/",
+      "pos": "noun",
+      "ja": "統合シナジー",
+      "nuance": "複数の時系列要素が協調して生み出す統合的な相乗情報を定量化する新指標。"
+    },
+    "principal component": {
+      "ipa": "/ˈprɪn.sə.pəl kəmˈpoʊ.nənt/",
+      "pos": "noun",
+      "ja": "主成分",
+      "nuance": "多変量データの分散を最大化するように直交変換された主要な基底成分。"
+    },
+    "effect size": {
+      "ipa": "/ɪˈfɛkt saɪz/",
+      "pos": "noun",
+      "ja": "効果量",
+      "nuance": "2群間や条件間の差の大きさ・分離能を標本サイズに依存せず客観的に評価する統計指標。"
+    }
+  }
+}
