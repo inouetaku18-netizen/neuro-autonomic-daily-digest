@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-23-35637543",
+  "entry_type": "daily_paper",
+  "date": "2026-11-23",
+  "pmid": "35637543",
+  "pmcid": "PMC9150383",
+  "doi_url": "https://doi.org/10.1186/s42234-022-00091-1",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35637543/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9150383/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Bioelectronic medicine (2022)",
+  "impact_factor": 4.5,
+  "doi": "10.1186/s42234-022-00091-1",
+  "title_en": "Strategies for precision vagus neuromodulation.",
+  "title_ja": "精密迷走神経ニューロモデュレーションのための戦略",
+  "tags": [
+    "迷走神経刺激",
+    "生体電子医学",
+    "精密医療",
+    "神経インターフェース"
+  ],
+  "summary": {
+    "problem": "従来の迷走神経刺激が、解剖学的個体差や非標的器官への刺激による副作用（オフターゲット効果）を生じさせること。",
+    "solution_and_method": "神経繊維・束・枝および標的器官レベルでの解剖生理学的知見に基づき、束選択的刺激、枝選択的刺激、末端器官超音波刺激などの精密技術と適用疾患標的を体系的に考察した。",
+    "formula_block": "$$ I_{th} = \\frac{K}{d^c \\cdot \\cos(\\theta)} $$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35637543</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1186/s42234-022-00091-1</text>\n</svg>",
+    "key_results": "解剖構造に応じた刺激選択性（束・枝・超音波）を明確化し、神経・心血管・消化器疾患での標的特異的ニューロモデュレーションの設計指針を包括的に整理した。",
+    "discussion_and_implications": "個人差や解剖学的構造に対応する精密迷走神経モデュレーションは、副作用を減らし治療効果を極大化する次世代の安全なバイオエレクトロニック治療の標準となる。",
+    "relevance_to_my_research": "選択的な迷走神経刺激戦略は、心臓・脳など特定器官の自律神経入力を個別に非線形制御・閉ループ制御する際のアクチュエータ設計として基盤となる知見である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35637543</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1186/s42234-022-00091-1</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The vagus nerve is involved in the autonomic regulation of physiological homeostasis, through vast innervation of cervical, thoracic and abdominal visceral organs. Stimulation of the vagus with bioelectronic devices represents a therapeutic opportunity for several disorders implicating the autonomic nervous system and affecting different organs. During clinical translation, vagus stimulation therapies may benefit from a precision medicine approach, in which stimulation accommodates individual variability due to nerve anatomy, nerve-electrode interface or disease state and aims at eliciting therapeutic effects in targeted organs, while minimally affecting non-targeted organs. In this review, we discuss the anatomical and physiological basis for precision neuromodulation of the vagus at the level of nerve fibers, fascicles, branches and innervated organs. We then discuss different strategies for precision vagus neuromodulation, including fascicle- or fiber-selective cervical vagus nerve stimulation, stimulation of vagal branches near the end-organs, and ultrasound stimulation of vagus terminals at the end-organs themselves. Finally, we summarize targets for vagus neuromodulation in neurological, cardiovascular and gastrointestinal disorders and suggest potential precision neuromodulation strategies that could form the basis for effective and safe therapies.",
+            "ja": "迷走神経は、頸部、胸部、腹部の内臓器官への広範な神経支配を通じて、生理的ホメオスタシスの自律神経調節に関与している。バイオエレクトロニックデバイスによる迷走神経の刺激は、自律神経系が関与し異なる器官に影響を及ぼすいくつかの障害に対する治療機会を意味する。臨床翻訳の間、迷走神経刺激療法は精密医療アプローチから利益を得る可能性があり、そこでは刺激が神経解剖学、神経・電極インターフェース、または疾患状態による個体間変異に対応し、非標的器官への影響を最小限に抑えつつ標的器官において治療効果を引き出すことを目指す。本レビューでは、神経繊維、神経束、分岐、および神経支配器官のレベルでの迷走神経の精密ニューロモデュレーションのための解剖学的および生理学的基礎について議論する。次に、神経束または神経繊維選択的な頸部迷走神経刺激、終末器官近傍での迷走神経枝の刺激、および終末器官自体における迷走神経末端の超音波刺激を含む、精密迷走神経ニューロモデュレーションのための異なる戦略について議論する。最後に、神経疾患、心血管疾患、消化器疾患における迷走神経ニューロモデュレーションの標的を要約し、有効で安全な治療の基礎となり得る潜在的な精密ニューロモデュレーション戦略を提案する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "precision neuromodulation": {
+      "ipa": "/prɪˈsɪʒn ˌnʊroʊˌmɑːdʒuˈleɪʃn/",
+      "pos": "noun",
+      "ja": "精密ニューロモデュレーション",
+      "nuance": "特定神経束や標的器官を選択的に刺激し、オフターゲット効果を回避する個別化神経調律。"
+    },
+    "fascicle": {
+      "ipa": "/ˈfæsɪkl/",
+      "pos": "noun",
+      "ja": "神経束",
+      "nuance": "末梢神経内で複数の神経繊維が周膜に包まれて形成される束状構造。"
+    },
+    "visceral organs": {
+      "ipa": "/ˈvɪsərəl ˈɔːrɡənz/",
+      "pos": "noun",
+      "ja": "内臓器官",
+      "nuance": "胸腔・腹腔内に位置し自律神経系により支配される器官群。"
+    },
+    "bioelectronic medicine": {
+      "ipa": "/ˌbaɪoʊɪˌlekˈtrɑːnɪk ˈmedsn/",
+      "pos": "noun",
+      "ja": "生体電子医学",
+      "nuance": "電子デバイスを用いて神経シグナルを直接制御・治療する先進的医療分野。"
+    },
+    "off-target effects": {
+      "ipa": "/ɔːf ˈtɑːrɡɪt ɪˈfekts/",
+      "pos": "noun",
+      "ja": "非標的効果・副作用",
+      "nuance": "刺激が目的以外の神経・器官に影響を及ぼして生じる望ましくない反応。"
+    }
+  }
+}

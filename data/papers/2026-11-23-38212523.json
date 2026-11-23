@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-23-38212523",
+  "entry_type": "daily_paper",
+  "date": "2026-11-23",
+  "pmid": "38212523",
+  "pmcid": "PMC11742260",
+  "doi_url": "https://doi.org/10.1038/s41565-023-01576-z",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38212523/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11742260/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Nature nanotechnology (2024)",
+  "impact_factor": 38.1,
+  "doi": "10.1038/s41565-023-01576-z",
+  "title_en": "High-density transparent graphene arrays for predicting cellular calcium activity at depth from surface potential recordings.",
+  "title_ja": "表面電位記録から深部における細胞カルシウム活動を予測するための高密度透明グラフェンアレイ",
+  "tags": [
+    "グラフェン電極",
+    "カルシウムイメージング",
+    "視覚野",
+    "デコーディング"
+  ],
+  "summary": {
+    "problem": "電極寸法を単一細胞サイズまで縮小し、高密度化によって広範囲・高空間分解能で非線形神経ダイナミクスを記録することが課題であった。",
+    "solution_and_method": "白金ナノ粒子処理と層間ドープ2層グラフェンを用いた256チャネル透明グラフェンアレイ（径20 µm）を開発。マウス視覚野皮質電位記録と2光子カルシウムイメージングの同時計測を行い、次元削減およびニューラルネットワークで解析した。",
+    "formula_block": "$$ C_q = \\frac{e^2}{\\hbar v_F \\sqrt{\\pi}} \\sqrt{n} $$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38212523</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41565-023-01576-z</text>\n</svg>",
+    "key_results": "視覚誘起応答はMUA帯域で高局所化しており、MUAパワーはカルシウム活動と相関していた。表面電位から単一細胞および平均カルシウム活動の解読に成功した。",
+    "discussion_and_implications": "高密度透明グラフェンアレイは脳表面の電位変化から深部の微細な細胞活動を予測・復元可能であり、マルチモーダル神経計測に大きく貢献する。",
+    "relevance_to_my_research": "高密度表面電位から深部活動を予測する写像関係は、リザーバコンピューティング（RC）の入力設計やKoopman空間での神経状態空間の再構成に応用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38212523</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41565-023-01576-z</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Optically transparent neural microelectrodes have facilitated simultaneous electrophysiological recordings from the brain surface with the optical imaging and stimulation of neural activity. A remaining challenge is to scale down the electrode dimensions to the single-cell size and increase the density to record neural activity with high spatial resolution across large areas to capture nonlinear neural dynamics. Here we developed transparent graphene microelectrodes with ultrasmall openings and a large, transparent recording area without any gold extensions in the field of view with high-density microelectrode arrays up to 256 channels. We used platinum nanoparticles to overcome the quantum capacitance limit of graphene and to scale down the microelectrode diameter to 20 µm. An interlayer-doped double-layer graphene was introduced to prevent open-circuit failures. We conducted multimodal experiments, combining the recordings of cortical potentials of microelectrode arrays with two-photon calcium imaging of the mouse visual cortex. Our results revealed that visually evoked responses are spatially localized for high-frequency bands, particularly for the multiunit activity band. The multiunit activity power was found to be correlated with cellular calcium activity. Leveraging this, we employed dimensionality reduction techniques and neural networks to demonstrate that single-cell and average calcium activities can be decoded from surface potentials recorded by high-density transparent graphene arrays.",
+            "ja": "光学的に透明な神経マイクロ電極は、脳表面からの電気生理学的記録と神経活動の光学イメージングおよび刺激の同時実行を可能にしてきた。残された課題は、電極寸法を単一細胞サイズに縮小し、密度を高めて広範な領域にわたり高い空間分解能で神経活動を記録し、非線形神経ダイナミクスを捉えることである。本研究では、超小型開口部と視野内に金延長部を持たない大面積の透明記録領域を備えた、最大256チャンネルの高密度グラフェンマイクロ電極アレイを開発した。白金ナノ粒子を用いてグラフェンの量子容量限界を克服し、マイクロ電極の直径を20 µmに縮小した。オープンサーキット故障を防ぐため、層間ドープ2層グラフェンを導入した。マイクロ電極アレイの皮質電位記録とマウス視覚野の2光子カルシウムイメージングを結合したマルチモーダル実験を実施した。我々の結果は、視覚誘起応答が高周波数帯域、特にマルチユニット活動帯域において空間的に局所化していることを明らかにした。マルチユニット活動パワーは細胞カルシウム活動と相関していることが見出された。これを利用し、次元削減技術とニューラルネットワークを用いて、高密度透明グラフェンアレイにより記録された表面電位から、単一細胞および平均のカルシウム活動をデコードできることを示した。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "optically transparent": {
+      "ipa": "/ˈɑːptɪkli trænsˈpærənt/",
+      "pos": "adj",
+      "ja": "光学的に透明な",
+      "nuance": "顕微鏡観察と電気計測の同時実施を可能にする物性を表す。"
+    },
+    "quantum capacitance": {
+      "ipa": "/ˈkwɑːntəm kəˈpæsɪtəns/",
+      "pos": "noun",
+      "ja": "量子容量",
+      "nuance": "グラフェン等の低次元材料において電極小型化のボトルネックとなる物理的限界。"
+    },
+    "multiunit activity": {
+      "ipa": "/ˈmʌltiˈjuːnɪt ækˈtɪvəti/",
+      "pos": "noun",
+      "ja": "マルチユニット活動 (MUA)",
+      "nuance": "複数神経元のスパイク活動の局所的アンサンブルを高周波数帯域で捉えた信号。"
+    },
+    "dimensionality reduction": {
+      "ipa": "/daɪˌmenʃəˈnæləti rɪˈdʌkʃən/",
+      "pos": "noun",
+      "ja": "次元削減",
+      "nuance": "多チャネル記録データから本質的な状態変数を抽出する機械学習手技。"
+    },
+    "decoding": {
+      "ipa": "/diːˈkoʊdɪŋ/",
+      "pos": "noun",
+      "ja": "デコーディング・解読",
+      "nuance": "脳電位等の測定信号から細胞レベルの活動情報を計算手法で復元すること。"
+    }
+  }
+}

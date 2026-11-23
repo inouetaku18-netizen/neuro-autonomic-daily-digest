@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-23-38478452",
+  "entry_type": "daily_paper",
+  "date": "2026-11-23",
+  "pmid": "38478452",
+  "pmcid": "PMC11330696",
+  "doi_url": "https://doi.org/10.1109/TMI.2024.3377094",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38478452/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11330696/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "IEEE transactions on medical imaging (2024)",
+  "impact_factor": 10.6,
+  "doi": "10.1109/TMI.2024.3377094",
+  "title_en": "Hybrid Neural State-Space Modeling for Supervised and Unsupervised Electrocardiographic Imaging.",
+  "title_ja": "監視ありおよび無監視の心電図イメージングのためのハイブリッドニューラル状態空間モデリング",
+  "tags": [
+    "状態空間モデル",
+    "心電図イメージング",
+    "ベイズフィルタリング",
+    "逆問題"
+  ],
+  "summary": {
+    "problem": "従来の状態空間モデルは物理モデルの不確実性に弱く、一方で深層学習モデルは解釈性に欠け膨大な教示データを必要とする点。",
+    "solution_and_method": "物理順方向演算子による監視とニューラル状態遷移モデルおよびベイズフィルタリングを融合したハイブリッドSSMを開発。体表面電位から心表面電位を逆再構成した。",
+    "formula_block": "$$ x_k = f_n(x_{k-1}) + w_k, \\quad y_k = H x_k + v_k $$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38478452</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1109/TMI.2024.3377094</text>\n</svg>",
+    "key_results": "教師なし環境（イン・シリコ／イン・ビボ）で従来固定SSMより再構成精度が向上。シミュレーションを用いた混合学習により、異質データでの心室励起起点局所化で既存手法に対し40.6〜45.6%の精度向上を達成した。",
+    "discussion_and_implications": "物理的拘束条件とニューラル状態空間を融合することで、データ効率と解釈性を両立した心電イメージング逆問題の新たな解法を確立した。",
+    "relevance_to_my_research": "状態空間モデルへのニューラル遷移とベイズフィルタリングの導入は、非線形心拍変動ダイナミクスのKoopmanモデルやリザーバコンピューティングによる心臓電気生理状態の推定に応用可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38478452</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1109/TMI.2024.3377094</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "State-space modeling (SSM) provides a general framework for many image reconstruction tasks. Error in a priori physiological knowledge of the imaging physics, can bring incorrectness to solutions. Modern deep-learning approaches show great promise but lack interpretability and rely on large amounts of labeled data. In this paper, we present a novel hybrid SSM framework for electrocardiographic imaging (ECGI) to leverage the advantage of state-space formulations in data-driven learning. We first leverage the physics-based forward operator to supervise the learning. We then introduce neural modeling of the transition function and the associated Bayesian filtering strategy. We applied the hybrid SSM framework to reconstruct electrical activity on the heart surface from body-surface potentials. In unsupervised settings of both in-silico and in-vivo data without cardiac electrical activity as the ground truth to supervise the learning, we demonstrated improved ECGI performances of the hybrid SSM framework trained from a small number of ECG observations in comparison to the fixed SSM. We further demonstrated that, when in-silico simulation data becomes available, mixed supervised and unsupervised training of the hybrid SSM achieved a further 40.6% and 45.6% improvements, respectively, in comparison to traditional ECGI baselines and supervised data-driven ECGI baselines for localizing the origin of ventricular activations in real data.",
+            "ja": "状態空間モデリング（SSM）は、多くの画像再構成タスクのための一般化された物理枠組みを提供する。物理的撮像の事前生理学的知識の誤差は、解に不正確さをもたらす可能性がある。現代の深層学習アプローチは大きな有望性を示すが、解釈可能性を欠き、大量のラベル付きデータに依存する。本論文では、データ駆動型学習において状態空間定式化の利点を活かすため、心電図イメージング（ECGI）のための新しいハイブリッドSSMフレームワークを提示する。我々はまず、学習を監視するために物理ベースの順方向演算子を活用する。次に、遷移関数のニューラルモデリングと関連するベイズフィルタリング戦略を導入する。我々は、体表面電位から心臓表面上の電気活動を再構成するためにハイブリッドSSMフレームワークを適用した。学習を監視するためのグラウンドトゥルースとしての心臓電気活動を持たないイン・シリコおよびイン・ビボデータの教師なし設定において、固定SSMと比較して少数のECG観察から訓練されたハイブリッドSSMフレームワークの改善されたECGI性能を実証した。さらに、イン・シリコシミュレーションデータが利用可能になった場合、ハイブリッドSSMの混合教師あり・教師なし訓練により、実データにおける心室興奮起点の局所化において、従来のECGIベースラインおよび教師ありデータ駆動型ECGIベースラインと比較して、それぞれ40.6%および45.6%の更なる改善が達成されることを実証した。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "state-space modeling": {
+      "ipa": "/steɪt speɪs ˈmɑːdəlɪŋ/",
+      "pos": "noun",
+      "ja": "状態空間モデリング (SSM)",
+      "nuance": "内部状態と観測値の関係を動的に定式化するシステム論的アプローチ。"
+    },
+    "electrocardiographic imaging": {
+      "ipa": "/ɪˌlektroʊˌkɑːrdioʊˈɡræfɪk ˈɪmɪdʒɪŋ/",
+      "pos": "noun",
+      "ja": "心電図イメージング (ECGI)",
+      "nuance": "体表面電位から心電位逆問題を解き心臓表面電位分布を画像化する技術。"
+    },
+    "forward operator": {
+      "ipa": "/ˈfɔːrwərd ˈɑːpəreɪtər/",
+      "pos": "noun",
+      "ja": "順方向演算子",
+      "nuance": "心臓表面電位から体表面電位への物理的伝播を記述する行列・演算。"
+    },
+    "bayesian filtering": {
+      "ipa": "/ˈbeɪziən ˈfɪltərɪŋ/",
+      "pos": "noun",
+      "ja": "ベイズフィルタリング",
+      "nuance": "観測が得られるたびに状態の確率分布を遂次更新する推定アルゴリズム。"
+    },
+    "unsupervised settings": {
+      "ipa": "/ˌʌnˈsuːpərvaɪzd ˈsetɪŋz/",
+      "pos": "noun",
+      "ja": "教師なし設定",
+      "nuance": "真値（グラウンドトゥルース）ラベルが存在しない条件下での学習環境。"
+    }
+  }
+}

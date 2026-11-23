@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-23-41353184",
+  "entry_type": "daily_paper",
+  "date": "2026-11-23",
+  "pmid": "41353184",
+  "pmcid": "PMC12689627",
+  "doi_url": "https://doi.org/10.1038/s41398-025-03780-y",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41353184/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12689627/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Translational psychiatry (2025)",
+  "impact_factor": 6.8,
+  "doi": "10.1038/s41398-025-03780-y",
+  "title_en": "The heart knows best: baseline heart rate variability as guide to transcutaneous auricular vagus nerve stimulation in depression.",
+  "title_ja": "心臓が最もよく知っている：うつ病における経皮耳介迷走神経刺激のガイドとしてのベースライン心拍変動",
+  "tags": [
+    "迷走神経刺激",
+    "大うつ病性障害",
+    "RMSSD",
+    "自律神経バランス"
+  ],
+  "summary": {
+    "problem": "大うつ病性障害におけるtaVNS治療効果が、疾病の診断基準のみに基づく評価では一貫した応答を示さないこと。",
+    "solution_and_method": "110名を対象とした単盲検RCTクロスオーバー試験を実施。ベースラインのRMSSD（迷走神経活動指標）により高低に層別化し、急性ストレス下での心臓・感情・炎症反応をtaVNS群とシャム群で比較した。",
+    "formula_block": "$$ RMSSD = \\sqrt{\\frac{1}{N-1} \\sum_{i=1}^{N-1} (RR_{i+1} - RR_i)^2} $$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 41353184</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41398-025-03780-y</text>\n</svg>",
+    "key_results": "MDD群と健常群の比較では効果差なし。一方、RMSSD層別化解析では、低RMSSD群でtaVNSが心臓応答を回復し炎症を抑制したのに対し、高RMSSD群では逆に心拍数・TNF-αが増加し迷走神経性HRVが低下した。",
+    "discussion_and_implications": "ベースラインのRMSSD指標を用いた生物学的層別化が迷走神経刺激の反応性を正逆に分岐させる予測因子となり、プレシジョン・ニューロモデュレーションの必要性を強調する。",
+    "relevance_to_my_research": "迷走神経刺激（taVNS）に対する生理的応答が初期自律神経状態（RMSSD）に依存して双方向に変化する現象は、脳心臓点過程モデルにおけるフィードバック制御機構やKoopman状態依存制御の構築に極めて重要な視点を与える。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 41353184</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41398-025-03780-y</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Major Depressive Disorder can be conceptualized as a chronic stress condition associated with autonomic dysregulation, including blunted heart rate reactivity, elevated basal cortisol levels and higher low-grade peripheral inflammation, pointing to an autonomic imbalance with relative sympathetic overactivation and parasympathetic attenuation. Transcutaneous vagus nerve stimulation (taVNS) offers a non-invasive method to stimulate the vagus nerve, as key component of the parasympathetic system, to restore autonomic balance. Here, we examined whether emotional (i.e., positive and negative emotions), cardiac (i.e., heart rate and heart rate variability (HRV)), and inflammatory (i.e., TNF- α, IL-6) reactivity to stress are differentially influenced by taVNS in participants with MDD and controls. Additionally, we performed a post-hoc analysis with participants stratified by baseline RMSSD, as a proxy for vagus nerve activity, to evaluate the utility of biological stratification beyond diagnostic criteria. To assess the effect of chronic stress we conducted a single-blinded, cross-over, randomized controlled trial with 110 participants (51 controls and 59 MDD participants). For the analysis stratified by RMSSD group, we grouped participants into low (n = 54) vs. high (n = 55) RMSSD groups, regardless of diagnosis. All participants were subjected to an acute stress paradigm, both with taVNS and sham stimulation on two separate days, in a counter-balanced order. There was no difference in any of the outcomes regarding the effect of taVNS in participants with MDD and controls. Analyses split by RMSSD group, however, showed that for those with low RMSSD, taVNS restored the blunted cardiac stress response and numerically decreased TNF-α levels. Unexpectedly, in participants with high RMSSD, the opposite pattern was observed: heart rate and TNF-α were significantly increased, and vagally mediated heart rate variability was significantly decreased under taVNS compared to sham stimulation. Analyses using RMSSD as continuous predictor yielded similar results. Our findings suggest that RMSSD-based stratification may be a useful tool for predicting outcome of (ta)VNS treatment. We encourage researchers with HRV data to re-evaluate their findings through RMSSD stratification.",
+            "ja": "大うつ病性障害（MDD）は、鈍化した心拍反応性、昇高した基礎コルチゾールレベル、高い低グレード末梢炎症を含む自律神経調整障害を伴う慢性ストレス状態として概念化され、相対的な交感神経過剰活性化と副交感神経減弱を伴う自律神経不均衡を指し示している。経皮耳介迷走神経刺激（taVNS）は、副交感神経系の鍵となる構成要素である迷走神経を刺激し自律神経バランスを回復させる非侵襲的方法を提供する。ここでは、ストレスに対する感情的（ポジティブおよびネガティブ感情）、心臓的（心拍数および心拍変動［HRV］）、炎症性（TNF-α、IL-6）反応性が、MDD参加者と対照群においてtaVNSによって異なる影響を受けるかを調査した。さらに、迷走神経活動のプロキシとしてのベースラインRMSSDによって参加者を層別化する事後解析を実施し、診断基準を超えた生物学的層別化の有用性を評価した。慢性ストレスの影響を評価するため、110名の参加者（対照群51名、MDD参加者59名）を対象に単盲検クロスオーバー無作為化対照試行を実施した。RMSSD群による層別解析では、診断に関係なく、低RMSSD群（n=54）と高RMSSD群（n=55）に参加者を分類した。すべての参加者は、カウンターバランスをとった順序で別々の2日間にtaVNSとシャム刺激の両方を用いて急性ストレスパラダイムにさらされた。MDD参加者と対照群におけるtaVNSの効果に関して、いずれのアウトカムにも差は認められなかった。しかし、RMSSD群によって分けた解析では、低RMSSDの参加者においてtaVNSが鈍化した心臓ストレス応答を回復させ、TNF-αレベルを数値的に減少させることが示された。予期せぬことに、高RMSSDの参加者では逆のパターンが観察され、シャム刺激と比較してtaVNS下で心拍数とTNF-αが有意に増加し、迷走神経介在性心拍変動が有意に減少した。RMSSDを連続予測変数として用いた解析でも同様の結果が得られた。我々の発見は、RMSSDに基づく層別化が(ta)VNS治療成果を予測するための有用なツールとなり得ることを示唆している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "transcutaneous auricular vagus nerve stimulation": {
+      "ipa": "/trænsskjuːˈteɪniəs ɔːˈrɪkjələr ˈveɪɡəs nɜːrv ˌstɪmjuˈleɪʃn/",
+      "pos": "noun",
+      "ja": "経皮耳介迷走神経刺激 (taVNS)",
+      "nuance": "耳介の迷走神経皮膚枝を介して非侵襲的に中枢神経系へ刺激を伝える技術。"
+    },
+    "rmssd": {
+      "ipa": "/ɑːr em es es diː/",
+      "pos": "noun",
+      "ja": "隣接RR間隔差の二乗平均平方根",
+      "nuance": "心拍変動解析における副交感神経（迷走神経）活動の代表的短時間時系列指標。"
+    },
+    "autonomic dysregulation": {
+      "ipa": "/ˌɔːtəˈnɑːmɪk dɪsˌreɡjuˈleɪʃn/",
+      "pos": "noun",
+      "ja": "自律神経調整障害",
+      "nuance": "交感神経と副交感神経の動的バランスが崩脱した病態。"
+    },
+    "stratification": {
+      "ipa": "/ˌstrætɪfɪˈkeɪʃn/",
+      "pos": "noun",
+      "ja": "層別化",
+      "nuance": "バイオマーカー等の生理学的特性に基づいて被験者を群分けする研究・臨床手技。"
+    },
+    "pro-inflammatory cytokine": {
+      "ipa": "/proʊ ɪnˈflæmətɔːri ˈsaɪtəkaɪn/",
+      "pos": "noun",
+      "ja": "前炎症性サイトカイン",
+      "nuance": "TNF-αやIL-6など、免疫・炎症反応を増幅させるシグナル分子。"
+    }
+  }
+}

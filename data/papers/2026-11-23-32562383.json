@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-23-32562383",
+  "entry_type": "daily_paper",
+  "date": "2026-11-23",
+  "pmid": "32562383",
+  "pmcid": "PMC7305245",
+  "doi_url": "https://doi.org/10.14814/phy2.14452",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32562383/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7305245/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Physiological reports (2020)",
+  "impact_factor": 2.5,
+  "doi": "10.14814/phy2.14452",
+  "title_en": "Skin temperature variability is an independent predictor of survival in patients with cirrhosis.",
+  "title_ja": "皮膚温度変動性は肝硬変患者における生存の独立した予測因子である",
+  "tags": [
+    "皮膚体温変動性",
+    "肝硬変",
+    "ポアンカレプロット",
+    "予後予測"
+  ],
+  "summary": {
+    "problem": "肝硬変患者で見られる体温変動の異常パターンの臨床的意義および予後予測因子としての有効性が解明されていないこと。",
+    "solution_and_method": "肝硬変患者38名の近位皮膚体温を24時間無線計測し、拡張ポアンカレプロット解析を用いて短期・長期PTVを算出。12ヶ月追跡データに対しCox比例ハザード分析を行った。",
+    "formula_block": "$$ SD1 = \\sqrt{\\frac{1}{2} Var(x_i - x_{i+1})}, \\quad SD2 = \\sqrt{2 Var(x_i) - \\frac{1}{2} Var(x_i - x_{i+1})} $$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 32562383</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.14814/phy2.14452</text>\n</svg>",
+    "key_results": "体温絶対値に生存差はなかったが、非生存者では変動指標が有意に低下。短期PTVは肝不全の重症度や心拍変動（HRV）から独立した死亡/移植の生存予測因子であった。",
+    "discussion_and_implications": "生体シグナルの「絶対値」ではなく「非線形ゆらぎ・変動パターン」の障害が予後を規定しており、体温調節系の破綻が重要な病態生理となる。",
+    "relevance_to_my_research": "ポアンカレプロットを用いた非線形ゆらぎ解析は、心拍変動だけでなく多様な生体自律調整機能の評価に応用可能であり、多変数点過程・非線形解析の対象拡張を示唆する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 32562383</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.14814/phy2.14452</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[BACKGROUND] Cirrhosis is a disease with multisystem involvement. It has been documented that patients with cirrhosis exhibit abnormal patterns of fluctuation in their body temperature. However, the clinical significance of this phenomenon is not well understood. The aim of this study was to determine if temperature variability analysis can predict survival in patients with cirrhosis.\n\n[METHODS] Thirty eight inpatients with cirrhosis were enrolled in the study. Wireless temperature sensors were used to record patients' proximal skin temperature for 24 hr. The pattern of proximal temperature fluctuation was assessed using the extended Poincaré plot to measure short-term and long-term proximal temperature variability (PTV). Patients were followed up for 12 months, and information was collected on the occurrence of death/liver transplantation.\n\n[RESULTS] During the follow-up period, 15 patients (39%) died or underwent transplantation for hepatic decompensation. Basal proximal skin temperature absolute values were comparable in survivors and nonsurvivors. However, nonsurvivors showed a significant reduction in both short-term and long-term HRV indices. Cox regression analysis showed that both short-term and long-term PTV indices could predict survival in these patients. However, only measures of short-term PTV were shown to be independent of the severity of hepatic failure in predicting survival. Finally, the prognostic value of short-term PTV was also independent of heart rate variability, that is, a measure of autonomic dysfunction.\n\n[CONCLUSION] Changes in the pattern of patients' temperature fluctuations, rather than their absolute values, hold key prognostic information, suggesting that impaired thermoregulation may play an important role in the pathophysiology of cirrhosis.",
+            "ja": "【背景】肝硬変は多臓器に関与する疾患である。肝硬変患者が体温の異常な変動パターンを示すことが文書化されている。しかし、この現象の臨床的意義は十分に理解されていない。本研究の目的は、体温変動解析が肝硬変患者の生存を予測できるかを決定することであった。【方法】肝硬変の入院患者38名を本研究に登録した。無線温度センサーを用いて患者の近位皮膚体温を24時間記録した。近位体温の変動パターンは、拡張ポアンカレプロットを用いて短期および長期の近位皮膚体温変動性（PTV）を測定することで評価された。患者を12ヶ月間追跡調査し、死亡/肝移植の発生に関する情報を収集した。【結果】追跡期間中、15名（39%）の患者が死亡または肝不全進行のために移植を受けた。基礎近位皮膚体温の絶対値は生存者と非生存者で同等であった。しかし、非生存者は短期および長期の変動指標において有意な低下を示した。Cox回帰分析により、短期および長期のPTV指標の両方がこれらの患者の生存を予測できることが示された。しかし、短期PTVの測定値のみが、生存予測において肝不全の重症度から独立していることが示された。最後に、短期PTVの予後予測価値は心拍変動（自律神経機能障害の尺度）からも独立していた。【結論】絶対値ではなく患者の体温変動パターンの変化が重要な予後情報を保持しており、体温調節障害が肝硬変の病態生理において重要な役割を果たしている可能性を示唆している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "cirrhosis": {
+      "ipa": "/sɪˈroʊsɪs/",
+      "pos": "noun",
+      "ja": "肝硬変",
+      "nuance": "広範な線維化を伴う不可逆的な肝臓病態。"
+    },
+    "poincaré plot": {
+      "ipa": "/pwænkaˈreɪ plɑːt/",
+      "pos": "noun",
+      "ja": "ポアンカレプロット",
+      "nuance": "時系列データの連続するデータ点を平面上に打点して非線形力学系特性を視覚化する手技。"
+    },
+    "proximal skin temperature": {
+      "ipa": "/ˈprɑːksɪml skɪn ˈtemprətʃər/",
+      "pos": "noun",
+      "ja": "近位皮膚体温",
+      "nuance": "体幹に近い部位で測定される、深部体温や自律神経血管運動の調整を反映する温度。"
+    },
+    "hepatic decompensation": {
+      "ipa": "/hɪˈpætɪk ˌdiːkɑːmpenˈseɪʃn/",
+      "pos": "noun",
+      "ja": "肝不全進行・非代償性肝硬変",
+      "nuance": "肝臓の代償能が破綻し黄疸や腹水などの重大な合併症を生じた状態。"
+    },
+    "thermoregulation": {
+      "ipa": "/ˌθɜːrmoʊˌreɡjuˈleɪʃn/",
+      "pos": "noun",
+      "ja": "体温調節",
+      "nuance": "視床下部や自律神経系が主導する中枢・末梢のホメオスタシス維持メカニズム。"
+    }
+  }
+}
