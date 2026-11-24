@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-24-37838944",
+  "entry_type": "daily_paper",
+  "date": "2026-11-24",
+  "pmid": "37838944",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1016/j.celrep.2023.113234",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37838944/",
+  "pmc_url": "",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Cell reports (2023)",
+  "impact_factor": 7.5,
+  "doi": "10.1016/j.celrep.2023.113234",
+  "title_en": "Amodal population clock in the primate medial premotor system for rhythmic tapping.",
+  "title_ja": "リズミカルなタッピングのための霊長類内側前運動野におけるモダリティ不問の集団クロック",
+  "tags": [
+    "集団ダイナミクス",
+    "神経クロック",
+    "内側前運動野",
+    "引き込み (Entrainment)"
+  ],
+  "summary": {
+    "problem": "感覚刺激からビートを抽出し、運動応答をリズムへ同期・引き込み（entrainment）させる神経メカニズムが未解明であること。",
+    "solution_and_method": "視覚（点滅）または聴覚トーン刺激による等時性タッピング課題を行うサルの内側前運動野ニューロン群の集団神経活動・軌跡解析。",
+    "formula_block": "$$\\dot{\\mathbf{z}}(t) = \\mathbf{F}(\\mathbf{z}(t)) + \\mathbf{B}\\mathbf{u}(t)$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37838944</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.celrep.2023.113234</text>\n</svg>",
+    "key_results": "神経軌跡は間隔ごとに再生成ループを形成し、タッピング時に類似の状態空間に収束してクロックをリセットした。テンポは振幅変調と時間スケーリングの組み合わせで符号化され、モダリティ（視覚／聴覚）の違いは時間計測機構を変えずに各サブスペースにおける軌跡の変位として表現された。",
+    "discussion_and_implications": "内側前運動野におけるモダリティ不問の内部パルス表現とモダリティ特異的な外部入力の相互作用が、感覚横断的な周期的運動を司る神経リズムクロックを形成している。",
+    "relevance_to_my_research": "周期的運動の引き込み現象とリミットサイクル様の再帰的アトラクタダイナミクスは、クープマン作用素やリザーバコンピューティングによる自律神経・心拍リズムの位相同期制御モデルと数理的整合性が高い。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37838944</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.celrep.2023.113234</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The neural substrate for beat extraction and response entrainment to rhythms is not fully understood. Here we analyze the activity of medial premotor neurons in monkeys performing isochronous tapping guided by brief flashing stimuli or auditory tones. The population dynamics shared the following properties across modalities: the circular dynamics of the neural trajectories form a regenerating loop for every produced interval; the trajectories converge in similar state space at tapping times resetting the clock; and the tempo of the synchronized tapping is encoded in the trajectories by a combination of amplitude modulation and temporal scaling. Notably, the modality induces displacement in the neural trajectories in the auditory and visual subspaces without greatly altering the time-keeping mechanism. These results suggest that the interaction between the medial premotor cortex's amodal internal representation of pulse and a modality-specific external input generates a neural rhythmic clock whose dynamics govern rhythmic tapping execution across senses.",
+            "ja": "ビート抽出およびリズムへの応答引き込みの神経基盤は完全には理解されていない。ここでは、短い点滅刺激または聴覚トーンに導かれて等時性タッピングを行うサルの内側前運動野ニューロンの活動を解析する。集団ダイナミクスは、モダリティ間で以下の特性を共有していた：神経軌跡の円環ダイナミクスが生成される各間隔ごとに再生成ループを形成すること；軌跡がタッピング時に類似の状態空間に収束してクロックをリセットすること；そして同期タッピングのテンポが、振幅変調と時間スケーリングの組み合わせによって軌跡内に符号化されることである。特に、モダリティは時間計測機構を大きく変化させることなく、聴覚および視覚のサブスペースにおいて神経軌跡の変位を誘導する。これらの結果は、内側前運動野のパルスのモダリティ不問な内部表現と、モダリティ特異的な外部入力との間の相互作用が、感覚を越えてリズミカルなタッピングの実行を統御するダイナミクスを持つ神経リズムクロックを生成することを示唆している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "amodal": {
+      "ipa": "/eɪˈmoʊdl/",
+      "pos": "adj",
+      "ja": "モダリティ不問の（非特異的な）",
+      "nuance": "視覚や聴覚など特定の感覚モダリティ（受容様式）に依存せず、普遍的に共通する性質。"
+    },
+    "entrainment": {
+      "ipa": "/ɪnˈtreɪnmənt/",
+      "pos": "noun",
+      "ja": "引き込み（同調）",
+      "nuance": "外部のリズムや自律振動子に引きずられて内部の周期系が同じ周期・位相で同期する現象。"
+    },
+    "population dynamics": {
+      "ipa": "/ˌpɑːpjʊˈleɪʃn daɪˈnæmɪks/",
+      "pos": "noun",
+      "ja": "集団ダイナミクス",
+      "nuance": "多数のニューロン群が織りなす高次元状態空間における協調的な時間発展・軌跡。"
+    },
+    "state space": {
+      "ipa": "/steɪt speɪs/",
+      "pos": "noun",
+      "ja": "状態空間",
+      "nuance": "システムの取り得るすべての動的状態を各ニューロンの活動度などの変数軸で表した数学的空間。"
+    },
+    "temporal scaling": {
+      "ipa": "/ˈtempərəl ˈskeɪlɪŋ/",
+      "pos": "noun",
+      "ja": "時間スケーリング",
+      "nuance": "神経軌跡の幾何学的形状を保ちながら、経過時間の速度（伸縮）を変化させてテンポを表現する仕組み。"
+    }
+  }
+}

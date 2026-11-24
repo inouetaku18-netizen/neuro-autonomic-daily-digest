@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-24-37155473",
+  "entry_type": "daily_paper",
+  "date": "2026-11-24",
+  "pmid": "37155473",
+  "pmcid": "PMC10125261",
+  "doi_url": "https://doi.org/10.54844/gmiw.2022.0182",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37155473/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10125261/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Gut microbiota and integrative wellness (2023)",
+  "impact_factor": 3.5,
+  "doi": "10.54844/gmiw.2022.0182",
+  "title_en": "Bioelectronic medicine for restoring autonomic balance in autoimmune diseases.",
+  "title_ja": "自己免疫疾患における自律神経バランス回復のための生体電子医療",
+  "tags": [
+    "生体電子医療",
+    "自律神経不均衡",
+    "自己免疫疾患",
+    "神経免疫連関"
+  ],
+  "summary": {
+    "problem": "主要な自己免疫疾患において交感神経と副交感神経のバランス破綻（不均衡）が存在し、病態に関与していること。",
+    "solution_and_method": "自律神経不均衡の病態機序、生体電子医療（電気刺激等のデバイス治療）による修復効果、および細胞・分子レベルの抗炎症メカニズムに関する文献的ミニレビュー。",
+    "formula_block": "$$\\text{Balance Index} = \\frac{\\text{Parasympathetic Activity}}{\\text{Sympathetic Activity}}$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37155473</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.54844/gmiw.2022.0182</text>\n</svg>",
+    "key_results": "自己免疫疾患における交感神経-副交感神経の不均衡が重要病態として整理され、生体電子医療による神経刺激がこの不均衡を効果的に治療し、細胞・分子レベルで自己免疫活性を抑制できる可能性が示された。",
+    "discussion_and_implications": "生体電子医療は、自律神経系の調節を介して全身性の自己免疫・炎症反応を細胞・分子レベルで是正する新たな治療モダリティとなる。",
+    "relevance_to_my_research": "迷走神経刺激（VNS）による抗炎症反射（Cholinergic Anti-inflammatory Pathway）を介した脳-免疫-心血管連関の制御モデルや、バイオマーカーに基づくフィードバック刺激設計の臨床的基盤となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37155473</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.54844/gmiw.2022.0182</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The aim of this mini-review is to introduce most prevalent autoimmune diseases, emphasize the importance of sympatho-parasympathetic imbalance in these autoimmune diseases, demonstrate how such imbalance can be effectively treated using the bioelectronic medicine, and describe potential mechanisms of bioelectronic medicine effects on the autoimmune activity at the cellular and molecular levels.",
+            "ja": "このミニレビューの目的は、最も有病率の高い自己免疫疾患を紹介し、これらの自己免疫疾患における交感神経-副交感神経の不均衡の重要性を強調し、そのような不均衡が生体電子医療を用いてどのように効果的に治療され得るかを実証し、細胞および分子レベルでの自己免疫活性に対する生体電子医療の効果の潜在的メカニズムを説明することである。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "bioelectronic medicine": {
+      "ipa": "/ˌbaɪoʊɪˌlɛkˈtrɑːnɪk ˈmɛdɪsɪn/",
+      "pos": "noun",
+      "ja": "生体電子医療",
+      "nuance": "生体工学的手法を用いて神経シグナルを電気的・電磁気的に刺激・制御し疾患を治療する学術領域。"
+    },
+    "autoimmune diseases": {
+      "ipa": "/ˌɔːtoʊɪˈmjuːn dɪˈziːzɪz/",
+      "pos": "noun",
+      "ja": "自己免疫疾患",
+      "nuance": "自己抗体や自己反応性リンパ球によって自身の組織が攻撃され組織破壊が生じる疾患群。"
+    },
+    "sympatho-parasympathetic imbalance": {
+      "ipa": "/ˈsɪmpəθoʊ ˌpærəˌsɪmpəˈθɛtɪk ɪmˈbæləns/",
+      "pos": "noun",
+      "ja": "交感神経-副交感神経不均衡",
+      "nuance": "自律神経系を構成する交感神経と副交感神経の活動強度の正常な拮抗・平衡関係が破綻した状態。"
+    },
+    "autonomic balance": {
+      "ipa": "/ˌɔːtəˈnɑːmɪk ˈbæləns/",
+      "pos": "noun",
+      "ja": "自律神経バランス",
+      "nuance": "交感神経活動と副交感神経（迷走神経）活動の恒常的な調和・ホメオスタシス状態。"
+    },
+    "mini-review": {
+      "ipa": "/ˈmɪni rɪˈvjuː/",
+      "pos": "noun",
+      "ja": "ミニレビュー（短小総説）",
+      "nuance": "特定の最新トピックに焦点を絞って簡潔に論述・概観した短報形式の総説論文。"
+    }
+  }
+}

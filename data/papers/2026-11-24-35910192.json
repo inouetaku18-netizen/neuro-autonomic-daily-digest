@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-24-35910192",
+  "entry_type": "daily_paper",
+  "date": "2026-11-24",
+  "pmid": "35910192",
+  "pmcid": "PMC9335006",
+  "doi_url": "https://doi.org/10.3389/frai.2022.807406",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35910192/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9335006/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Frontiers in artificial intelligence (2022)",
+  "impact_factor": 3.0,
+  "doi": "10.3389/frai.2022.807406",
+  "title_en": "Generative Models of Brain Dynamics.",
+  "title_ja": "脳ダイナミクスの生成モデル",
+  "tags": [
+    "脳ダイナミクス",
+    "生成モデル",
+    "計算論的神経科学",
+    "科学的機械学習"
+  ],
+  "summary": {
+    "problem": "神経科学データの解析における脳データ特有の動的特性および限界と、仮説駆動型モデリングおよびデータ駆動型モデリングの相補的な必要性。",
+    "solution_and_method": "計算論的神経科学、非線形力学、データ駆動型手法にわたる生成モデルのアプローチの概観、および科学的機械学習におけるハイブリッド生成モデルの提示。",
+    "formula_block": "$$\\dot{x} = f(x, u) + \\eta(t)$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35910192</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/frai.2022.807406</text>\n</svg>",
+    "key_results": "生成モデルが神経科学データ解析に優れた特性を提供すること、ならびにハイブリッド生成モデルが解釈可能な神経ダイナミクスモデルをもたらすために効率的に展開可能であることが示された。",
+    "discussion_and_implications": "仮説駆動型アプローチとデータ駆動型アプローチを組み合わせたハイブリッド生成モデルにより、神経ダイナミクスの解釈性と表現力を両立したモデル化が可能になる。",
+    "relevance_to_my_research": "脳心臓点過程やリザーバコンピューティング（RC）、クープマン作用素を用いたシステム同定において、物理・生理学的仮説とデータ駆動型表現を組み合わせたハイブリッド生成モデルの枠組みとして直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35910192</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/frai.2022.807406</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "This review article gives a high-level overview of the approaches across different scales of organization and levels of abstraction. The studies covered in this paper include fundamental models in computational neuroscience, nonlinear dynamics, data-driven methods, as well as emergent practices. While not all of these models span the intersection of neuroscience, AI, and system dynamics, all of them do or can work in tandem as generative models, which, as we argue, provide superior properties for the analysis of neuroscientific data. We discuss the limitations and unique dynamical traits of brain data and the complementary need for hypothesis- and data-driven modeling. By way of conclusion, we present several hybrid generative models from recent literature in scientific machine learning, which can be efficiently deployed to yield interpretable models of neural dynamics.",
+            "ja": "本総説論文は、異なる組織スケールおよび抽象化レベルにわたるアプローチのハイレベルな概観を提供する。本論文で取り扱う研究には、計算論的神経科学における基礎モデル、非線形力学、データ駆動型手法、ならびに新たな実践が含まれる。これらのモデルのすべてが神経科学、AI、システムダイナミクスの交差領域にまたがっているわけではないが、それらはすべて生成モデルとして連動して機能するか、または機能することが可能であり、我々が論じるように、神経科学データの解析に対して優れた特性を提供する。我々は脳データの限界および特有の動的特性、そして仮説駆動型モデリングとデータ駆動型モデリングの相補的な必要性について論じる。結論として、科学的機械学習における最近の文献からいくつかのハイブリッド生成モデルを提示する。これらは神経ダイナミクスの解釈可能なモデルをもたらすために効率的に展開され得る。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "generative models": {
+      "ipa": "/ˈdʒɛnərətɪv ˈmɑːdəlz/",
+      "pos": "noun",
+      "ja": "生成モデル",
+      "nuance": "観測データの背後にある確率分布やダイナミクスを生成する数学的モデル。"
+    },
+    "computational neuroscience": {
+      "ipa": "/ˌkɑːmpjʊˈteɪʃənl ˌnʊroʊˈsaɪəns/",
+      "pos": "noun",
+      "ja": "計算論的神経科学",
+      "nuance": "脳の機能や情報処理原理を数理モデルや計算機実験を用いて解明する学問分野。"
+    },
+    "nonlinear dynamics": {
+      "ipa": "/nɑːnˈlɪniər daɪˈnæmɪks/",
+      "pos": "noun",
+      "ja": "非線形力学",
+      "nuance": "重ね合わせの原理が成り立たない複雑な動的挙動を扱う力学系解析。"
+    },
+    "scientific machine learning": {
+      "ipa": "/ˌsaɪənˈtɪfɪk məˈʃiːn ˈlɜːrnɪŋ/",
+      "pos": "noun",
+      "ja": "科学的機械学習",
+      "nuance": "物理法則やドメイン知識を機械学習アルゴリズムと統合する融合領域。"
+    },
+    "interpretable": {
+      "ipa": "/ɪnˈtɜːrprɪtəbl/",
+      "pos": "adj",
+      "ja": "解釈可能な",
+      "nuance": "モデルの予測根拠や内部構造を人間が理路整然と説明・理解できる性質。"
+    }
+  }
+}

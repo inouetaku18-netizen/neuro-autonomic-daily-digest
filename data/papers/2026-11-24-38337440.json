@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-24-38337440",
+  "entry_type": "daily_paper",
+  "date": "2026-11-24",
+  "pmid": "38337440",
+  "pmcid": "PMC10856437",
+  "doi_url": "https://doi.org/10.3390/jcm13030747",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38337440/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10856437/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Journal of clinical medicine (2024)",
+  "impact_factor": 3.9,
+  "doi": "10.3390/jcm13030747",
+  "title_en": "Heart Rate Variability as a Tool for Seizure Prediction: A Scoping Review.",
+  "title_ja": "発作予測のためのツールとしての心拍変動：スコーピングレビュー",
+  "tags": [
+    "心拍変動 (HRV)",
+    "てんかん発作予測",
+    "非線形特徴量",
+    "ウェアラブルデバイス"
+  ],
+  "summary": {
+    "problem": "てんかん発作の予測不可能性による患者負担と、発作前の心臓自律神経変化を従来型のHRV指標では十分に捉えきれない限界。",
+    "solution_and_method": "PubMedを用いた402件のスクリーニングから選定された72件の論文に基づく、HRVを用いた発作検出・予測手法に関するスコーピングレビュー。",
+    "formula_block": "$$\\text{SampEn}(m, r, N) = -\\ln\\left(\\frac{A^m(r)}{B^m(r)}\\right)$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38337440</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/jcm13030747</text>\n</svg>",
+    "key_results": "402件中72件の論文が組み入れられた。新生児および小児患者では発作移行期の自律神経変化がより顕著であり検出精度が高かった。従来型指標の限界と非線形HRV特徴量および機械学習の必要性が示された。",
+    "discussion_and_implications": "発作時の自律神経変化が大きい患者群では、ウェアラブル心臓モニタリングと非線形HRV解析を組み合わせることで効率的な発作予測バイオマーカーとして機能する。",
+    "relevance_to_my_research": "点過程モデルに基づく非線形HRV指標抽出や、自律神経系ダイナミクスの急激な状態変化（発作移行期）の検出アルゴリズム構築に直接応用できる知見である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38337440</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/jcm13030747</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The most critical burden for People with Epilepsy (PwE) is represented by seizures, the unpredictability of which severely impacts quality of life. The design of real-time warning systems that can detect or even predict ictal events would enhance seizure management, leading to high benefits for PwE and their caregivers. In the past, various research works highlighted that seizure onset is anticipated by significant changes in autonomic cardiac control, which can be assessed through heart rate variability (HRV). This manuscript conducted a scoping review of the literature analyzing HRV-based methods for detecting or predicting ictal events. An initial search on the PubMed database returned 402 papers, 72 of which met the inclusion criteria and were included in the review. These results suggest that seizure detection is more accurate in neonatal and pediatric patients due to more significant autonomic modifications during the ictal transitions. In addition, conventional metrics are often incapable of capturing cardiac autonomic variations and should be replaced with more advanced methodologies, considering non-linear HRV features and machine learning tools for processing them. Finally, studies investigating wearable systems for heart monitoring denoted how HRV constitutes an efficient biomarker for seizure detection in patients presenting significant alterations in autonomic cardiac control during ictal events.",
+            "ja": "てんかん患者（PwE）にとって最も深刻な負担は発作であり、その予測不可能性は生活の質を著しく損なう。発作イベントを検出または予測することさえ可能なリアルタイム警告システムの設計は発作管理を強化し、PwEおよびその介護者に大きな利益をもたらす。過去において、様々な研究が発作発現は心拍変動（HRV）を通じて評価され得る自律神経性心臓制御の有意な変化によって先行されることを強調してきた。本稿は、発作イベントを検出または予測するためのHRVに基づく方法を分析する文献のスコーピングレビューを実施した。PubMedデータベースでの初回検索で402件の論文が得られ、そのうち72件が組み入れ基準を満たしレビューに含まれた。これらの結果は、発作移行期におけるより著しい自律神経調節の変化により、新生児および小児患者において発作検出がより正確であることを示唆している。さらに、従来型の指標は心臓自律神経の変動を捉えることができない場合が多く、非線形HRV特徴量やそれらを処理するための機械学習ツールを考慮した、より高度な方法論に置き換えられるべきである。最後に、心臓モニタリング用ウェアラブルシステムを調査した研究は、発作イベント中に自律神経性心臓制御の著しい変化を呈する患者において、HRVがいかに効率的な発作検出バイオマーカーを構成するかを示した。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "ictal events": {
+      "ipa": "/ˈɪktəl ɪˈvɛnts/",
+      "pos": "noun",
+      "ja": "発作イベント",
+      "nuance": "てんかん発作が実際に生じている状態やその発作エピソード。"
+    },
+    "autonomic cardiac control": {
+      "ipa": "/ˌɔːtəˈnɑːmɪk ˈkɑːrdiæk kənˈtroʊl/",
+      "pos": "noun",
+      "ja": "自律神経性心臓制御",
+      "nuance": "交感神経および副交感神経による心拍動や調律の調節機構。"
+    },
+    "heart rate variability": {
+      "ipa": "/hɑːrt reɪt ˌveriəˈbɪləti/",
+      "pos": "noun",
+      "ja": "心拍変動 (HRV)",
+      "nuance": "心拍間隔（R-R間隔）の周期的な変動。自律神経活動の非侵襲的指標。"
+    },
+    "non-linear hrv features": {
+      "ipa": "/nɑːnˈlɪniər eɪtʃ ɑːr viː ˈfiːtʃərz/",
+      "pos": "noun",
+      "ja": "非線形HRV特徴量",
+      "nuance": "エントロピーやリアプノフ指数など、心拍変動の複雑性・カオス性を捉える指標。"
+    },
+    "scoping review": {
+      "ipa": "/ˈskoʊpɪŋ rɪˈvjuː/",
+      "pos": "noun",
+      "ja": "スコーピングレビュー",
+      "nuance": "特定の研究領域における既存の文献規模や研究ギャップを包括的に探索・整理する総説手法。"
+    }
+  }
+}

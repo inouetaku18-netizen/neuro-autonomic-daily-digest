@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-24-25164906",
+  "entry_type": "daily_paper",
+  "date": "2026-11-24",
+  "pmid": "25164906",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1016/j.brs.2014.07.031",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/25164906/",
+  "pmc_url": "",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Brain stimulation (2014)",
+  "impact_factor": 4.1,
+  "doi": "10.1016/j.brs.2014.07.031",
+  "title_en": "Non-invasive vagus nerve stimulation in healthy humans reduces sympathetic nerve activity.",
+  "title_ja": "健康成人における非侵襲的迷走神経刺激は交感神経活動を低減させる",
+  "tags": [
+    "経皮的迷走神経刺激 (tVNS)",
+    "筋交感神経活動 (MSNA)",
+    "心拍変動 (HRV)",
+    "自律神経調整"
+  ],
+  "summary": {
+    "problem": "従来の迷走神経刺激（VNS）は外科的侵襲性と高コストが課題であり、臨床応用や詳細なメカニズム解明の制約となっている点。",
+    "solution_and_method": "健常成人48名を対象に、耳介枝への経皮的電気刺激（実刺激34名：200 μs, 30 Hz、擬似刺激14名）を行い、HRVおよび微小神経電図法（microneurography）による筋交感神経活動（MSNA）の変化を検証。",
+    "formula_block": "$$\\Delta \\text{MSNA} = \\text{MSNA}_{\\text{stim}} - \\text{MSNA}_{\\text{baseline}} < 0$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 25164906</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.brs.2014.07.031</text>\n</svg>",
+    "key_results": "実刺激tVNS群においてHRVが有意に増加した（P = 0.026）。微小神経電図記録において筋交感神経活動の頻度（P = 0.0001）および発生率（P = 0.0002）が有意に低下した。",
+    "discussion_and_implications": "tVNSは副交感神経活動を高め交感神経流出を抑制できるため、心不全など交感神経亢進疾患に対する非侵襲的かつ安価な新規介入アプローチとして有用である。",
+    "relevance_to_my_research": "脳-心臓連関における入力刺激（tVNS）と自律神経出力（HRV、交感神経発火）の入出力動特性同定や、迷走神経刺激下の閉ループ制御系モデリングの基礎データとなる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 25164906</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.brs.2014.07.031</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[BACKGROUND] Vagus nerve stimulation (VNS) is currently used to treat refractory epilepsy and is being investigated as a potential therapy for a range of conditions, including heart failure, tinnitus, obesity and Alzheimer's disease. However, the invasive nature and expense limits the use of VNS in patient populations and hinders the exploration of the mechanisms involved.\n\n[OBJECTIVE] We investigated a non-invasive method of VNS through electrical stimulation of the auricular branch of the vagus nerve distributed to the skin of the ear--transcutaneous VNS (tVNS) and measured the autonomic effects.\n\n[METHODS] The effects of tVNS parameters on autonomic function in 48 healthy participants were investigated using heart rate variability (HRV) and microneurography. tVNS was performed using a transcutaneous electrical nerve stimulation (TENS) machine and modified surface electrodes. Participants visited the laboratory once and received either active (200 μs, 30 Hz; n = 34) or sham (n = 14) stimulation.\n\n[RESULTS] Active tVNS significantly increased HRV in healthy participants (P = 0.026) indicating a shift in cardiac autonomic function toward parasympathetic predominance. Microneurographic recordings revealed a significant decrease in frequency (P = 0.0001) and incidence (P = 0.0002) of muscle sympathetic nerve activity during tVNS.\n\n[CONCLUSION] tVNS can increase HRV and reduce sympathetic nerve outflow, which is desirable in conditions characterized by enhanced sympathetic nerve activity, such as heart failure. tVNS can therefore influence human physiology and provide a simple and inexpensive alternative to invasive VNS.",
+            "ja": "[背景] 迷走神経刺激（VNS）は現在、難治性てんかんの治療に用いられており、心不全、耳鳴り、肥満、アルツハイマー病を含む様々な病態に対する潜在的治療法として研究されている。しかし、侵襲性と費用が患者集団におけるVNSの利用を制限し、関与するメカニズムの解明を妨げている。[目的] 我々は、耳の皮膚に分布する迷走神経耳介枝の電気刺激による非侵襲的VNS法である経皮的迷走神経刺激（tVNS）を研究し、その自律神経への影響を測定した。[方法] 48名の健康な参加者において、心拍変動（HRV）および微小神経電図法を用いてtVNSパラメータが自律神経機能に与える影響を検討した。tVNSは経皮的末梢神経刺激（TENS）装置および改良表面電極を用いて実施された。参加者は実験室を1回訪問し、実刺激（200 μs、30 Hz; n = 34）または擬似刺激（n = 14）のいずれかを受けた。[結果] 実刺激tVNSは健常参加者においてHRVを有意に増加させ（P = 0.026）、心臓自律神経機能の副交感神経優位へのシフトを示した。微小神経電図記録により、tVNS中に筋交感神経活動の頻度（P = 0.0001）および発生率（P = 0.0002）の有意な減少が明らかとなった。[結論] tVNSはHRVを増加させ交感神経流出を減少させることができ、これは心不全など交感神経活動亢進を特徴とする病態において望ましいものである。したがって、tVNSはヒトの生理機能に影響を与え、侵襲的VNSに対する簡便で安価な代替手段を提供することができる。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "transcutaneous vns": {
+      "ipa": "/ˌtrænz.kjuːˈteɪ.ni.əs viː ɛn ɛs/",
+      "pos": "noun",
+      "ja": "経皮的迷走神経刺激 (tVNS)",
+      "nuance": "外科手術を伴わず皮膚表面の迷走神経末梢（耳介枝等）から電気刺激を与える非侵襲的手法。"
+    },
+    "microneurography": {
+      "ipa": "/ˌmaɪ.kroʊ.njʊˈrɑː.ɡrə.fi/",
+      "pos": "noun",
+      "ja": "微小神経電図法",
+      "nuance": "末梢神経に微小タングステン電極を直接刺入し、交感神経発火活動を単一神経単位レベルで記録する手法。"
+    },
+    "muscle sympathetic nerve activity": {
+      "ipa": "/ˈmʌs.əl ˌsɪm.pəˈθɛt.ɪk nɜːrv ækˈtɪv.ə.ti/",
+      "pos": "noun",
+      "ja": "筋交感神経活動 (MSNA)",
+      "nuance": "骨格筋血管床に向かう交感神経の遠心性発火活動。血管運動トーヌスや全身性交感神経緊張を反映。"
+    },
+    "parasympathetic predominance": {
+      "ipa": "/ˌpær.əˌsɪm.pəˈθɛt.ɪk prɪˈdɑː.mə.nəns/",
+      "pos": "noun",
+      "ja": "副交感神経優位",
+      "nuance": "自律神経バランスにおいて交感神経よりも迷走神経（副交感神経）の緊張・活動性が勝っている状態。"
+    },
+    "sham stimulation": {
+      "ipa": "/ʃæm ˌstɪm.jəˈleɪ.ʃən/",
+      "pos": "noun",
+      "ja": "擬似刺激（シャム刺激）",
+      "nuance": "プラセボ対照のために通電しない、あるいは効果のない部位・パラメータで実施する対照刺激。"
+    }
+  }
+}
