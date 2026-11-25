@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-25-35957328",
+  "entry_type": "daily_paper",
+  "date": "2026-11-25",
+  "pmid": "35957328",
+  "pmcid": "PMC9371086",
+  "doi_url": "https://doi.org/10.3390/s22155774",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35957328/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9371086/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Sensors (Basel, Switzerland) (2022)",
+  "impact_factor": 3.9,
+  "doi": "10.3390/s22155774",
+  "title_en": "Effects of Missing Data on Heart Rate Variability Metrics.",
+  "title_ja": "欠損データが心拍変動指標に与える影響",
+  "tags": [
+    "Heart Rate Variability",
+    "Missing Data",
+    "Photoplethysmography",
+    "Poincare Plot"
+  ],
+  "summary": {
+    "problem": "ウェアラブルデバイスの運動アーチファクトによる心拍データ欠損が、HRV指標の正確な算出を妨げている。",
+    "solution_and_method": "16名のシミュレーションデータと20名のPPG実データを用い、散在欠損とバースト欠損におけるギャップ補填法と非補填補正法の精度を比較検証した。",
+    "formula_block": "$$SDNN = \\sqrt{\\frac{1}{N-1} \\sum_{i=1}^{N} (RR_i - \\bar{RR})^2}$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35957328</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/s22155774</text>\n</svg>",
+    "key_results": "バースト欠損では補填なし補正がSDNN/RMSSD/Poincaréに最適(p<0.05)。散在欠損および周波数領域指標にはギャップ補填法が最も有効であった(p<0.05)。",
+    "discussion_and_implications": "欠損のパターン（散在 vs バースト）と目的のHRV指標に応じて最適な前処理アルゴリズムを選択すべきである。",
+    "relevance_to_my_research": "心臓点過程モデルや非線形HRV解析において、欠損値が存在するリアルタイムデータの自動前処理パイプライン設計に直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35957328</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/s22155774</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Heart rate variability (HRV) has been studied for decades in clinical environments. Currently, the exponential growth of wearable devices in health monitoring is leading to new challenges that need to be solved. These devices have relatively poor signal quality and are affected by numerous motion artifacts, with data loss being the main stumbling block for their use in HRV analysis. In the present paper, it is shown how data loss affects HRV metrics in the time domain and frequency domain and Poincaré plots. A gap-filling method is proposed and compared to other existing approaches to alleviate these effects, both with simulated (16 subjects) and real (20 subjects) missing data. Two different data loss scenarios have been simulated: (i) scattered missing beats, related to a low signal to noise ratio; and (ii) bursts of missing beats, with the most common due to motion artifacts. In addition, a real database of photoplethysmography-derived pulse detection series provided by Apple Watch during a protocol including relax and stress stages is analyzed. The best correction method and maximum acceptable missing beats are given. Results suggest that correction without gap filling is the best option for the standard deviation of the normal-to-normal intervals (SDNN), root mean square of successive differences (RMSSD) and Poincaré plot metrics in datasets with bursts of missing beats predominance (p<0.05), whereas they benefit from gap-filling approaches in the case of scattered missing beats (p<0.05). Gap-filling approaches are also the best for frequency-domain metrics (p<0.05). The findings of this work are useful for the design of robust HRV applications depending on missing data tolerance and the desired HRV metrics.",
+            "ja": "心拍変動（HRV）は臨床環境で数十年にわたり研究されてきた。現在、健康モニタリングにおけるウェアラブルデバイスの爆発的増加により、解決すべき新たな課題が生じている。これらのデバイスは信号品質が比較的低く、多くの運動アーチファクトの影響を受けるため、データ欠損がHRV解析における使用の最大の障害となっている。本論文では、データ欠損が時間領域、周波数領域、およびポアンカレプロットのHRV指標にどのように影響するかを示す。これらの影響を緩和するため、ギャップ補填法を提案し、模擬欠損データ（16名）および実欠損データ（20名）の両方を用いて他の既存アプローチと比較した。2つの異なるデータ欠損シナリオをシミュレートした：(i) 低信号対雑音比に関連する散在的な欠損拍、(ii) 運動アーチファクトに起因する最も一般的なバースト状の欠損拍。さらに、安静およびストレス段階を含むプロトコル中にApple Watchから提供された光電脈波由来の脈波検出系列のリアルデータベースを解析した。最適な補正方法と許容可能な最大欠損拍数を示した。結果は、バースト状欠損拍が優勢なデータセットでは、ギャップ補填なしの補正がSDNN、RMSSD、ポアンカレプロット指標に最良の選択肢であることを示唆し（p<0.05）、一方、散在的欠損拍の場合にはギャップ補填アプローチが有効であった（p<0.05）。周波数領域指標にとってもギャップ補填アプローチが最良であった（p<0.05）。本研究の知見は、欠損データ耐性と目的のHRV指標に応じた堅牢なHRVアプリケーションの設計に有用である。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "variability": {
+      "ipa": "/ˌveə.ri.əˈbɪl.ə.ti/",
+      "pos": "noun",
+      "ja": "変動性",
+      "nuance": "心拍間隔の周期的な変化度合いを示す表現。"
+    },
+    "artifact": {
+      "ipa": "/ˈɑː.tə.fækt/",
+      "pos": "noun",
+      "ja": "体動ノイズ・偽分",
+      "nuance": "測定対象以外の生体運動等によって生じる信号歪み。"
+    },
+    "burst": {
+      "ipa": "/bɜːst/",
+      "pos": "noun",
+      "ja": "バースト（集中発生）",
+      "nuance": "データ欠損が連続して集中的に発生する状態。"
+    },
+    "photoplethysmography": {
+      "ipa": "/ˌfəʊ.təʊ.pləˈθɪz.mə.ɡræf.i/",
+      "pos": "noun",
+      "ja": "光電脈波波形測定",
+      "nuance": "光学センサーを用いて皮膚血流変化を計測する技術。"
+    },
+    "tolerance": {
+      "ipa": "/ˈtɒl.ər.əns/",
+      "pos": "noun",
+      "ja": "耐性・許容量",
+      "nuance": "アルゴリズムがデータ欠損に対して性能を維持できる限界。"
+    }
+  }
+}

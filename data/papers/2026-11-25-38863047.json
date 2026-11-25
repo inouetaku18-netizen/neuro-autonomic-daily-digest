@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-25-38863047",
+  "entry_type": "daily_paper",
+  "date": "2026-11-25",
+  "pmid": "38863047",
+  "pmcid": "PMC11194159",
+  "doi_url": "https://doi.org/10.62641/aep.v52i3.1632",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38863047/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11194159/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Actas espanolas de psiquiatria (2024)",
+  "impact_factor": 1.9,
+  "doi": "10.62641/aep.v52i3.1632",
+  "title_en": "Is EEG Entropy a Useful Measure for Alzheimer's Disease?",
+  "title_ja": "アルツハイマー病において脳波エントロピーは有用な指標となるか？",
+  "tags": [
+    "Electroencephalography",
+    "Entropy",
+    "Alzheimers Disease",
+    "Multiscale Entropy"
+  ],
+  "summary": {
+    "problem": "アルツハイマー病の診断は発症・経過の多様性や臨床症状の複雑さがあり困難であるため、低侵襲で精密な診断ツールが求められている。",
+    "solution_and_method": "PRISMAガイドラインに従い4つのデータベースから40編の論文を抽出し、脳波エントロピー指標の有用性を体系的に解析した。",
+    "formula_block": "$$SampEn(m, r, N) = -\\ln \\frac{A}{B}$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38863047</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.62641/aep.v52i3.1632</text>\n</svg>",
+    "key_results": "SampEnとMSEが最多（21/40）で使用され、AD患者は対照群に比べ多領域でエントロピー低下を示した（20/40）。重症度が高いほどエントロピーが低下する傾向が確認された。",
+    "discussion_and_implications": "研究ごとの異質性はあるものの、MSEスケール変化やエントロピー低下はADの有無や重症度を評価する有用な指標である。",
+    "relevance_to_my_research": "脳波非線形複雑性の指標（SampEn/MSE）は、脳心臓点過程モデルにおける脳側状態変数や特徴量として直接統合可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38863047</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.62641/aep.v52i3.1632</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[BACKGROUND] The number of individuals diagnosed with Alzheimer's disease (AD) has increased, and it is estimated to continue rising in the coming years. The diagnosis of this disease is challenging due to variations in onset and course, its diverse clinical manifestations, and the indications for measuring deposit biomarkers. Hence, there is a need to develop more precise and less invasive diagnostic tools. Multiple studies have considered using electroencephalography (EEG) entropy measures as an indicator of the onset and course of AD. Entropy is deemed suitable as a potential indicator based on the discovery that variations in its complexity can be associated with specific pathologies such as AD.\n\n[METHODOLOGY] Following PRISMA guidelines, a literature search was conducted in 4 scientific databases, and 40 articles were analyzed after discarding and filtering.\n\n[RESULTS] There is a diversity in entropy measures; however, Sample Entropy (SampEn) and Multiscale Entropy (MSE) are the most widely used (21/40). In general, it is found that when comparing patients with controls, patients exhibit lower entropy (20/40) in various areas. Findings of correlation with the level of cognitive decline are less consistent, and with neuropsychiatric symptoms (2/40) or treatment response less explored (2/40), although most studies show lower entropy with greater severity. Machine learning-based studies show good discrimination capacity.\n\n[CONCLUSIONS] There is significant difficulty in comparing multiple studies due to their heterogeneity; however, changes in Multiscale Entropy (MSE) scales or a decrease in entropy levels are considered useful for determining the presence of AD and measuring its severity.",
+            "ja": "【背景】アルツハイマー病（AD）と診断される個人の数は増加しており、今後も増加し続けると推測されている。本疾患の診断は、発症や経過の異質性、多様な臨床発現、そして沈着バイオマーカー測定の適応基準のために困難である。したがって、より精密で低侵襲な診断ツールの開発が必要とされている。多くの研究が、ADの発症と経過の指標として脳波（EEG）エントロピー指標の使用を検討してきた。エントロピーは、その複雑性の変化がADのような特定の病理と関連し得るという発見に基づき、潜在的な指標として適していると考えられている。【方法】PRISMAガイドラインに従い、4つの科学データベースで文献検索を実施し、除外およびフィルタリング後に40編の論文を解析した。【結果】エントロピー指標には多様性が存在するが、サンプルエントロピー（SampEn）とマルチスケールエントロピー（MSE）が最も広く使用されている（21/40）。一般的に、患者と対照群を比較した場合、患者は様々な領域でより低いエントロピー（20/40）を示すことが出された。認知機能低下のレベルとの相関に関する知見は一貫性が低く、神経精神症状（2/40）や治療反応（2/40）との関連はあまり探索されていないが、ほとんどの研究で重症度が高いほど低いエントロピーが示されている。機械学習に基づく研究は良好な差別化能力を示している。【結論】研究間の異質性のために複数の研究を比較することには重大な困難が存在するが、マルチスケールエントロピー（MSE）のスケール変化やエントロピーレベルの低下は、ADの存在を特定しその重症度を測定するために有用であると考えられる。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "electroencephalography": {
+      "ipa": "/ɪˌlek.trəʊ.ɪnˌsef.əˈlɒɡ.rə.fi/",
+      "pos": "noun",
+      "ja": "脳波検査",
+      "nuance": "脳の電気活動を記録する非侵襲的技術。"
+    },
+    "entropy": {
+      "ipa": "/ˈen.trə.pi/",
+      "pos": "noun",
+      "ja": "エントロピー（複雑性指標）",
+      "nuance": "信号の不規則性や不確実性を定量化する非侵襲度量。"
+    },
+    "heterogeneity": {
+      "ipa": "/ˌhet.ər.ə.dʒəˈneɪ.ə.ti/",
+      "pos": "noun",
+      "ja": "異質性",
+      "nuance": "複数の臨床研究間における手法や対象群のばらつきを指す。"
+    },
+    "severity": {
+      "ipa": "/sɪˈver.ə.ti/",
+      "pos": "noun",
+      "ja": "重症度",
+      "nuance": "病状や認知機能低下の進行度合い。"
+    },
+    "discrimination": {
+      "ipa": "/dɪˌskrɪm.ɪˈneɪ.ʃən/",
+      "pos": "noun",
+      "ja": "識別能力",
+      "nuance": "機械学習モデルなどが健常者と患者を正確に分類する性能。"
+    }
+  }
+}

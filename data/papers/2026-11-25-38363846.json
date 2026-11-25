@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-25-38363846",
+  "entry_type": "daily_paper",
+  "date": "2026-11-25",
+  "pmid": "38363846",
+  "pmcid": "PMC10871528",
+  "doi_url": "https://doi.org/10.1126/sciadv.adl1299",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38363846/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10871528/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Science advances (2024)",
+  "impact_factor": 13.6,
+  "doi": "10.1126/sciadv.adl1299",
+  "title_en": "Thin-film transistor for temporal self-adaptive reservoir computing with closed-loop architecture.",
+  "title_ja": "閉ループアーキテクチャを備えた時間自己適応型リザバーコンピューティングのための薄膜トランジスタ",
+  "tags": [
+    "Reservoir Computing",
+    "Thin-Film Transistor",
+    "Closed-Loop Control",
+    "Spatiotemporal Processing"
+  ],
+  "summary": {
+    "problem": "従来の物理リザバーは時間ダイナミクスが固定されており、異なる時間スケールを持つ時空間信号への適応が困難であった。",
+    "solution_and_method": "時間ダイナミクスを動的に調整可能な薄膜トランジスタを開発し、出力フィードバックによりハイパーパラメータを変更する閉ループ適応システムを構築した。",
+    "formula_block": "$$x(t+1) = (1-\\alpha)x(t) + f(W_{in}u(t+1) + W_{res}x(t))$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38363846</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1126/sciadv.adl1299</text>\n</svg>",
+    "key_results": "複数時間スケール抽出による人間行動認識の精度向上を達成し、異速移動物体のリアルタイム認識により自己適応能力を実証した。",
+    "discussion_and_implications": "提案された閉ループ物理リザバーは、複雑な時空間信号のリアルタイムかつ省電力処理に新たな道を拓く。",
+    "relevance_to_my_research": "RC（リザバーコンピューティング）とKoopmanモデルを統合した動的生体信号適応型閉ループ制御器の実装に応用可能。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38363846</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1126/sciadv.adl1299</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Reservoir computing is a powerful neural network-based computing paradigm for spatiotemporal signal processing. Recently, physical reservoirs have been explored based on various electronic devices with outstanding efficiency. However, the inflexible temporal dynamics of these reservoirs have posed fundamental restrictions in processing spatiotemporal signals with various timescales. Here, we fabricated thin-film transistors with controllable temporal dynamics, which can be easily tuned with electrical operation signals and showed excellent cycle-to-cycle uniformity. Based on this, we constructed a temporal adaptive reservoir capable of extracting temporal information of multiple timescales, thereby achieving improved accuracy in the human-activity-recognition task. Moreover, by leveraging the former computing output to modify the hyperparameters, we constructed a closed-loop architecture that equips the reservoir computing system with temporal self-adaptability according to the current input. The adaptability is demonstrated by accurate real-time recognition of objects moving at diverse speed levels. This work provides an approach for reservoir computing systems to achieve real-time processing of spatiotemporal signals with compound temporal characteristics.",
+            "ja": "リザバーコンピューティングは、時空間信号処理のための強力なニューラルネットワークベースの計算パラダイムである。近年、優れた効率を持つ様々な電子デバイスに基づいて物理リザバーが探索されている。しかし、これらリザバーの柔軟性のない時間ダイナミクスは、多様な時間スケールを持つ時空間信号を処理する上で根本的な制限となっていた。本研究では、電気的操作信号で容易に調整可能であり、優れたサイクル間均一性を示す、時間ダイナミクスを制御可能な薄膜トランジスタを作製した。これに基づき、複数の時間スケールの時間情報を抽出可能な時間適応型リザバーを構築し、それにより人類行動認識タスクにおける精度向上を達成した。さらに、過去の計算出力を用いてハイパーパラメータを修正することにより、現在の入力に応じてリザバーコンピューティングシステムに時間的自己適応性を備えさせる閉ループアーキテクチャを構築した。この適応性は、多様な速度レベルで移動する物体の正確なリアルタイム認識によって実証された。本研究は、複合的な時間特性を持つ時空間信号のリアルタイム処理を実現するためのリザバーコンピューティングシステムへのアプローチを提供する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "spatiotemporal": {
+      "ipa": "/ˌspeɪ.ʃi.əʊˈtem.pər.əl/",
+      "pos": "adj",
+      "ja": "時空間の",
+      "nuance": "空間的配置と時間の経過が同時に変化する特性。"
+    },
+    "reservoir": {
+      "ipa": "/ˈrez.ə.vwɑːr/",
+      "pos": "noun",
+      "ja": "リザバー（蓄積器）",
+      "nuance": "非線形ダイナミクスを高次元空間に投影する固定計算層。"
+    },
+    "transistor": {
+      "ipa": "/trænˈzɪs.tər/",
+      "pos": "noun",
+      "ja": "トランジスタ",
+      "nuance": "電気信号の増幅やスイッチングを行う半導体素子。"
+    },
+    "adaptability": {
+      "ipa": "/əˌdæp.təˈbɪl.ə.ti/",
+      "pos": "noun",
+      "ja": "適応能",
+      "nuance": "入力環境の変化に応じて自らの動態を補正する能力。"
+    },
+    "hyperparameter": {
+      "ipa": "/ˈhaɪ.pə.pəˌræm.ɪ.tər/",
+      "pos": "noun",
+      "ja": "ハイパーパラメータ",
+      "nuance": "学習アルゴリズム自体の動作を制御する設定パラメータ。"
+    }
+  }
+}

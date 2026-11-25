@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-25-37119217",
+  "entry_type": "daily_paper",
+  "date": "2026-11-25",
+  "pmid": "37119217",
+  "pmcid": "PMC10157017",
+  "doi_url": "https://doi.org/10.9758/cpn.2023.21.2.252",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37119217/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10157017/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Clinical psychopharmacology and neuroscience : the official scientific journal of the Korean College of Neuropsychopharmacology (2023)",
+  "impact_factor": 3.2,
+  "doi": "10.9758/cpn.2023.21.2.252",
+  "title_en": "A Primer on Interoception and its Importance in Psychiatry.",
+  "title_ja": "内受容感覚の基礎と精神医学におけるその重要性",
+  "tags": [
+    "Interoception",
+    "Autonomic Nervous System",
+    "Vagus Nerve",
+    "Psychiatry"
+  ],
+  "summary": {
+    "problem": "精神疾患における身体内部信号の知覚（内受容感覚）異常の全容とメカニズムの系統的整理が不足している。",
+    "solution_and_method": "解剖学・生理学的経路、評価尺度、各種精神疾患（気分障害、不安症、依存症等）との関連性を包括的に総括したナラティブレビュー。",
+    "formula_block": "$$I_{acc} = 1 - \\frac{|N_{actual} - N_{reported}|}{N_{actual}}$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37119217</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.9758/cpn.2023.21.2.252</text>\n</svg>",
+    "key_results": "内受容感覚の多面的領域（正確性、気づき、評価等）を整理し、自律神経系・迷走神経を介した各精神疾患の病理との関連を明らかにした。",
+    "discussion_and_implications": "内受容感覚の評価は精神疾患の新たなバイオマーカーや標的治療法の開発に寄与する。",
+    "relevance_to_my_research": "脳-心臓連関や迷走神経刺激ダイナミクスを点過程モデルおよびKoopman制御で記述する際の理論的枠組みとして極めて重要である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37119217</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.9758/cpn.2023.21.2.252</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Interoception is the perception of signals from inside the body. It plays a significant role in the nervous, cardiovascular, respiratory, gastrointestinal, genitourinary, and endocrine systems. It is also closely related to the autonomic nervous system and inflammatory pathways and plays a significant role in our optimal functioning. Recently, interoception has gained more attention in neuropsychiatric research. Anatomical and physiological aspects of interoception like relevant brain areas, the role of the vagus nerve, and the autonomic nervous system are gradually being understood. Different facets of interoception like interoceptive attention, detection, magnitude, discrimination, accuracy, awareness, and appraisal have been proposed and their assessments and importance are being evaluated. Further, interoception is often dysregulated or abnormal in psychiatric disorders. It has been implicated in the psychopathology, etiopathogenesis, clinical features and treatment of mood, anxiety, psychotic, personality and addiction-related disorders. This narrative review attempts to provide a nuanced understanding of the pathway(s), components, functions, assessments, and problems of interoception and will help us to detect its disturbances and evaluate its impact on psychiatric disorders, leading to a better perspective and management. This will also advance interoception-related research.",
+            "ja": "内受容感覚（Interoception）は身体内部からの信号の知覚である。これは神経系、心血管系、呼吸器系、消化器系、泌尿生殖器系、内分泌系において重要な役割を果たしている。また、自律神経系や炎症経路とも密接に関連しており、私たちの最適な機能維持に重要な役割を果たしている。近年、内受容感覚は精神神経科学研究においてより一層の注目を集めている。関連する脳領域、迷走神経の役割、自律神経系といった内受容感覚の解剖学的・生理学的側面が徐々に解明されつつある。内受容感覚の注意、検出、強度、識別、正確性、気づき、評価といった多様な側面が提案され、それらの評価法と重要性が検証されている。さらに、内受容感覚は精神疾患においてしばしば調節障害を起こしているか異常を示している。気分障害、不安障害、精神病性障害、パーソナリティ障害、依存症関連障害の病理、病因発生、臨床的特徴、治療に関与していることが示されている。本ナラティブレビューは、内受容感覚の経路、構成要素、機能、評価、課題に関する詳細な理解を提供することを試みており、障害の検出や精神疾患への影響評価を可能にし、より良い見通しと管理につながる。これはまた内受容感覚関連研究を進展させるものである。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "interoception": {
+      "ipa": "/ˌɪn.tə.rəʊˈsep.ʃən/",
+      "pos": "noun",
+      "ja": "内受容感覚",
+      "nuance": "心拍や呼吸など体内の内臓感覚を脳が感知するシステム。"
+    },
+    "vagus": {
+      "ipa": "/ˈveɪ.ɡəs/",
+      "pos": "noun",
+      "ja": "迷走神経",
+      "nuance": "副交感神経の主要経路であり脳と内臓を結ぶ神経。"
+    },
+    "dysregulated": {
+      "ipa": "/dɪsˈreɡ.jə.leɪ.tɪd/",
+      "pos": "adj",
+      "ja": "制御不全の",
+      "nuance": "正常な生理的調節機構が破綻している状態。"
+    },
+    "etiopathogenesis": {
+      "ipa": "/ˌiː.ti.əʊˌpæθ.əˈdʒen.ə.sɪs/",
+      "pos": "noun",
+      "ja": "病因発生",
+      "nuance": "疾患の原因とそれが発症に至るメカニズム。"
+    },
+    "appraisal": {
+      "ipa": "/əˈpreɪ.zəl/",
+      "pos": "noun",
+      "ja": "評価・解釈",
+      "nuance": "感知した身体信号に対して脳が行う高次な評価。"
+    }
+  }
+}

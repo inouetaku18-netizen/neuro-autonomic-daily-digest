@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-25-32331857",
+  "entry_type": "daily_paper",
+  "date": "2026-11-25",
+  "pmid": "32331857",
+  "pmcid": "PMC7271902",
+  "doi_url": "https://doi.org/10.1016/j.tics.2020.03.005",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32331857/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271902/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Trends in cognitive sciences (2020)",
+  "impact_factor": 19.9,
+  "doi": "10.1016/j.tics.2020.03.005",
+  "title_en": "Pupil Size as a Window on Neural Substrates of Cognition.",
+  "title_ja": "認知の神経基盤を開く窓としての瞳孔径",
+  "tags": [
+    "Pupil Size",
+    "Locus Coeruleus",
+    "Superior Colliculus",
+    "Cognitive Function"
+  ],
+  "summary": {
+    "problem": "認知変化に伴う瞳孔径変化と、それを駆動する脳内複数の神経系サブストレートとの対応関係の網羅的解釈が課題であった。",
+    "solution_and_method": "PON（対光反射）、SC（定位反応）、LC-NE系（覚醒・認知）の3つの主要神経経路に焦点を当て、瞳孔応答の解釈モデルを体系的に整理した。",
+    "formula_block": "$$D(t) = \\int_{-\\infty}^{t} S(\\tau) h(t-\\tau) d\\tau$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 32331857</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.tics.2020.03.005</text>\n</svg>",
+    "key_results": "瞳孔径ダイナミクスがPON、SC、LC-NEの各系統の活動状態を分離して反映する機序と限界を解明した。",
+    "discussion_and_implications": "瞳孔径計測を通じて全脳的な神経ダイナミクスや覚醒レベルの非侵襲的評価精度が著しく向上する。",
+    "relevance_to_my_research": "LC-NE活性を示す瞳孔径データを自律神経（HRV）および脳波点過程モデルに組み込むことで、マルチモーダル制御系が構築できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 32331857</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.tics.2020.03.005</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Cognitively driven pupil modulations reflect certain underlying brain functions. What do these reflections tell us? Here, we review findings that have identified key roles for three neural systems: cortical modulation of the pretectal olivary nucleus (PON), which controls the pupillary light reflex; the superior colliculus (SC), which mediates orienting responses, including pupil changes to salient stimuli; and the locus coeruleus (LC)-norepinephrine (NE) neuromodulatory system, which mediates relationships between pupil-linked arousal and cognition. We discuss how these findings can inform the interpretation of pupil measurements in terms of activation of these neural systems. We also highlight caveats, open questions, and key directions for future experiments for improving these interpretations in terms of the underlying neural dynamics throughout the brain.",
+            "ja": "認知によって駆動される瞳孔調節は、特定の根底にある脳機能を反映している。これらの反映は何を物語っているのだろうか？本稿では、3つの神経系が果たす主要な役割を特定した知見をレビューする：(1) 瞳孔対光反射を制御する動眼脈絡膜前核（PON）の皮質修飾、(2) 顕著な刺激に対する瞳孔変化を含む定位反応を媒介する上丘（SC）、(3) 瞳孔に関連した覚醒と認知の関連性を媒介する青斑核-ノルアドレナリン（LC-NE）神経修飾系である。これらの知見が、これらの神経系の活性化の観点から瞳孔測定の解釈にどのように情報を提供できるかを議論する。また、脳全体の潜在的な神経ダイナミクスの観点からこれらの解釈を向上させるための注意事項、未解決の疑問、および将来の実験に向けた主要な方向性を強調する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "pretectal": {
+      "ipa": "/priːˈtek.təl/",
+      "pos": "adj",
+      "ja": "視蓋前区の",
+      "nuance": "中脳視蓋前部に位置し対光反射に関与する領域。"
+    },
+    "colliculus": {
+      "ipa": "/kəˈlɪk.jə.ləs/",
+      "pos": "noun",
+      "ja": "上丘",
+      "nuance": "視覚的定位やサッケード運動を制御する中脳構造。"
+    },
+    "noradrenaline": {
+      "ipa": "/ˌnɔːr.əˈdren.əl.ɪn/",
+      "pos": "noun",
+      "ja": "ノルアドレナリン",
+      "nuance": "覚醒、注意、ストレス応答に関与する神経伝達物質。"
+    },
+    "arousal": {
+      "ipa": "/əˈraʊ.zəl/",
+      "pos": "noun",
+      "ja": "覚醒度",
+      "nuance": "全般的な脳の興奮状態および全般性注意レベル。"
+    },
+    "caveat": {
+      "ipa": "/ˈkæv.i.æt/",
+      "pos": "noun",
+      "ja": "注意事項・但し書き",
+      "nuance": "データ解釈上の制限事項や過剰解釈を防ぐための警告。"
+    }
+  }
+}
