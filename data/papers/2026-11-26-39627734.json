@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-26-39627734",
+  "entry_type": "daily_paper",
+  "date": "2026-11-26",
+  "pmid": "39627734",
+  "pmcid": "PMC11616381",
+  "doi_url": "https://doi.org/10.1186/s12888-024-06334-6",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39627734/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11616381/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "BMC psychiatry (2024)",
+  "impact_factor": 4.4,
+  "doi": "10.1186/s12888-024-06334-6",
+  "title_en": "Abnormal nonlinear features of EEG microstate sequence in obsessive-compulsive disorder.",
+  "title_ja": "強迫性障害におけるEEGマイクロステートシーケンスの異常な非線形特性",
+  "tags": [
+    "EEG Microstates",
+    "Obsessive-Compulsive Disorder",
+    "Nonlinear Dynamics",
+    "Machine Learning"
+  ],
+  "summary": {
+    "problem": "OCD患者におけるEEGマイクロステートの研究結果の不一致、およびマイクロステートシーケンスの非線形特性の変化が不明であること。",
+    "solution_and_method": "48名のOCD患者と48名のHCの安静時EEGを解析。時間的パラメータに加え、サンプルエントロピー、Lempel-Ziv複雑度、ハースト指数を抽出し、機械学習で分類精度を評価。",
+    "formula_block": "$$H = \\frac{\\log(R/S)}{\\log(n)}$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39627734</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1186/s12888-024-06334-6</text>\n</svg>",
+    "key_results": "OCD群でマイクロステートA, B, Cの持続時間が減少、Dの出現頻度が増加。サンプルエントロピーとLempel-Ziv複雑度が増加、ハースト指数が減少。非線形特徴による分類精度は85%を達成。",
+    "discussion_and_implications": "マイクロステートシーケンスの非線形特性は、時間的指標よりも高い精度でOCDを識別可能であり、有力なバイオマーカーとなる可能性がある。",
+    "relevance_to_my_research": "脳波のマイクロステート（離散的な状態遷移）を点過程として捉え、その非線形複雑性をエントロピーやハースト指数で評価する手法は、脳心臓連関のダイナミクス解析に応用可能。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39627734</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1186/s12888-024-06334-6</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[BACKGROUND] At present, only a few studies have explored electroencephalography (EEG) microstates of patients with obsessive-compulsive disorder (OCD) and the results are inconsistent. Additionally, the nonlinear features of EEG microstate sequences contain rich information about the brain, yet how the nonlinear features of EEG microstate sequences abnormally change in patients with OCD is still unknown.\n\n[METHODS] Resting-state EEG data were collected from 48 OCD patients and macheted 48 healthy controls (HC). Subsequently, EEG microstate analysis was used to extract the microstate temporal parameters (duration, occurrence, coverage) and nonlinear features of EEG microstate sequences (sample entropy, Lempel-Ziv complexity, Hurst index). Finally, the temporal parameters and nonlinear features of EEG microstate sequences were sent to three kinds of machine learning models to classify OCD patients.\n\n[RESULTS] Both groups obtained four typical EEG microstate topographies. The duration of microstates A, B, and C in OCD patients decreased significantly, while the occurrence of microstate D increased significantly compared to HC. Sample entropy and Lempel-Ziv complexity of microstate sequences in OCD patients increased significantly, while Hurst index decreased significantly compared to HC. The classification accuracy using the nonlinear features of microstate sequences reached up to 85%, significantly higher than that based on microstate temporal parameter models.\n\n[CONCLUSION] This study provides supplementary findings on EEG microstates in OCD patients with a larger sample size. We found that the nonlinear features of EEG microstate sequences in OCD patients can serve as potential electrophysiological biomarkers for distinguishing OCD patients.",
+            "ja": "現在、強迫性障害（OCD）患者の脳波（EEG）マイクロステートを調査した研究はわずかであり、その結果も一貫していない。さらに、EEGマイクロステートシーケンスの非線形特性には脳に関する豊富な情報が含まれているが、OCD患者においてこれらの特性がどのように異常に変化するかは依然として不明である。本研究では、48名のOCD患者と、それに対応する48名の健常対照群（HC）から安静時EEGデータを収集した。続いて、EEGマイクロステート分析を用いて、マイクロステートの時間的パラメータ（持続時間、出現頻度、被覆率）およびマイクロステートシーケンスの非線形特性（サンプルエントロピー、Lempel-Ziv複雑度、ハースト指数）を抽出した。最後に、これらのパラメータを3種類の機械学習モデルに投入し、OCD患者の分類を行った。結果として、両群ともに4つの典型的なEEGマイクロステートトポグラフィが得られた。OCD患者では、HCと比較してマイクロステートA、B、Cの持続時間が有意に減少し、マイクロステートDの出現頻度が有意に増加した。また、OCD患者のマイクロステートシーケンスにおけるサンプルエントロピーとLempel-Ziv複雑度は有意に増加し、ハースト指数は有意に減少した。非線形特性を用いた分類精度は最大85%に達し、時間的パラメータに基づくモデルよりも有意に高かった。結論として、本研究はより大きなサンプルサイズでOCD患者のEEGマイクロステートに関する補足的な知見を提供した。EEGマイクロステートシーケンスの非線形特性は、OCD患者を識別するための潜在的な電気生理学的バイオマーカーとして機能し得ることが示された。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "microstate": {
+      "ipa": "/ˈmaɪkroʊˌsteɪt/",
+      "pos": "noun",
+      "ja": "マイクロステート",
+      "nuance": "脳波のトポグラフィがミリ秒単位で安定する準安定的な状態。"
+    },
+    "sample entropy": {
+      "ipa": "/ˈsæmpəl ˈɛntrəpi/",
+      "pos": "noun",
+      "ja": "サンプルエントロピー",
+      "nuance": "時系列データの複雑性や不規則性を測定する指標。"
+    },
+    "lempel-ziv complexity": {
+      "ipa": "/ˈlɛmpɛl zɪv kəmˈplɛksɪti/",
+      "pos": "noun",
+      "ja": "レンペル・ジヴ複雑度",
+      "nuance": "有限のシーケンス内での新しいパターンの出現率に基づく複雑性の尺度。"
+    },
+    "hurst index": {
+      "ipa": "/hɜːrst ˈɪndɛks/",
+      "pos": "noun",
+      "ja": "ハースト指数",
+      "nuance": "時系列の長期記憶性や自己相関の強さを表す指標。"
+    },
+    "topography": {
+      "ipa": "/təˈpɒɡrəfi/",
+      "pos": "noun",
+      "ja": "トポグラフィ（地形図）",
+      "nuance": "頭皮上における電位分布の空間的パターン。"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-26-39084723",
+  "entry_type": "daily_paper",
+  "date": "2026-11-26",
+  "pmid": "39084723",
+  "pmcid": "PMC11292161",
+  "doi_url": "https://doi.org/10.1016/j.ccep.2023.12.001",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39084723/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11292161/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Cardiac electrophysiology clinics (2024)",
+  "impact_factor": 3.5,
+  "doi": "10.1016/j.ccep.2023.12.001",
+  "title_en": "Non-invasive Neuromodulation of Arrhythmias.",
+  "title_ja": "不整脈の非侵襲的ニューロモデュレーション",
+  "tags": [
+    "Neuromodulation",
+    "Arrhythmia",
+    "Autonomic Nervous System",
+    "Neurocardiac Axis"
+  ],
+  "summary": {
+    "problem": "不整脈治療における自律神経介入の重要性は高いが、非侵襲的な手法の最適化や臨床適用の障壁が残っている。",
+    "solution_and_method": "神経心臓軸上の様々な標的に対する非侵襲的刺激技術（迷走神経刺激等）の治療効果に関する既存研究のレビュー。",
+    "formula_block": "$$\\text{Effect} = \\int_{t_0}^{t_1} f(\\text{stim}_{param}, \\text{state}_{autonomic}) dt$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39084723</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.ccep.2023.12.001</text>\n</svg>",
+    "key_results": "神経心臓軸の複数部位への介入が不整脈抑制に有効であることの確認、および刺激パラメータ最適化の必要性の特定。",
+    "discussion_and_implications": "非侵襲的ニューロモデュレーションは有望な治療選択肢であるが、個々の患者に合わせたパラメータ設定が今後の普及の鍵となる。",
+    "relevance_to_my_research": "迷走神経刺激などの介入を「制御入力」と見なし、Koopman制御理論を用いて不整脈を抑制する閉ループシステムの構築に寄与する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39084723</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.ccep.2023.12.001</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The autonomic nervous system plays a central role in the pathogenesis of arrhythmias. Preclinical and clinical studies have demonstrated the therapeutic effect of neuromodulation at multiple anatomic targets across the neurocardiac axis for the treatment of arrhythmias. In this review, we discuss the rationale and clinical application of noninvasive neuromodulation techniques in treating arrhythmias and explore associated barriers and future directions, including optimization of stimulation parameters and patient selection.",
+            "ja": "自律神経系は不整脈の病態形成において中心的な役割を果たしている。前臨床および臨床研究により、不整脈の治療のために神経心臓軸（neurocardiac axis）にわたる複数の解剖学的標的におけるニューロモデュレーションの治療効果が実証されてきた。本レビューでは、不整脈治療における非侵襲的ニューロモデュレーション技術の論理的根拠と臨床応用について議論し、刺激パラメータの最適化や患者選択を含む、関連する障壁と将来の方向性を探る。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "neuromodulation": {
+      "ipa": "/ˌnjʊəroʊˌmɒdjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "ニューロモデュレーション",
+      "nuance": "電気的または化学的刺激を用いて神経活動を調節する技術。"
+    },
+    "arrhythmia": {
+      "ipa": "/əˈrɪðmiə/",
+      "pos": "noun",
+      "ja": "不整脈",
+      "nuance": "心拍の調律が乱れた状態の総称。"
+    },
+    "neurocardiac axis": {
+      "ipa": "/ˌnjʊəroʊˈkɑːrdiæk ˈæksɪs/",
+      "pos": "noun",
+      "ja": "神経心臓軸",
+      "nuance": "脳から心臓に至る自律神経系のネットワーク経路。"
+    },
+    "pathogenesis": {
+      "ipa": "/ˌpæθəˈdʒɛnəsɪs/",
+      "pos": "noun",
+      "ja": "病態形成（発症機序）",
+      "nuance": "疾患が発生し、進行するメカニズム。"
+    },
+    "noninvasive": {
+      "ipa": "/ˌnɒnɪnˈveɪsɪv/",
+      "pos": "adj",
+      "ja": "非侵襲的な",
+      "nuance": "皮膚を切開したり体内に器具を挿入したりせずに、体の外側から行う処置。"
+    }
+  }
+}

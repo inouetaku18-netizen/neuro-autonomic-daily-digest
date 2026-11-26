@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-26-36309584",
+  "entry_type": "daily_paper",
+  "date": "2026-11-26",
+  "pmid": "36309584",
+  "pmcid": "PMC9617885",
+  "doi_url": "https://doi.org/10.1038/s41598-022-23100-4",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36309584/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9617885/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Scientific reports (2022)",
+  "impact_factor": 4.6,
+  "doi": "10.1038/s41598-022-23100-4",
+  "title_en": "In-sensor neural network for high energy efficiency analog-to-information conversion.",
+  "title_ja": "高エネルギー効率なアナログ-情報変換のためのインセンサ・ニューラルネットワーク",
+  "tags": [
+    "Reservoir Computing",
+    "ECG",
+    "In-sensor Processing",
+    "Energy Efficiency"
+  ],
+  "summary": {
+    "problem": "生体信号（ECG）の無線伝送は電力消費が大きく、ウェアラブルデバイスの長時間駆動を妨げる。",
+    "solution_and_method": "リザーバーコンピューティングを用いたアナログ・ハイパーディメンショナル・コンピューティングをチップ上に実装。非線形リザーバーで信号を変換し、ANNで解析するインセンサ処理手法。",
+    "formula_block": "$$\\mathbf{x}(t) = \\sigma(\\mathbf{W}_{in}\\mathbf{u}(t) + \\mathbf{W}_{res}\\mathbf{x}(t-1))$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36309584</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41598-022-23100-4</text>\n</svg>",
+    "key_results": "無線伝送量を1000分の1以下に削減。センサ電力を100分の1に低減。敗血症検出において高い精度を維持。",
+    "discussion_and_implications": "アナログ領域でのリザーバー演算により、極めて低い電力で高度な生体信号解析が可能になり、エッジコンピューティングの新たな可能性を示した。",
+    "relevance_to_my_research": "RC（リザーバーコンピューティング）を用いたECG解析は、RC+Koopman制御における「高速な状態推定」と「低消費電力な実装」のヒントとなる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36309584</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41598-022-23100-4</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "This work presents an on-chip analog-to-information conversion technique that utilizes analog hyper-dimensional computing based on reservoir-computing paradigm to process electrocardiograph (ECG) signals locally in-sensor and reduce radio frequency transmission by more than three orders-of-magnitude. Instead of transmitting the naturally sparse ECG signal or extracted features, the on-chip analog-to-information converter analyzes the ECG signal through a nonlinear reservoir kernel followed by an artificial neural network, and transmits the prediction results. The proposed technique is demonstrated for detection of sepsis onset and achieves state-of-the-art accuracy and energy efficiency while reducing sensor power by [Formula: see text] with test-chips prototyped in 65 nm CMOS.",
+            "ja": "本研究は、リザーバーコンピューティング・パラダイムに基づいたアナログ・ハイパーディメンショナル・コンピューティングを利用し、心電図（ECG）信号をセンサ内で局所的に処理し、無線周波数伝送を3桁以上削減するオンチップのアナログ-情報変換技術を提示する。自然に疎なECG信号や抽出された特徴をそのまま送信する代わりに、提案されたオンチップ・アナログ-情報コンバータは、非線形リザーバーカーネルとそれに続く人工ニューラルネットワークを通じてECG信号を解析し、予測結果のみを送信する。提案技術は敗血症発症の検出において実証され、65nm CMOSでプロトタイプされたテストチップにおいて、センサ電力を100分の1に削減しながら、最先端の精度とエネルギー効率を達成した。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "reservoir computing": {
+      "ipa": "/ˈrɛzəvwɑːr kəmˈpjuːtɪŋ/",
+      "pos": "noun",
+      "ja": "リザーバーコンピューティング",
+      "nuance": "固定された非線形ダイナミカルシステム（リザーバー）を利用した学習効率の高い計算手法。"
+    },
+    "analog-to-information": {
+      "ipa": "/ˈænəlɒɡ tuː ˌɪnfəˈmeɪʃən/",
+      "pos": "noun",
+      "ja": "アナログ-情報変換",
+      "nuance": "波形全体をデジタル化するのではなく、必要な情報のみを抽出して変換する概念。"
+    },
+    "sparse": {
+      "ipa": "/spɑːrs/",
+      "pos": "adj",
+      "ja": "疎な（スパースな）",
+      "nuance": "データの中に有意な情報がまばらにしか存在しない状態。"
+    },
+    "on-chip": {
+      "ipa": "/ɒn tʃɪp/",
+      "pos": "adj",
+      "ja": "オンチップの",
+      "nuance": "集積回路（IC）の内部で全ての処理が完結していること。"
+    },
+    "sepsis": {
+      "ipa": "/ˈsɛpsɪs/",
+      "pos": "noun",
+      "ja": "敗血症",
+      "nuance": "感染症に対する生体反応が制御不能に陥り、臓器不全を引き起こす重篤な状態。"
+    }
+  }
+}

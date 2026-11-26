@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-26-38061018",
+  "entry_type": "daily_paper",
+  "date": "2026-11-26",
+  "pmid": "38061018",
+  "pmcid": "PMC11103614",
+  "doi_url": "https://doi.org/10.1146/annurev-physiol-042222-023455",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38061018/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11103614/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Annual review of physiology (2024)",
+  "impact_factor": 15.0,
+  "doi": "10.1146/annurev-physiol-042222-023455",
+  "title_en": "The Coding Logic of Interoception.",
+  "title_ja": "内受容感覚の符号化ロジック",
+  "tags": [
+    "Interoception",
+    "Homeostasis",
+    "Neural Coding",
+    "Autonomic Regulation"
+  ],
+  "summary": {
+    "problem": "外受容感覚（視覚・聴覚等）に比べ、内受容感覚（体内信号の感知）がシステムレベルでどのように符号化されているかの理解が不足している。",
+    "solution_and_method": "器官細胞、末梢神経、中枢神経系にわたる内受容システムの組織化と、信号伝達のユニークな特徴に関する包括的レビュー。",
+    "formula_block": "$$R_{coding} = f(C_{mech}, C_{chem}, C_{horm})$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38061018</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1146/annurev-physiol-042222-023455</text>\n</svg>",
+    "key_results": "内受容システムが機械的・化学的・ホルモン的・病理学的信号を統合し、恒常性維持や行動調節に寄与するメカニズムの概念的整理。",
+    "discussion_and_implications": "内受容の符号化ロジックを解明することは、自律神経制御や精神機能の理解を深めるための基盤となる。",
+    "relevance_to_my_research": "脳心臓連関における「心臓から脳へのフィードバック」の符号化原理を理解することは、点過程モデルにおける入力信号の定義に不可欠。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38061018</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1146/annurev-physiol-042222-023455</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Interoception, the ability to precisely and timely sense internal body signals, is critical for life. The interoceptive system monitors a large variety of mechanical, chemical, hormonal, and pathological cues using specialized organ cells, organ innervating neurons, and brain sensory neurons. It is important for maintaining body homeostasis, providing motivational drives, and regulating autonomic, cognitive, and behavioral functions. However, compared to external sensory systems, our knowledge about how diverse body signals are coded at a system level is quite limited. In this review, we focus on the unique features of interoceptive signals and the organization of the interoceptive system, with the goal of better understanding the coding logic of interoception.",
+            "ja": "内受容感覚、すなわち内部の身体信号を正確かつタイムリーに感知する能力は、生命にとって極めて重要である。内受容システムは、特殊な器官細胞、器官を支配するニューロン、および脳の感覚ニューロンを使用して、多種多様な機械的、化学的、ホルモン的、および病理学的な手がかりを監視している。これは、身体の恒常性を維持し、動機付けのドライブを提供し、自律神経、認知、および行動機能を調節するために重要である。しかし、外部感覚システムと比較して、多様な身体信号がシステムレベルでどのように符号化されているかについての我々の知識は非常に限られている。本レビューでは、内受容信号のユニークな特徴と内受容システムの組織化に焦点を当て、内受容の符号化ロジックをより良く理解することを目指す。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "interoception": {
+      "ipa": "/ˌɪntəroʊˈsɛpʃən/",
+      "pos": "noun",
+      "ja": "内受容感覚",
+      "nuance": "体内の生理状態（心拍、空腹、痛み等）を感知する感覚。"
+    },
+    "homeostasis": {
+      "ipa": "/ˌhoʊmioʊˈsteɪsɪs/",
+      "pos": "noun",
+      "ja": "恒常性（ホメオスタシス）",
+      "nuance": "内部環境を一定の状態に維持しようとする生物学的プロセス。"
+    },
+    "innervating": {
+      "ipa": "/ˈɪnərˌveɪtɪŋ/",
+      "pos": "adj",
+      "ja": "神経支配している",
+      "nuance": "特定の器官や組織に神経を供給し、信号を伝達している状態。"
+    },
+    "coding logic": {
+      "ipa": "/ˈkoʊdɪŋ ˈlɒdʒɪk/",
+      "pos": "noun",
+      "ja": "符号化ロジック",
+      "nuance": "感覚情報が神経活動のパターンとして変換・表現される規則性。"
+    },
+    "motivational drives": {
+      "ipa": "/ˌmoʊtɪˈveɪʃənəl draɪvz/",
+      "pos": "noun",
+      "ja": "動機付けのドライブ",
+      "nuance": "生存に必要な行動（摂食、飲水等）を促す内部的な欲求。"
+    }
+  }
+}

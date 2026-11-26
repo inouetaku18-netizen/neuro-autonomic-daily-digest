@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-26-36568110",
+  "entry_type": "daily_paper",
+  "date": "2026-11-26",
+  "pmid": "36568110",
+  "pmcid": "PMC9782449",
+  "doi_url": "https://doi.org/10.3389/fendo.2022.1024844",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36568110/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9782449/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Frontiers in endocrinology (2022)",
+  "impact_factor": 5.2,
+  "doi": "10.3389/fendo.2022.1024844",
+  "title_en": "Cardiovascular autonomic modulation differences between moderate-intensity continuous and high-intensity interval aerobic training in women with PCOS: A randomized trial.",
+  "title_ja": "多嚢胞性卵巣症候群（PCOS）の女性における中強度持続的トレーニングと高強度インターバルトレーニングの心血管自律神経調節の差異：ランダム化比較試験",
+  "tags": [
+    "PCOS",
+    "Heart Rate Variability",
+    "HIIT",
+    "Autonomic Modulation"
+  ],
+  "summary": {
+    "problem": "PCOS患者において、HIITがMICTよりも心血管自律神経制御の改善に優れているかどうかが不明である。",
+    "solution_and_method": "PCOS女性を対象とした16週間のランダム化比較試験。MICTとHIITの効果を、代謝指標、体力、および線形・非線形（シンボリック解析）HRVを用いて比較。",
+    "formula_block": "$$P(s_1, s_2, s_3) = \\frac{N(pattern)}{N(total)}$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36568110</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fendo.2022.1024844</text>\n</svg>",
+    "key_results": "両運動群で安静時心拍数とテストステロンが減少、VO2peakが増加。迷走神経調節の改善は非線形解析でのみ検出されたが、MICTとHIITの間に有意な群間差はなし。",
+    "discussion_and_implications": "HIITとMICTは同等の治療効果を持ち、患者の選択肢を広げる。非線形HRV解析が自律神経の変化を捉える上で感度が高いことが示唆された。",
+    "relevance_to_my_research": "非線形シンボリック解析を用いたHRV評価は、従来の線形指標では捉えきれない自律神経動態を可視化する。これは非線形HRV解析の妥当性を支持する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36568110</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fendo.2022.1024844</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[BACKGROUND] Moderate-intensity continuous training (MICT) is strongly recommended for polycystic ovarian syndrome (PCOS) treatment. However, recent studies have suggested that high-intensity interval training (HIIT) would promote great benefits for cardiac autonomic control. Therefore, we investigated whether the benefits of HIIT related to cardiovascular autonomic control were greater than those of MICT in women with PCOS.\n\n[METHODS] Women with PCOS were randomly allocated through a blind draw into three groups: control, MICT, and HIIT. The control group did not undergo exercise, whereas those in the MICT and HIIT groups underwent 16 weeks of aerobic physical training. All groups were evaluated before and after the 16 weeks of intervention in the following aspects: quantification of serum lipids, testosterone, fasting insulin and blood glucose; physical fitness through cardiopulmonary testing; analysis of heart rate variability (HRV) by linear (time domain and frequency domain) and non-linear (symbolic analysis) methods, analysis of blood pressure variability (BPV) and spontaneous baroreflex sensitivity (BRS).\n\n[RESULTS] The final analysis, each group comprised 25 individuals. All groups had similar baseline parameters. After 16 weeks, intragroup comparison showed that the MICT and HIIT groups had a reduction in baseline heart rate (P < 0.001; P < 0.001, respectively) and testosterone levels P < 0.037; P < 0.012, respectively) associated with an increase in VO2peak (MICT, P < 0.001; HIIT, P < 0.001). The MICT (P < 0.36) and HIIT (P < 0.17) groups also showed an increase in cardiac vagal modulation, however only observed in the non-linear analysis. The intergroup comparison showed no differences between the MICT and HIIT groups in any of the hormonal, metabolic and autonomic parameters evaluated, including testosterone, peak oxygen uptake (VO2peak), HRV, BPV and BRS.\n\n[CONCLUSION] HIIT and MICT showed similar results for the different parameters evaluated. This suggests that both training protocols can be recommended for the treatment of PCOS. Brazilian Clinical Trials Registry (RBR-78qtwy).",
+            "ja": "背景：多嚢胞性卵巣症候群（PCOS）の治療には中強度持続的トレーニング（MICT）が強く推奨されている。しかし、近年の研究では、高強度インターバルトレーニング（HIIT）が心臓自律神経制御に大きな利益をもたらす可能性が示唆されている。そこで我々は、PCOS女性においてHIITによる心血管自律神経制御の利益がMICTよりも大きいかどうかを調査した。方法：PCOS女性を、対照群、MICT群、HIIT群の3群にランダムに割り当てた。対照群は運動を行わず、MICT群とHIIT群は16週間の有酸素運動トレーニングを行った。全群について、介入の前後で血清脂質、テストステロン、空腹時インスリン、血糖値の定量、心肺運動負荷試験による体力評価、線形（時間領域および周波数領域）および非線形（シンボリック解析）手法による心拍変動（HRV）解析、血圧変動（BPV）解析、および自発的動脈受容体反射感受性（BRS）の評価を行った。結果：最終的な解析対象は各群25名であった。全群のベースラインパラメータは同様であった。16週間後、群内比較において、MICT群とHIIT群は安静時心拍数の減少、テストステロンレベルの低下、および最高酸素摂取量（VO2peak）の増加を示した。MICT群とHIIT群は心臓迷走神経調節の増加も示したが、これは非線形解析においてのみ観察された。群間比較では、テストステロン、VO2peak、HRV、BPV、BRSを含む評価されたホルモン、代謝、自律神経パラメータのいずれにおいても、MICT群とHIIT群の間に差は認められなかった。結論：HIITとMICTは、評価された異なるパラメータに対して同様の結果を示した。これは、両方のトレーニングプロトコルがPCOSの治療に推奨され得ることを示唆している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "autonomic modulation": {
+      "ipa": "/ˌɔːtəˈnɒmɪk ˌmɒdjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "自律神経調節",
+      "nuance": "交感神経と副交感神経のバランスによる生理機能の調整。"
+    },
+    "symbolic analysis": {
+      "ipa": "/sɪmˈbɒlɪk əˈnæləsɪs/",
+      "pos": "noun",
+      "ja": "シンボリック解析",
+      "nuance": "時系列を記号列に変換し、その出現パターンから非線形ダイナミクスを評価する手法。"
+    },
+    "vagal modulation": {
+      "ipa": "/ˈveɪɡəl ˌmɒdjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "迷走神経調節",
+      "nuance": "副交感神経系（迷走神経）による心拍数抑制などの制御作用。"
+    },
+    "baroreflex sensitivity": {
+      "ipa": "/ˌbærəʊˈriːflɛks ˌsɛnsɪˈtɪvɪti/",
+      "pos": "noun",
+      "ja": "動脈受容体反射感受性",
+      "nuance": "血圧変化に対する心拍数調節の応答効率。"
+    },
+    "randomized trial": {
+      "ipa": "/ˈrændəmaɪzd ˈtraɪəl/",
+      "pos": "noun",
+      "ja": "ランダム化比較試験",
+      "nuance": "対象を無作為に割り当てて介入効果を検証する臨床研究手法。"
+    }
+  }
+}
