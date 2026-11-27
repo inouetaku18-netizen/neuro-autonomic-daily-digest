@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-27-39139426",
+  "entry_type": "daily_paper",
+  "date": "2026-11-27",
+  "pmid": "39139426",
+  "pmcid": "PMC11317333",
+  "doi_url": "https://doi.org/10.31083/j.rcm2507266",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39139426/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11317333/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Reviews in cardiovascular medicine (2024)",
+  "impact_factor": 3.5,
+  "doi": "10.31083/j.rcm2507266",
+  "title_en": "Pulse Wave Velocity: Methodology, Clinical Applications, and Interplay with Heart Rate Variability.",
+  "title_ja": "脈波伝播速度：測定手法、臨床応用、および心拍変動との相互作用",
+  "tags": [
+    "脈波伝播速度（PWV）",
+    "心拍変動（HRV）",
+    "血管生体力学",
+    "自律神経系"
+  ],
+  "summary": {
+    "problem": "PWV測定法（圧平法、超音波、MRI、PAT/PTT等）の不統一と、交感神経緊張変化などの撹乱要因により、評価結果の標準化と臨床応用が制限されていること。",
+    "solution_and_method": "PWVの測定手法や定量的指標（PTT/PAT）の文脈整理、交感神経系要因の影響、および心臓自律神経機能を示すHRVと血管動態を示すPWVとの相関に関する多角的なレビュー。",
+    "formula_block": "$$PWV = \\frac{L}{PTT}$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39139426</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.31083/j.rcm2507266</text>\n</svg>",
+    "key_results": "PWVとHRVの間に緊密な双方向の関係が存在し、心臓自律神経機能と動脈硬化度が相互に影響を及ぼし合っていることが示された。",
+    "discussion_and_implications": "PWVとHRVを組み合わせたマルチパラメタ解析をAIアルゴリズムへ統合することで、高精度で個別化された心血管リスク評価が可能になる。",
+    "relevance_to_my_research": "心臓自律神経（HRV）と血管力学（PWV/PTT）の相互作用は、脳-心臓-血管系の点過程モデリングや閉ループ制御系の状態変数設定に直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39139426</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.31083/j.rcm2507266</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Pulse wave velocity (PWV) has been established as a promising biomarker in cardiovascular diagnostics, providing deep insights into vascular health and cardiovascular risk. Defined as the velocity at which the mechanical wave propagates along the arterial wall, PWV represents a useful surrogate marker for arterial vessel stiffness. PWV has garnered clinical attention, particularly in monitoring patients suffering from vascular diseases such as hypertension and diabetes mellitus. Its utility extends to preventive cardiology, aiding in identifying and stratifying cardiovascular risk. Despite the development of various measurement techniques, direct or indirect tonometry, Doppler ultrasound, oscillometric analysis, and magnetic resonance imaging (MRI), methodological variability and lack of standardization lead to inconsistencies in PWV assessment. In addition, PWV can be estimated through surrogate parameters, such as pulse arrival or pulse transit times, although this heterogeneity limits standardization and, therefore, its clinical use. Furthermore, confounding factors, such as variations in sympathetic tone, strongly influence PWV readings, thereby necessitating careful control during assessments. The bidirectional relationship between heart rate variability (HRV) and PWV underscores the interplay between cardiac autonomic function and vascular health, suggesting that alterations in one could directly influence the other. Future research should prioritize the standardization and increase comparability of PWV measurement techniques and explore the complex physiological variables influencing PWV. Integrating multiple physiological parameters such as PWV and HRV into algorithms based on artificial intelligence holds immense promise for advancing personalized vascular health assessments and cardiovascular care.",
+            "ja": "脈波伝播速度（PWV）は、心血管診断において有望なバイオマーカーとして確立されており、血管の健康状態や心血管リスクに関する深い洞察を提供する。動脈壁に沿って機械的波が伝播する速度として定義されるPWVは、動脈血管の硬化度を表す有用なサロゲートマーカーである。PWVは、特に高血圧や糖尿病などの血管疾患に苦しむ患者のモニタリングにおいて臨床的注目を集めてきた。その有用性は予防循環器学にも及び、心血管リスクの特定と層別化に役立つ。直接的または間接的圧平測定法、ドップラー超音波、オシロメトリック解析、磁気共鳴画像法（MRI）など様々な測定技術の開発にもかかわらず、手法の多様性と標準化の欠如がPWV評価の不一致を引き起こしている。さらに、PWVは脈波到達時間や脈波伝播時間などのサロゲートパラメータを通じて推計できるが、この異質性が標準化を制限し、臨床利用を阻害している。加えて、交感神経緊張の変化などの撹乱要因がPWV測定値に強く影響するため、評価時には慎重な制御が必要となる。心拍変動（HRV）とPWVの双方向の関係は、心臓自律神経機能と血管の健康状態との相互作用を強調しており、一世代の変化が他方に直接影響を与える可能性を示唆している。今後の研究では、PWV測定技術の標準化と比較可能性の向上を優先し、PWVに影響を与える複雑な生理的変数を探求すべきである。PWVやHRVなどの複数の生理学的パラメータを人工知能に基づくアルゴリズムに統合することは、個別化された血管健康評価および心血管ケアを進展させる上で絶大な期待が持てる。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "pulse wave velocity": {
+      "ipa": "/pʌls weɪv vɪˈlɒsɪti/",
+      "pos": "noun",
+      "ja": "脈波伝播速度",
+      "nuance": "血管壁を伝わる圧脈波の速度で動脈硬化の指標"
+    },
+    "tonometry": {
+      "ipa": "/təˈnɒmɪtri/",
+      "pos": "noun",
+      "ja": "圧平測定法",
+      "nuance": "皮膚表面から動脈圧波形を非侵襲的に記録する手法"
+    },
+    "confounding": {
+      "ipa": "/kənˈfaʊndɪŋ/",
+      "pos": "adj",
+      "ja": "撹乱する",
+      "nuance": "測定変数と標的現象の因果関係を歪める交感神経変化等の要因"
+    },
+    "surrogate": {
+      "ipa": "/ˈsʌrəɡət/",
+      "pos": "noun",
+      "ja": "代替指標",
+      "nuance": "直接測定の代わりに用いられる生理学的推定パラメータ"
+    },
+    "autonomic": {
+      "ipa": "/ˌɔːtəˈnɒmɪk/",
+      "pos": "adj",
+      "ja": "自律神経の",
+      "nuance": "不随意な循環・呼吸機能を調整する神経系に関する"
+    }
+  }
+}

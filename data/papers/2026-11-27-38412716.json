@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-27-38412716",
+  "entry_type": "daily_paper",
+  "date": "2026-11-27",
+  "pmid": "38412716",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1016/j.biopha.2024.116344",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38412716/",
+  "pmc_url": "",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie (2024)",
+  "impact_factor": 6.9,
+  "doi": "10.1016/j.biopha.2024.116344",
+  "title_en": "Preventive noninvasive vagal nerve stimulation reduces insufficient sleep-induced depression by improving the autonomic nervous system.",
+  "title_ja": "予防的な非侵襲的迷走神経刺激は自律神経系を改善することにより睡眠不足誘発性うつ病を軽減する",
+  "tags": [
+    "迷走神経刺激（taVNS）",
+    "睡眠剥奪",
+    "心拍変動（HRV）",
+    "神経炎症"
+  ],
+  "summary": {
+    "problem": "睡眠不足によるうつ病発症における自律神経不均衡の媒介作用および予防的迷走神経刺激（taVNS）の神経免疫的介入メカニズムが未解明であること。",
+    "solution_and_method": "ヒト臨床データ（睡眠時間・うつスコア・HRV/RMSSD）の集団解析と、慢性睡眠剥奪動物モデルに対する予防的taVNS介入実験。HRV、炎症性サイトカイン（IL-1β, IL-6）、膠細胞活性化、尾懸垂テスト（TST）を評価。",
+    "formula_block": "$$RMSSD = \\sqrt{\\frac{1}{N-1}\\sum_{i=1}^{N-1}(RR_{i+1}-RR_i)^2}$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38412716</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.biopha.2024.116344</text>\n</svg>",
+    "key_results": "短時間睡眠はうつスコア悪化およびRMSSD低下と有意に相関。睡眠剥奪によるHRV低下・神経炎症（IL-1β/IL-6増強、アストロサイト/ミクログリア活性化）・うつ様行動は予防的taVNSにより大幅に抑制された。",
+    "discussion_and_implications": "予防的taVNSは迷走神経活動を高め自律神経バランスと中枢炎症を正常化することで睡眠剥奪性うつ病を予防する。HRVはVNS療法のバイオマーカーとして有効である。",
+    "relevance_to_my_research": "経皮耳介迷走神経刺激（taVNS）による自律神経・中枢炎症の制御は、自律神経フィードバックを用いた脳-心臓閉ループ制御アルゴリズムの直接的な実験モデルとなる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38412716</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.biopha.2024.116344</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[BACKGROUND] Depression is closely linked to an imbalance in the autonomic nervous system (ANS). However, the role of this imbalance in mediating the effects of sleep deprivation (SD) and vagus nerve stimulation (VNS) on emotional well-being is not fully understood.\n\n[METHODS] A population-based analysis was conducted to explore the relationship between sleep duration, depression scores, and heart rate variability (HRV). Additionally, the chronic SD mouse model was established to assess the impact of preventive transcutaneous auricular VNS (taVNS) on pathological and behavioral changes.\n\n[RESULTS] Our study found a significant link between sleep duration, depression severity, and HRV. Shorter sleep duration was associated with higher depression scores and lower RMSSD (a measure of HRV). In our rat model, insufficient sleep consistently impaired HRV. This effect was mitigated by taVNS, accompanied by corresponding changes in levels of IL-1β and IL-6, astrocyte and microglia activation, and tail suspension times.\n\n[CONCLUSIONS] Using VNS as a preventive treatment for depression-risk individuals with insufficient sleep shows promise. It not only broadens the potential applications of VNS but also sheds light on its mechanism-particularly its role in enhancing vagal nerve function and balancing the ANS, as evidenced by HRV measurements.",
+            "ja": "［背景］うつ病は自律神経系（ANS）の不均衡と密接に関連している。しかし、睡眠剥奪（SD）および迷走神経刺激（VNS）が感情的な健康に与える影響を媒介するこの不均衡の役割は完全には解明されていない。［方法］睡眠時間、うつ病スコア、および心拍変動（HRV）の関係を探るために、集団ベースの解析が実施された。さらに、予防的な経皮耳介迷走神経刺激（taVNS）が病理学的および行動的変化に与える影響を評価するために、慢性SDマウスモデルが確立された。［結果］本研究では、睡眠時間、うつ病の重症度、およびHRVの間に有意な関連性が発見された。睡眠時間が短いほど、うつ病スコアが高く、RMSSD（HRVの指標）が低かった。ラットモデル（※マウス/ラットモデル）において、睡眠不足は一貫してHRVを障害した。この効果はtaVNSによって軽減され、それに伴いIL-1βおよびIL-6のレベル、アストロサイトおよびミクログリアの活性化、ならびに尾懸垂時間の対応する変化が観察された。［結論］睡眠不足を抱えるうつ病リスク個体に対する予防的治療としてVNSを使用することは有望である。これはVNSの潜在的な応用範囲を広げるだけでなく、HRV測定によって証明されたように、迷走神経機能を高めANSの均衡を整える役割というメカニズムにも光を当てるものである。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "transcutaneous": {
+      "ipa": "/ˌtrænskjuːˈteɪniəs/",
+      "pos": "adj",
+      "ja": "経皮的な",
+      "nuance": "皮膚表面から刺入せず非侵襲的に電気刺激等を与える方式"
+    },
+    "auricular": {
+      "ipa": "/ɔːˈrɪkjələ/",
+      "pos": "adj",
+      "ja": "耳介の",
+      "nuance": "耳介に分布する迷走神経皮膚枝（ABVN）を標的とする術語"
+    },
+    "sleep deprivation": {
+      "ipa": "/sliːp ˌdɛprɪˈveɪʃn/",
+      "pos": "noun",
+      "ja": "睡眠剥奪",
+      "nuance": "生理的必要量の睡眠が欠損し自律神経系や免疫機能が破綻する状態"
+    },
+    "astrocyte": {
+      "ipa": "/ˈæstrəsaɪt/",
+      "pos": "noun",
+      "ja": "アストロサイト",
+      "nuance": "脳内の神経炎症反応およびシナプス環境維持を担う星形膠細胞"
+    },
+    "tail suspension": {
+      "ipa": "/teɪl səsˈpɛnʃn/",
+      "pos": "noun",
+      "ja": "尾懸垂",
+      "nuance": "げっ歯類を懸垂した際の無動時間を測定しうつ様行動（絶望状態）を判定するテスト"
+    }
+  }
+}

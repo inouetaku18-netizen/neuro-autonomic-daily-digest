@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-27-39161609",
+  "entry_type": "daily_paper",
+  "date": "2026-11-27",
+  "pmid": "39161609",
+  "pmcid": "PMC11332153",
+  "doi_url": "https://doi.org/10.3892/etm.2024.12682",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39161609/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11332153/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Experimental and therapeutic medicine (2024)",
+  "impact_factor": 2.7,
+  "doi": "10.3892/etm.2024.12682",
+  "title_en": "Preoperative vagal activity predicts clinical outcomes after total knee replacement.",
+  "title_ja": "術前の迷走神経活動は人工膝関節置換術後の臨床アウトカムを予測する",
+  "tags": [
+    "迷走神経活動",
+    "心拍変動（HRV）",
+    "C反応性タンパク（CRP）",
+    "人工膝関節置換術"
+  ],
+  "summary": {
+    "problem": "手術侵襲による炎症反応の過剰増幅が組織損傷や回復遅延を引き起こすが、術前の炎症制御能力（迷走神経緊張）の定量的予測指標が不十分なこと。",
+    "solution_and_method": "TKR患者41名の術前ECGデータからHRV指標（迷走神経活動）を抽出し、術後4日間のCRP動態、入院期間（LOS）、術後合併症との関連を後ろ向きに解析した。",
+    "formula_block": "$$RMSSD = \\sqrt{\\frac{1}{N-1}\\sum_{i=1}^{N-1}(RR_{i+1}-RR_i)^2}$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39161609</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3892/etm.2024.12682</text>\n</svg>",
+    "key_results": "術前HRV（迷走神経緊張）が低い群は術後CRPレベルが高く回復が遅延した。術後2〜4日目のCRP低下幅は入院期間（LOS）と有意に関連した。",
+    "discussion_and_implications": "術前の迷走神経活動測定（HRV）は術後炎症プロファイルの個別予測に有用であり、術前の自律神経介入による転帰改善の可能性を示す。",
+    "relevance_to_my_research": "心拍変動を介した迷走神経（抗炎症経路）の評価は、脳心臓点過程モデルにおける副交感神経緊張度の生体フィードバックパラメータとして活用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39161609</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3892/etm.2024.12682</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Total knee replacement (TKR) surgery carries with it significant surgical trauma and activates complex inflammatory pathways, which initially assist healing. However, impaired regulation of inflammatory pathways can cause tissue damage and postoperative complications. The vagus nerve regulates inflammation, the activity of which is indexed by heart-rate variability (HRV), which predicts postoperative pain, longer hospitalization and improved recovery during the postoperative period. The present study examined the relationship between presurgical HRV, inflammation and complications after TKR. The present study assessed data from 41 patients undergoing TKR. A retrospective design was used, where preoperative electrocardiograms were scanned to determine HRV. Outcome measures included inflammation [C-reactive protein (CRP) levels] over four postoperative days, length of stay (LOS), and complications. Preoperative HRV predicted the trajectory of postoperative CRP levels. The low HRV group demonstrated higher overall postoperative CRP and a longer time to recover than patients with high HRV. Furthermore, the magnitude of inflammatory decline between postoperative days two and four was associated with LOS. However, HRV did not predict postoperative complications. In conclusion, patients with lower presurgical vagal activity had a worse postoperative inflammatory profile than those with high vagal tone. In the age of personalized medicine, such findings may have implications for identifying and preparing patients before surgery.",
+            "ja": "人工膝関節置換術（TKR）は大きな手術侵襲を伴い、初期には治癒を助ける複雑な炎症経路を活性化する。しかし、炎症経路の調節障害は組織損傷や術後合併症を引き起こす可能性がある。迷走神経は炎症を調節しており、その活動度は心拍変動（HRV）によって指標化され、術後疼痛、入院期間の延長、および術後の回復改善を予測する。本研究は、TKR術前のHRV、炎症、および術後合併症の関係を調査した。本研究ではTKRを受けた患者41名のデータを評価した。後ろ向きデザインが用いられ、術前心電図をスキャンしてHRVを決定した。アウトカム指標には、術後4日間の炎症［C反応性タンパク（CRP）レベル］、入院期間（LOS）、および合併症が含まれた。術前のHRVは術後CRPレベルの推移を予測した。低HRV群は高HRV群の患者と比較して、術後全体のCRPが高く、回復までの時間が長かった。さらに、術後2日目から4日目にかけての炎症低下の大きさはLOSと関連していた。しかし、HRVは術後合併症を予測しなかった。結論として、術前の迷走神経活動が低い患者は、高い迷走神経緊張を持つ患者よりも術後の炎症プロファイルが悪化していた。個別化医療の時代において、このような知見は手術前の患者の特定および準備に影響を与える可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "vagal tone": {
+      "ipa": "/ˈveɪɡl təʊn/",
+      "pos": "noun",
+      "ja": "迷走神経緊張",
+      "nuance": "副交感神経による心拍抑制および抗炎症作用の定常的活性度"
+    },
+    "total knee replacement": {
+      "ipa": "/ˈtəʊtl niː rɪˈpleɪsmənt/",
+      "pos": "noun",
+      "ja": "人工膝関節置換術",
+      "nuance": "膝関節の変形・損傷部位を人工関節に置き換える整形外科手術"
+    },
+    "hospitalization": {
+      "ipa": "/ˌhɒspɪtəlaɪˈzeɪʃn/",
+      "pos": "noun",
+      "ja": "入院期間",
+      "nuance": "術後回復の速度と医療リソース消費を示す臨床指標"
+    },
+    "c-reactive protein": {
+      "ipa": "/siː riˈæktɪv ˈprəʊtiːn/",
+      "pos": "noun",
+      "ja": "C反応性タンパク",
+      "nuance": "体内の急性の全身性炎症反応の程度を反映する血液生化学指標"
+    },
+    "retrospective": {
+      "ipa": "/ˌrɛtrəˈspɛktɪv/",
+      "pos": "adj",
+      "ja": "後ろ向きの",
+      "nuance": "過去に収集された医療記録や波形データに遡って分析を行う研究手法"
+    }
+  }
+}

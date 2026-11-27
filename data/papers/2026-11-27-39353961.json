@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-27-39353961",
+  "entry_type": "daily_paper",
+  "date": "2026-11-27",
+  "pmid": "39353961",
+  "pmcid": "PMC11445473",
+  "doi_url": "https://doi.org/10.1038/s41467-024-52777-6",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39353961/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11445473/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Nature communications (2024)",
+  "impact_factor": 14.7,
+  "doi": "10.1038/s41467-024-52777-6",
+  "title_en": "A transient high-dimensional geometry affords stable conjunctive subspaces for efficient action selection.",
+  "title_ja": "過渡的な高次元幾何構造が効率的な行動選択のための安定した結合部分空間をもたらす",
+  "tags": [
+    "神経ダイナミクス",
+    "状態空間",
+    "高次元幾何学",
+    "EEG解読"
+  ],
+  "summary": {
+    "problem": "文脈依存的な柔軟な行動選択において、脳内表現がどのように同等入力を分離し、時間的安定性を保ちながら高精度な解読を可能にしているか不明である点。",
+    "solution_and_method": "人間の被験者に文脈依存行動選択タスクを行わせ、強制応答法と高密度EEGデコーディング解析を組み合わせて、神経軌道における表現の次元性とダイナミクスの安定性を解析した。",
+    "formula_block": "$$\\text{Dim} = \\frac{(\\sum_{i} \\lambda_i)^2}{\\sum_{i} \\lambda_i^2}$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39353961</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41467-024-52777-6</text>\n</svg>",
+    "key_results": "正答行動の直前に表現次元の過渡的拡大が生じて結合部分空間が分離され、同時にダイナミクスが安定化して高次元状態へ入ることが各試行の正誤を予測した。",
+    "discussion_and_implications": "脳は一時的な次元拡張と動的安定化を併用することで、文脈に応じた柔軟かつ頑健な意思決定・行動制御を実現している。",
+    "relevance_to_my_research": "状態空間における次元拡張と安定化ダイナミクスは、Koopmanオペレータを用いた高次元神経状態の線形化・非線形制御理論と極めて親和性が高い。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39353961</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41467-024-52777-6</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Flexible action selection requires cognitive control mechanisms capable of mapping the same inputs to different output actions depending on the context. From a neural state-space perspective, this requires a control representation that separates similar input neural states by context. Additionally, for action selection to be robust and time-invariant, information must be stable in time, enabling efficient readout. Here, using EEG decoding methods, we investigate how the geometry and dynamics of control representations constrain flexible action selection in the human brain. Participants performed a context-dependent action selection task. A forced response procedure probed action selection different states in neural trajectories. The result shows that before successful responses, there is a transient expansion of representational dimensionality that separated conjunctive subspaces. Further, the dynamics stabilizes in the same time window, with entry into this stable, high-dimensional state predictive of individual trial performance. These results establish the neural geometry and dynamics the human brain needs for flexible control over behavior.",
+            "ja": "柔軟な行動選択には、文脈に応じて同じ入力を異なる出力行動にマッピングできる認知制御機構が必要である。神経状態空間の観点から見ると、これには類似した入力神経状態を文脈によって分離する制御表現が必要となる。さらに、行動選択が堅牢で時間不変であるためには、情報が時間的に安定し効率的な読み出しを可能にしなければならない。ここでは、EEG解読手法を用いて、人間の脳において制御表現の幾何学構造とダイナミクスがどのように柔軟な行動選択を制約するかを調査した。参加者は文脈依存的な行動選択タスクを実行した。強制応答手順により、神経軌道の異なる状態における行動選択を測定した。その結果、成功した応答の前には、結合部分空間を分離する表現次元の過渡的な拡大が存在することが示された。さらに、ダイナミクスは同じ時間ウィンドウ内で安定化し、この安定した高次元状態への進入が個々の試行パフォーマンスを予測した。これらの結果は、人間が行動を柔軟に制御するために脳が必要とする神経の幾何学構造とダイナミクスを確立するものである。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "conjunctive": {
+      "ipa": "/kənˈdʒʌŋktɪv/",
+      "pos": "adj",
+      "ja": "結合的な",
+      "nuance": "刺激特徴と文脈情報が独立せず多次元表現上で統合されている状態"
+    },
+    "subspace": {
+      "ipa": "/ˈsʌbsteɪs/",
+      "pos": "noun",
+      "ja": "部分空間",
+      "nuance": "高次元の神経状態空間の中で特定の情報処理が展開される低次元領域"
+    },
+    "transient": {
+      "ipa": "/ˈtrænziənt/",
+      "pos": "adj",
+      "ja": "過渡的な",
+      "nuance": "短時間だけ一時的に現れる時間的変化の動態現象"
+    },
+    "geometry": {
+      "ipa": "/dʒiˈɒmɪtri/",
+      "pos": "noun",
+      "ja": "幾何学構造",
+      "nuance": "多次元状態空間内における神経活動パターンの配置や多様体の形状"
+    },
+    "readout": {
+      "ipa": "/ˈriːdaʊt/",
+      "pos": "noun",
+      "ja": "読み出し",
+      "nuance": "下流の神経領域が表現空間から特定の意思決定情報を抽出する過程"
+    }
+  }
+}

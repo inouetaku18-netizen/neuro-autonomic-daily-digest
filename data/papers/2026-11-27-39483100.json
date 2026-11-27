@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-27-39483100",
+  "entry_type": "daily_paper",
+  "date": "2026-11-27",
+  "pmid": "39483100",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.3934/mbe.2024304",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39483100/",
+  "pmc_url": "",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Mathematical biosciences and engineering : MBE (2024)",
+  "impact_factor": 3.5,
+  "doi": "10.3934/mbe.2024304",
+  "title_en": "Multi-modal feature fusion with multi-head self-attention for epileptic EEG signals.",
+  "title_ja": "てんかんEEG信号のためのマルチヘッドセルフアテンションを用いたマルチモーダル特徴融合",
+  "tags": [
+    "脳波（EEG）",
+    "てんかん分類",
+    "特徴融合",
+    "セルフアテンション"
+  ],
+  "summary": {
+    "problem": "主流の単一モーダル特徴抽出手法では異なるモダリティ（時間・周波数・非線形力学）の情報を包括できず、てんかんEEGの多クラス分類性能が低いこと。",
+    "solution_and_method": "カーネル主成分分析（KPCA）による時系列特徴、短時間フーリエ変換（STFT）による周波数特徴、サンプルエントロピー（SampEn）による非線形力学特徴を抽出。これらをマルチヘッドセルフアテンション機構で相互学習させ重みを最適化して融合した。",
+    "formula_block": "$$\\text{Attention}(Q,K,V) = \\text{softmax}\\left(\\frac{QK^T}{\\sqrt{d_k}}\\right)V$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39483100</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3934/mbe.2024304</text>\n</svg>",
+    "key_results": "てんかんEEG信号の5クラス分類タスクにおいて92.76 ± 1.64%の分類精度を達成した。",
+    "discussion_and_implications": "マルチヘッドセルフアテンションによる異種特徴の融合が有効であり、臨床におけるてんかん診断および治療支援に向けた高精度な自動分類基盤を提供する。",
+    "relevance_to_my_research": "非線形動力学指標（エントロピー）と深層学習（アテンション機構）を融合する手法は、脳・心臓の非線形時系列信号やKoopmanモデリングにおける状態特徴抽出に応用可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39483100</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3934/mbe.2024304</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "It is important to classify electroencephalography (EEG) signals automatically for the diagnosis and treatment of epilepsy. Currently, the dominant single-modal feature extraction methods cannot cover the information of different modalities, resulting in poor classification performance of existing methods, especially the multi-classification problem. We proposed a multi-modal feature fusion (MMFF) method for epileptic EEG signals. First, the time domain features were extracted by kernel principal component analysis, the frequency domain features were extracted by short-time Fourier extracted transform, and the nonlinear dynamic features were extracted by calculating sample entropy. On this basis, the features of these three modalities were interactively learned through the multi-head self-attention mechanism, and the attention weights were trained simultaneously. The fused features were obtained by combining the value vectors of feature representations, while the time, frequency, and nonlinear dynamics information were retained to screen out more representative epileptic features and improve the accuracy of feature extraction. Finally, the feature fusion method was applied to epileptic EEG signal classifications. The experimental results demonstrated that the proposed method achieves a classification accuracy of 92.76 ± 1.64% across the five-category classification task for epileptic EEG signals. The multi-head self-attention mechanism promotes the fusion of multi-modal features and offers an efficient and novel approach for diagnosing and treating epilepsy.",
+            "ja": "てんかんの診断と治療には、脳波（EEG）信号を自動的に分類することが重要である。現在、主流となっている単一モーダルの特徴抽出手法では、異なるモダリティの情報を網羅することができず、既存手法の分類性能、特に多クラス分類問題において性能が低下する原因となっている。本研究では、てんかんEEG信号のためのマルチモーダル特徴融合（MMFF）手法を提案した。まず、カーネル主成分分析により時間領域特徴を抽出し、短時間フーリエ変換により周波数領域特徴を抽出し、サンプルエントロピーの計算により非線形力学特徴を抽出した。これに基づき、マルチヘッドセルフアテンション機構を通じてこれら3つのモダリティの特徴を相互作用的に学習させ、アテンション重みを同時に訓練した。時間、周波数、非線形力学情報を保持しつつ、特徴表現の値ベクトルの結合によって融合特徴を取得することで、より代表的なてんかん特徴を選出し、特徴抽出の精度を向上させた。最後に、この特徴融合手法をてんかんEEG信号の分類に適用した。実験結果から、提案手法はてんかんEEG信号の5クラス分類タスクにおいて92.76 ± 1.64%の分類精度を達成することが示された。マルチヘッドセルフアテンション機構はマルチモーダル特徴の融合を促進し、てんかんの診断と治療に効率的かつ斬新なアプローチを提供する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "electroencephalography": {
+      "ipa": "/ɪˌlɛktrəʊɛnˌsɛfəˈlɒɡrəfi/",
+      "pos": "noun",
+      "ja": "脳波検査",
+      "nuance": "脳の電気活動を記録・解析する技術"
+    },
+    "multi-modal": {
+      "ipa": "/ˌmʌltiˈməʊdl/",
+      "pos": "adj",
+      "ja": "マルチモーダルの",
+      "nuance": "時間・周波数・非線形など異なる複数の測定・表現形式を指す"
+    },
+    "sample entropy": {
+      "ipa": "/ˈsɑːmpl ˈɛntrəpi/",
+      "pos": "noun",
+      "ja": "サンプルエントロピー",
+      "nuance": "生体時系列信号の複雑性・規則性を評価する非線形力学指標"
+    },
+    "self-attention": {
+      "ipa": "/sɛlf əˈtɛnʃn/",
+      "pos": "noun",
+      "ja": "自己注意機構",
+      "nuance": "系列内の異なる特徴要素間の関連性を動的に重み付けする深層学習の構造"
+    },
+    "epilepsy": {
+      "ipa": "/ˈɛpɪlɛpsi/",
+      "pos": "noun",
+      "ja": "てんかん",
+      "nuance": "脳神経の過剰放電による同期性発作を特徴とする神経疾患"
+    }
+  }
+}
