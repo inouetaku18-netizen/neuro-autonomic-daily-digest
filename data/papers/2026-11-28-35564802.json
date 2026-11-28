@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-28-35564802",
+  "entry_type": "daily_paper",
+  "date": "2026-11-28",
+  "pmid": "35564802",
+  "pmcid": "PMC9099607",
+  "doi_url": "https://doi.org/10.3390/ijerph19095407",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35564802/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9099607/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "International journal of environmental research and public health (2022)",
+  "impact_factor": 4.6,
+  "doi": "10.3390/ijerph19095407",
+  "title_en": "Effects of a Cool-Down after Supramaximal Interval Exercise on Autonomic Modulation.",
+  "title_ja": "最大努力を超えるインターバル運動後のクールダウンが自律神経変調に及ぼす影響",
+  "tags": [
+    "Heart Rate Variability",
+    "Autonomic Modulation",
+    "Sample Entropy",
+    "Supramaximal Exercise"
+  ],
+  "summary": {
+    "problem": "最大努力を超えるインターバル運動によって著しく変化した自律神経機能（特に迷走神経変調）に対し、能動的クールダウンが回復速度を早めるかどうかが十分に比較・解明されていない。",
+    "solution_and_method": "中等度活動的な若年者16名を対象に、最大努力を超えるインターバル運動後にクールダウン（45W、50rpm）または受動的回復（静止）を実施させ、運動後60分まで線形HRV指標（lnTP、lnHF、lnLF/HF、lnRMSSD）と非線形指標（SampEn、LZEn）を経時測定し二元配置反復測定分散分析で比較した。",
+    "formula_block": "$$\\text{RMSSD} = \\sqrt{\\frac{1}{N-1}\\sum_{i=1}^{N-1}(RR_{i+1} - RR_i)^2}$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35564802</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/ijerph19095407</text>\n</svg>",
+    "key_results": "SampEnおよびLZEnにおいて有意な条件×時間の交互作用（p ≤ 0.05）が確認され、受動的回復群で60分後まで低下したままだったのに対し、クールダウン群ではLZEnが45分後、SampEnが60分後までに安静時レベルへ回復した。線形指標（lnTP、lnHF、lnRMSSD）は時間主効果により全回復時点で減弱し、lnLF/HF比は増大した。",
+    "discussion_and_implications": "能動的クールダウンは高強度運動後の迷走神経再興奮を非線形ダイナミクスの観点から有意に加速させ、運動後45〜60分以内の自律神経機能の早期回復に寄与する。",
+    "relevance_to_my_research": "線形HRV指標が減弱したままの回復期であっても非線形エントロピー指標（SampEn、LZEn）が鋭敏に自律神経系の動態回復を捉える点は、非線形心拍ダイナミクスの状態推定やKoopman作用素に基づく回復制御モデルの検証に有用である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35564802</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/ijerph19095407</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Supramaximal interval exercise alters measures of autonomic modulation, while a cool-down may speed the recovery of vagal modulation. The purpose of this study was to compare the effects of a cool-down (pedaling a cycle ergometer at 50 rpm against a resistance of 45 W) versus passive recovery (no pedaling) after supramaximal interval exercise on autonomic modulation. Sixteen moderately active individuals (Mean ± SD: 23 ± 3 years (men: n = 10; women: n = 6) were assessed for autonomic modulation at Rest, and 15 (R15), 30 (R30), 45 (R45) and 60 (R60) min following supramaximal interval exercise. Linear measures of autonomic modulation included natural log (ln) total power (lnTP), high-frequency power (lnHF), the ratio of low frequency (LF) to HF ln(LF/HF) ratio, root mean square of successive differences between normal heartbeats (lnRMSSD), while non-linear measures included sample entropy (SampEn) and Lempel-Ziv entropy (LZEn). Two-way repeated ANOVAs were used to evaluate the main effects of condition (cool-down, passive recovery) across time (Rest, and R15, R30, R45 and R60). There were significant (p ≤ 0.05) condition by time interactions for SampEn and LZEn, such that they decreased at 15, 30, 45 and 60 min during passive recovery compared to Rest, with the recovery of SampEn and LZEn by 60 and 45 min, respectively, during cool-down. There were significant (p ≤ 0.05) main effects of time for lnTP, lnHF and lnRMSSD, such that lnTP, lnHF and lnRMSSD were attenuated, and lnLF/HF ratio was augmented, at all recovery times compared to Rest. These data demonstrate that a cool-down increases the recovery of nonlinear measures of vagal modulation within 45-60 min after supramaximal interval exercise, compared to passive recovery in moderately active individuals.",
+            "ja": "最大努力を超えるインターバル運動（supramaximal interval exercise）は自律神経変調の指標を変化させるが、クールダウンは迷走神経変調の回復を早める可能性がある。本研究の目的は、最大努力を超えるインターバル運動後におけるクールダウン（50 rpm、負荷45 Wでの自転車エルゴメーター駆動）と受動的回復（ペダリングなし）が自律神経変調に及ぼす影響を比較することであった。中等度に活動的な16名（平均±SD：23±3歳、男性10名、女性6名）を対象に、安静時（Rest）、ならびに最大努力を超えるインターバル運動後15分（R15）、30分（R30）、45分（R45）、60分（R60）で自律神経変調を評価した。自律神経変調の線形指標には自然対数（ln）全パワー（lnTP）、高周波パワー（lnHF）、低周波（LF）対HF比ln(LF/HF)、正常心拍間隔の連続差の二乗平均平方根（lnRMSSD）を含み、非線形指標にはサンプルエントロピー（SampEn）およびLempel-Zivエントロピー（LZEn）を含めた。時間経過（Rest、R15、R30、R45、R60）にわたる条件（クールダウン、受動的回復）の主効果を評価するために二元配置反復測定分散分析を用いた。SampEnおよびLZEnには有意な（p ≤ 0.05）条件×時間の交互作用が認められ、受動的回復ではRestと比較して15、30、45、60分時点で低下したのに対し、クールダウンではそれぞれ60分および45分までにSampEnとLZEnが回復した。lnTP、lnHF、lnRMSSDには時間の有意な（p ≤ 0.05）主効果が認められ、Restと比較してすべての回復時点においてlnTP、lnHF、lnRMSSDは減弱し、lnLF/HF比は増大した。これらのデータは、中等度に活動的な個人において、受動的回復と比較してクールダウンが最大努力を超えるインターバル運動後45〜60分以内に迷走神経変調の非線形指標の回復を促進することを示している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "supramaximal": {
+      "ipa": "/ˌsuːprəˈmæksɪməl/",
+      "pos": "adj",
+      "ja": "最大努力を超える、最大酸素摂取量を超える",
+      "nuance": "最大努力（VO2maxや最大仕事率）を超える強度レベルで行われる負荷・刺激を修飾する用語。"
+    },
+    "autonomic modulation": {
+      "ipa": "/ˌɔːtəˈnɒmɪk ˌmɒdjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "自律神経変調（調節）",
+      "nuance": "交感神経系および副交感（迷走）神経系による心臓標的器への動的な神経性調節作用。"
+    },
+    "vagal modulation": {
+      "ipa": "/ˈveɪɡəl ˌmɒdjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "迷走神経変調",
+      "nuance": "副交感神経主幹である迷走神経を介した心拍動抑制・調節機能。"
+    },
+    "repeated anovas": {
+      "ipa": "/rɪˈpiːtɪd əˈnoʊvəz/",
+      "pos": "noun",
+      "ja": "反復測定分散分析",
+      "nuance": "同一被験者から得た複数の経時的または条件別の測定データを比較するための統計検定法。"
+    },
+    "attenuated": {
+      "ipa": "/əˈtɛnjʊeɪtɪd/",
+      "pos": "verb",
+      "ja": "減弱した、低下した",
+      "nuance": "信号振幅、神経活動、特定の生体指標がベースラインより弱まる・低値を示す状態。"
+    }
+  }
+}

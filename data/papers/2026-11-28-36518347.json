@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-28-36518347",
+  "entry_type": "daily_paper",
+  "date": "2026-11-28",
+  "pmid": "36518347",
+  "pmcid": "PMC9743068",
+  "doi_url": "https://doi.org/10.1016/j.crneur.2022.100056",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36518347/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9743068/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Current research in neurobiology (2022)",
+  "impact_factor": 3.5,
+  "doi": "10.1016/j.crneur.2022.100056",
+  "title_en": "Nonlinear EEG signatures of mind wandering during breath focus meditation.",
+  "title_ja": "呼吸集中瞑想中におけるマインドワンダリングの非線形脳波シグネチャ",
+  "tags": [
+    "Electroencephalography",
+    "Mind Wandering",
+    "Nonlinear Complexity",
+    "Neurofeedback"
+  ],
+  "summary": {
+    "problem": "瞑想中のマインドワンダリング（注意散漫）の神経相関を調べる従来の線形脳波指標（振動パワー等）の結果には一貫性がなく、カオス的・非線形システムである脳の複雑なダイナミクスを捉えきれていない可能性がある。",
+    "solution_and_method": "初心者25名を対象に経験サンプリングパラダイムを用いた呼吸集中瞑想実験を実施し、樋口フラクタル次元（HFD）、Lempel-Ziv複雑度（LZC）、サンプルエントロピー（SampEn）の3つの非線形アルゴリズムを用いて状態間のEEG複雑度を比較解析した。",
+    "formula_block": "$$\\text{SampEn}(m, r, N) = -\\ln\\left(\\frac{A^m(r)}{B^m(r)}\\right)$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36518347</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.crneur.2022.100056</text>\n</svg>",
+    "key_results": "呼吸集中状態と比較して、マインドワンダリング中にはEEG複雑度（HFD、LZC、SampEn）が全般的に低下した。",
+    "discussion_and_implications": "非線形EEG複雑度指標はマインドワンダリング状態と呼吸集中状態の峻別に適しており、将来的に瞑想実践を支援・促進するためのEEGニューロフィードバックプロトコルに応用可能である。",
+    "relevance_to_my_research": "脳状態の注意シフトに伴う非線形ダイナミクス変動（SampEn、LZCの低下）は、中枢・自律神経系連関の点過程モデリングや、リザーバコンピューティング（RC）を用いた脳状態デコーディングにおける特徴量選定に直結する知見である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36518347</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.crneur.2022.100056</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "In meditation practices that involve focused attention to a specific object, novice practitioners often experience moments of distraction (i.e., mind wandering). Previous studies have investigated the neural correlates of mind wandering during meditation practice through Electroencephalography (EEG) using linear metrics (e.g., oscillatory power). However, their results are not fully consistent. Since the brain is known to be a chaotic/nonlinear system, it is possible that linear metrics cannot fully capture complex dynamics present in the EEG signal. In this study, we assess whether nonlinear EEG signatures can be used to characterize mind wandering during breath focus meditation in novice practitioners. For that purpose, we adopted an experience sampling paradigm in which 25 participants were iteratively interrupted during meditation practice to report whether they were focusing on the breath or thinking about something else. We compared the complexity of EEG signals during mind wandering and breath focus states using three different algorithms: Higuchi's fractal dimension (HFD), Lempel-Ziv complexity (LZC), and Sample entropy (SampEn). Our results showed that EEG complexity was generally reduced during mind wandering relative to breath focus states. We conclude that EEG complexity metrics are appropriate to disentangle mind wandering from breath focus states in novice meditation practitioners, and therefore, they could be used in future EEG neurofeedback protocols to facilitate meditation practice.",
+            "ja": "特定の対象への注意集中を伴う瞑想実践において、初心者はしばしば注意散漫（すなわちマインドワンダリング）の瞬間を経験する。先行研究では、線形指標（例：振動パワー）を用いた脳波（EEG）計測を通じて瞑想実践中のマインドワンダリングの神経相関を調査してきた。しかし、それらの結果は完全には一貫していない。脳はカオス的/非線形システムであることが知られているため、線形指標ではEEG信号に存在する複雑なダイナミクスを十分に捉えられない可能性がある。本研究では、初心者の呼吸集中瞑想中のマインドワンダリングを特徴づけるために非線形EEGシグネチャが使用可能かを評価する。その目的のため、瞑想実践中に25名の参加者を反復して中断させ、呼吸に集中していたか、それとも他のことを考えていたかを報告させる経験サンプリングパラダイムを採用した。樋口フラクタル次元（HFD）、Lempel-Ziv複雑度（LZC）、サンプルエントロピー（SampEn）の3つの異なるアルゴリズムを用いて、マインドワンダリング状態と呼吸集中状態のEEG信号の複雑度を比較した。結果は、呼吸集中状態と比較してマインドワンダリング中にEEG複雑度が全体的に減少することを示した。我々は、EEG複雑度指標が初心者瞑想実践者におけるマインドワンダリングと呼吸集中状態の分離に適しており、したがって瞑想実践を促進するための将来のEEGニューロフィードバックプロトコルにおいて使用され得ると結論づける。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "mind wandering": {
+      "ipa": "/maɪnd ˈwɒndərɪŋ/",
+      "pos": "noun",
+      "ja": "マインドワンダリング（心の迷走、注意散漫）",
+      "nuance": "当面の課題や対象から注意が逸脱し、無関係な思考に移行する認知的状態。"
+    },
+    "chaotic": {
+      "ipa": "/keɪˈɒtɪk/",
+      "pos": "adj",
+      "ja": "カオス的な",
+      "nuance": "初期値鋭敏性や非周期的挙動を示す決定論的非線形力学系の性質を記述する語。"
+    },
+    "experience sampling paradigm": {
+      "ipa": "/ɪkˈspɪəriəns ˈsæmplɪŋ ˈpærədaɪm/",
+      "pos": "noun",
+      "ja": "経験サンプリングパラダイム",
+      "nuance": "実験中に被験者の主観的体験や内部状態をランダムまたは反復して自己報告させる実験プロトコル。"
+    },
+    "fractal dimension": {
+      "ipa": "/ˈfræktəl dɪˈmɛnʃən/",
+      "pos": "noun",
+      "ja": "フラクタル次元",
+      "nuance": "時系列信号や幾何構造の自己相似性・複雑さの度合いを定量化する非整数次元の指標。"
+    },
+    "disentangle": {
+      "ipa": "/ˌdɪsɪnˈtæŋɡəl/",
+      "pos": "verb",
+      "ja": "もつれを解く、明確に識別・分離する",
+      "nuance": "交絡している要因や判別が難しい複数の生体状態を統計的・数理的に切り分ける文脈で用いる。"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-28-33201339",
+  "entry_type": "daily_paper",
+  "date": "2026-11-28",
+  "pmid": "33201339",
+  "pmcid": "PMC7671958",
+  "doi_url": "https://doi.org/10.1186/s13408-020-00096-7",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33201339/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7671958/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Journal of mathematical neuroscience (2020)",
+  "impact_factor": 3.5,
+  "doi": "10.1186/s13408-020-00096-7",
+  "title_en": "Interactions of multiple rhythms in a biophysical network of neurons.",
+  "title_ja": "ニューロンの生物物理学的ネットワークにおける多重リズムの相互作用",
+  "tags": [
+    "Neural Oscillations",
+    "Beta1 Rhythm",
+    "Mode-Locking",
+    "Dynamical Systems"
+  ],
+  "summary": {
+    "problem": "神経ネットワークは自身の自然周波数とは異なる外来の周期入力を頻繁に受けるが、そのような入力がネットワーク動態に与える影響の数理的・生物物理学的メカニズムは未解明な点が多い。",
+    "solution_and_method": "頭頂皮質のベータ1リズム（12-20 Hz）に基づく生物物理学的神経モデルおよび高次元力学系セルモデルを構築し、異なる周波数の周期的入力に対するニューロンの発火応答、状態空間リセット特性、およびセル間相互作用を数値解析した。",
+    "formula_block": "$$\\dot{\\mathbf{x}} = \\mathbf{f}(\\mathbf{x}) + \\sum_k \\mathbf{A}_k \\sin(\\omega_k t + \\phi_k), \\quad \\mathbf{x}(t^+) = \\mathbf{R}(\\mathbf{x}(t^-))$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33201339</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1186/s13408-020-00096-7</text>\n</svg>",
+    "key_results": "1つの細胞が無関係な周波数をもつ2つの周期刺激に対して、一方と同相発火しながら他方と等しい平均発火率を同時に維持できる普遍的現象を発見した。さらに発火時の状態空間リセットにより高次元系が低次元的に縮約可能であることを示し、入力に対し「位相ロックを伴わないモードロック（mode-locking without phase-locking）」という特異な結合挙動を実証した。",
+    "discussion_and_implications": "モデル依存しない普遍的な周波数応答機構と発火時リセットが明らかになり、外部リズム刺激による神経ネットワークの非同期・位相同調ダイナミクスの新たな結合様式が提示された。",
+    "relevance_to_my_research": "外力駆動下での多重リズム相互作用や発火リセットを伴う高次元ダイナミクスの低次元記述は、スパイキング点過程とKoopman作用素による非線形位相・モードロック制御を設計する上で極めて重要な理論基盤となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33201339</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1186/s13408-020-00096-7</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Neural oscillations, including rhythms in the beta1 band (12-20 Hz), are important in various cognitive functions. Often neural networks receive rhythmic input at frequencies different from their natural frequency, but very little is known about how such input affects the network's behavior. We use a simplified, yet biophysical, model of a beta1 rhythm that occurs in the parietal cortex, in order to study its response to oscillatory inputs. We demonstrate that a cell has the ability to respond at the same time to two periodic stimuli of unrelated frequencies, firing in phase with one, but with a mean firing rate equal to that of the other. We show that this is a very general phenomenon, independent of the model used. We next show numerically that the behavior of a different cell, which is modeled as a high-dimensional dynamical system, can be described in a surprisingly simple way, owing to a reset that occurs in the state space when the cell fires. The interaction of the two cells leads to novel combinations of properties for neural dynamics, such as mode-locking to an input without phase-locking to it.",
+            "ja": "ベータ1帯域（12-20 Hz）のリズムを含む神経振動は、多様な認知機能において重要である。神経ネットワークはしばしば自身の固有振動数とは異なる周波数のリズミカルな入力を受けるが、そのような入力がネットワークの挙動にどのように影響するかについてはほとんど知られていない。我々は、振動入力に対する応答を調べるために、頭頂皮質で生じるベータ1リズムの簡略化されつつも生物物理学的なモデルを使用する。我々は、細胞が無関係な周波数をもつ2つの周期刺激に同時に応答する能力をもち、一方と同相で発火しながら、もう一方と等しい平均発火率をもつことを実証する。これが使用したモデルに依存しない、極めて普遍的な現象であることを示す。次に数値計算により、高次元力学系としてモデル化された別の細胞の挙動が、細胞が発火する際に状態空間で生じるリセットに起因して、驚くほど単純な方法で記述できることを示す。これら2つの細胞の相互作用は、入力に対する位相ロックを伴わないモードロックなど、神経ダイナミクスの特性の新規な組み合わせをもたらす。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "mode-locking": {
+      "ipa": "/moʊd ˈlɒkɪŋ/",
+      "pos": "noun",
+      "ja": "モードロック（引き込み、調和結合）",
+      "nuance": "複数の振動系または入力振動と出力発火との周波数比が有理数比（p:q）に固定される非線形結合現象。"
+    },
+    "phase-locking": {
+      "ipa": "/feɪz ˈlɒkɪŋ/",
+      "pos": "noun",
+      "ja": "位相ロック（位相同期）",
+      "nuance": "振動刺激とニューロン発火の位相差が常に一定に保持される現象。"
+    },
+    "dynamical system": {
+      "ipa": "/daɪˈnæmɪkəl ˈsɪstəm/",
+      "pos": "noun",
+      "ja": "力学系",
+      "nuance": "状態空間内の時間発展規則（微分方程式や写像）によって規定される数理モデル系。"
+    },
+    "biophysical": {
+      "ipa": "/ˌbaɪoʊˈfɪzɪkəl/",
+      "pos": "adj",
+      "ja": "生物物理学的な",
+      "nuance": "Hodgkin-Huxley型イオンチャネル電流など生体の物理化学的機序を忠実に反映したモデル構造。"
+    },
+    "reset": {
+      "ipa": "/ˌriːˈsɛt/",
+      "pos": "noun",
+      "ja": "リセット（再設定、不連続遷移）",
+      "nuance": "ニューロンが発火閾値に達した際、膜電位や状態変数が不連続に初期値へと再設定される境界条件。"
+    }
+  }
+}
