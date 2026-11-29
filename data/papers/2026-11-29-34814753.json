@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-29-34814753",
+  "entry_type": "daily_paper",
+  "date": "2026-11-29",
+  "pmid": "34814753",
+  "pmcid": "PMC8611344",
+  "doi_url": "https://doi.org/10.1098/rspb.2021.2112",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34814753/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8611344/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Proceedings. Biological sciences (2021)",
+  "impact_factor": 4.8,
+  "doi": "10.1098/rspb.2021.2112",
+  "title_en": "Environmental variability directly affects the prevalence of divorce in monogamous albatrosses.",
+  "title_ja": "環境変動は一夫一婦制のマユグロアホウドリにおける離婚率に直接影響を与える",
+  "tags": [
+    "Environmental Variability",
+    "State-Space Model",
+    "Divorce Rate",
+    "Sea Surface Temperature"
+  ],
+  "summary": {
+    "problem": "環境変動が集団の繁殖成功度などを介した間接的ルートだけでなく、一夫一婦制動物の「離婚」などの社会行動に対して直接的な影響を及ぼしているかが不明であった。",
+    "solution_and_method": "長寿鳥類マユグロアホウドリの長期縦断観察データに基づき、過去の繁殖成果と海面水温異常（SSTA）が離婚率に及ぼす影響を分離して評価する状態空間モデル（state-space model）を構築した。",
+    "formula_block": "$$logit(p_{\\text{divorce}}) = \\beta_0 + \\beta_1 \\cdot SSTA + \\beta_2 \\cdot \\text{Success}_{prev} + \\eta$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 34814753</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1098/rspb.2021.2112</text>\n</svg>",
+    "key_results": "離婚率は年により1%〜8%の範囲で変動した。過去の繁殖失敗が離婚率を高めるだけでなく、過去の成功の有無に関わらず暖かいSSTA（環境ストレス）が直接的に離婚率および成功ペアの雌における配偶者変更確率を増加させた。",
+    "discussion_and_implications": "厳しい環境条件が生理的ストレスやフェノロジーの変化等を介して繁殖構造を直接乱すことを実証しており、地球温暖化が野生動物の社会・行動構造に与える予期せぬ生態学的影響を示唆している。",
+    "relevance_to_my_research": "時系列観察データから隠れた内的状態と外部環境ストレスの影響を分離・推定する状態空間モデルの手法は、生体ダイナミクスの動的状態評価やKoopman制御における環境変動モデリングに適用可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 34814753</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1098/rspb.2021.2112</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "In many socially monogamous species, divorce is a strategy used to correct for sub-optimal partnerships and is informed by measures of previous breeding performance. The environment affects the productivity and survival of populations, thus indirectly affecting divorce via changes in demographic rates. However, whether environmental fluctuations directly modulate the prevalence of divorce in a population remains poorly understood. Here, using a longitudinal dataset on the long-lived black-browed albatross (Thalassarche melanophris) as a model organism, we test the hypothesis that environmental variability directly affects divorce. We found that divorce rate varied across years (1% to 8%). Individuals were more likely to divorce after breeding failures. However, regardless of previous breeding performance, the probability of divorce was directly affected by the environment, increasing in years with warm sea surface temperature anomalies (SSTA). Furthermore, our state-space models show that warm SSTA increased the probability of switching mates in females in successful relationships. For the first time, to our knowledge, we document the disruptive effects of challenging environmental conditions on the breeding processes of a monogamous population, potentially mediated by higher reproductive costs, changes in phenology and physiological stress. Environmentally driven divorce may therefore represent an overlooked consequence of global change.",
+            "ja": "多くの社会的一夫一婦制種において、離婚は最適ではないつがい関係を是正するために用いられる戦略であり、過去の繁殖成績の指標に基づいて決定される。環境は集団の生産性や生存に影響を与え、したがって人口統計学的割合の変化を通じて間接的に離婚に影響を与える。しかし、環境変動が集団内の離婚率を直接調整するかどうかは未だ十分解明されていない。ここでは、長寿のマユグロアホウドリ（Thalassarche melanophris）に関する長期縦断データセットをモデル生物として使用し、環境変動が離婚に直接影響するという仮説を検証する。離婚率は年によって変動すること（1%から8%）を発見した。個体は繁殖に失敗した後に離婚する可能性が高かった。しかし、過去の繁殖成績に関わらず、離婚の確率は環境によって直接影響を受け、海面水温異常（SSTA）が暖かい年に増加した。さらに、我々の状態空間モデルは、暖かいSSTAが繁殖に成功した関係にある雌における配偶者変更の確率を高めることを示している。我々の知る限り初めて、厳しい環境条件が一夫一婦制集団の繁殖プロセスに与える破壊的影響を記録した。これは潜在的に高い生殖コスト、物候（フェノロジー）の変化、生理的ストレスによって仲介される。したがって、環境駆動型の離婚は地球規模変化の見落とされた結果を表している可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "monogamous": {
+      "ipa": "/məˈnɒɡəməs/",
+      "pos": "adj",
+      "ja": "一夫一婦の",
+      "nuance": "一対のつがい関係を長期間または全生涯にわたって維持する生態的特性。"
+    },
+    "prevalence": {
+      "ipa": "/ˈprevələns/",
+      "pos": "noun",
+      "ja": "普及率、割合、流行",
+      "nuance": "対象集団全体の中で特定の現象や状態が存在する頻度・割合。"
+    },
+    "longitudinal": {
+      "ipa": "/ˌlɒnɡɪˈtjuːdɪnl/",
+      "pos": "adj",
+      "ja": "縦断的な、長期観察の",
+      "nuance": "同一の対象追跡群を長期にわたって継続調査する研究手法。"
+    },
+    "phenology": {
+      "ipa": "/fɪˈnɒlədʒi/",
+      "pos": "noun",
+      "ja": "生物季節学、物候",
+      "nuance": "気候や季節の変化に伴う生物の繁殖・渡り・発芽などの時期の科学。"
+    },
+    "state-space": {
+      "ipa": "/steɪt speɪs/",
+      "pos": "adj",
+      "ja": "状態空間の",
+      "nuance": "観測不能な内部状態と観測データを確率的に結合する数理モデリングの枠組み。"
+    }
+  }
+}

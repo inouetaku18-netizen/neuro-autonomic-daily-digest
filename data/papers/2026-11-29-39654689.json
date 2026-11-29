@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-29-39654689",
+  "entry_type": "daily_paper",
+  "date": "2026-11-29",
+  "pmid": "39654689",
+  "pmcid": "PMC11626532",
+  "doi_url": "https://doi.org/10.1016/j.ensci.2024.100535",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39654689/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11626532/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "eNeurologicalSci (2024)",
+  "impact_factor": 3.5,
+  "doi": "10.1016/j.ensci.2024.100535",
+  "title_en": "World neurology updates: Other primary headache disorder - Treatment.",
+  "title_ja": "世界神経学アップデート：その他の一次性頭痛疾患 - 治療",
+  "tags": [
+    "Trigeminal Autonomic Cephalalgias",
+    "Cluster Headache",
+    "Vagus Nerve Stimulation",
+    "CGRP Monoclonal Antibody"
+  ],
+  "summary": {
+    "problem": "三叉神経自律神経性頭痛（TACs）は重度の片側性疼痛と自律神経症状を伴う難治性疾患であり、病態分類（群発頭痛, PH, HC, SUNCT/SUNA）に応じた最新の体系的治療エビデンスの整理が求められていた。",
+    "solution_and_method": "TACsの持続時間や発作頻度による臨床的鑑別基準を提示し、急性期治療・暫定予防治療・中長期予防治療の各大枠における最新の薬物療法およびニューロモデュレーション療法の有効性をレビュー・整理した。",
+    "formula_block": "$$\\text{Treatment Effectiveness} = f(\\text{Attack Frequency}, \\text{Autonomic Symptoms})$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39654689</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.ensci.2024.100535</text>\n</svg>",
+    "key_results": "急性期治療として注射スマトリプタン、高流量100%酸素、非侵襲的迷走神経刺激（nVNS）の有効性が提示された。暫定予防では短期間高用量ステロイドやCGRP抗体ガルカネズマブ、長期予防ではベラパミルやニューロモデュレーションが主要選択肢として整理された。",
+    "discussion_and_implications": "TACsに対する介入は発作の急激な消退から長期的な頻度抑制まで段階的に設計されるべきであり、非侵襲的迷走神経刺激等の導入が治療選択肢を拡張している。",
+    "relevance_to_my_research": "非侵襲的迷走神経刺激（nVNS）による自律神経反応・中枢神経変調の制御は、迷走神経介入を組み込んだ脳心臓連関の閉ループ制御モデルやニューロモデュレーション技術の基盤となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39654689</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.ensci.2024.100535</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "•The trigeminal autonomic cephalalgias are a severe disabling form of primary headache disorders characterized by severe unilateral pain commonly associated with ipsilateral cranial autonomic features as well as a sense of restlessness or agitation, of which the most common is cluster headache.•Different forms of trigeminal autonomic cephalalgias include cluster headache, paroxysmal hemicrania (PH), hemicrania continua (HC), short lasting unilateral neuralgiform headache attacks with conjunctival injection and tearing (SUNCT)/short lasting unilateral neuralgiform headache attacks with cranial autonomic symptoms (SUNA) and are differentiated based on their duration and frequency•Triptans, such as sumatriptan by injection, high flow 100 % oxygen by face mask, or non-invasive vagus nerve stimulation, are mainstay acute treatments of attacks of cluster headache.•Interim preventive treatments to reduce attack frequency include a short course of high dose oral corticosteroids, local anesthetic/corticosteroid injection around the homolateral (to pain) greater occipital nerve or the CGRP monoclonal antibody galcanezumab.•Verapamil is considered the mainstay medium to long-term preventive with additional options being lithium, melatonin, topiramate, or non-invasive and invasive neuromodulation.",
+            "ja": "•三叉神経自律神経性頭痛は、重度の片側性痛を特徴とする一次性頭痛疾患の重篤な障害型であり、一般に同側の頭部自律神経症状および不穏感や焦燥感を伴い、最も頻度が高いものは群発頭痛である。•三叉神経自律神経性頭痛の多様な形態には、群発頭痛、発作性片頭痛（PH）、持続性片頭痛（HC）、結膜充血および涙液分泌を伴う短時間片側性神経痛様頭痛発作（SUNCT）/頭部自律神経症状を伴う短時間片側性神経痛様頭痛発作（SUNA）が含まれ、これらは持続時間と頻度に基づいて鑑別される。•注射用スマトリプタンなどのトリプタン製剤、フェイスマスクによる高流量100 %酸素、または非侵襲的迷走神経刺激は、群発頭痛発作の主要な急性期治療法である。•発作頻度を減少させる暫定的な予防治療には、高用量経口コルチコステロイドの短期間投与、同側大後頭神経周囲への局所麻酔薬/コルチコステロイド注射、またはCGRPモノクローナル抗体ガルカネズマブが含まれる。•ベラパミルは中〜長期の主要な予防薬と考えられており、追加の選択肢としてリチウム、メラトニン、トピラマート、または非侵襲的および侵襲的ニューロモデュレーションが存在する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "cephalalgia": {
+      "ipa": "/ˌsefəlˈældʒə/",
+      "pos": "noun",
+      "ja": "頭痛",
+      "nuance": "医学的・学術的な文脈で頭痛症状一般を指す専門用語。"
+    },
+    "ipsilateral": {
+      "ipa": "/ˌɪpsɪˈlætərəl/",
+      "pos": "adj",
+      "ja": "同側の",
+      "nuance": "病変や痛みの発生箇所と同じ側に症状が表れることを表す解剖学用語。"
+    },
+    "paroxysmal": {
+      "ipa": "/ˌpærəkˈsɪzməl/",
+      "pos": "adj",
+      "ja": "発作性の",
+      "nuance": "症状が突発的に現れ、時間経過とともに消退する周期性を示す性質。"
+    },
+    "non-invasive": {
+      "ipa": "/ˌnɒn ɪnˈveɪsɪv/",
+      "pos": "adj",
+      "ja": "非侵襲的な",
+      "nuance": "皮膚切開や体内穿刺を伴わずに受ける医療技術・刺激手法。"
+    },
+    "neuromodulation": {
+      "ipa": "/ˌnjʊərəʊmɒdjuˈleɪʃn/",
+      "pos": "noun",
+      "ja": "ニューロモデュレーション、神経調節",
+      "nuance": "電気的または薬剤的刺激を用いて神経系の活動を調整する治療技術。"
+    }
+  }
+}

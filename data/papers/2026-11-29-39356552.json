@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-29-39356552",
+  "entry_type": "daily_paper",
+  "date": "2026-11-29",
+  "pmid": "39356552",
+  "pmcid": "PMC11446544",
+  "doi_url": "https://doi.org/10.7554/eLife.95599",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39356552/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11446544/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "eLife (2024)",
+  "impact_factor": 7.7,
+  "doi": "10.7554/eLife.95599",
+  "title_en": "Cardiac afferent signals can facilitate visual dominance in binocular rivalry.",
+  "title_ja": "心臓求心性信号は両眼視野闘争における視覚優位性を促進し得る",
+  "tags": [
+    "Cardiac Afferent Signals",
+    "Binocular Rivalry",
+    "Interoception",
+    "Baroreceptor Hypothesis"
+  ],
+  "summary": {
+    "problem": "心臓からの求心性内受容信号が視覚的意識に与える影響については直感的・実験的に矛盾した報告が存在し、従来の圧力受容体仮説（一律抑制モデル）の妥当性に疑問があった。",
+    "solution_and_method": "被験者のリアルタイム心電図に基づき、両眼視野闘争パラダイムの視覚刺激を心臓収縮期（圧力受容体作動時）または拡張期（消音時）に同期して点滅させ、刺激の知覚優位持続時間を測定した。",
+    "formula_block": "$$P(\\text{Dominance}) = f(\\text{Cardiac Phase})$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39356552</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.7554/eLife.95599</text>\n</svg>",
+    "key_results": "収縮期に同期した視覚刺激の知覚優位持続時間が有意に増加し、圧力受容体仮説の「一律抑制」の予測に反する結果が得られた。この効果は心拍認知課題で偶然レベルの識別能しか持たない被験者でも保持された。",
+    "discussion_and_implications": "心臓求心性信号は外受容知覚を一律に抑制するのではなく、特定の文脈において視覚的優位性を促進すること、およびこのプロセスが意識的な心拍認知とは独立して機能することが実証された。",
+    "relevance_to_my_research": "心拍周期（収縮期・拡張期）に伴う内受容入力が脳の知覚処理を位相依存的に変調する機構は、脳心臓点過程モデルにおける心拍位相依存的脳活動解析の強力な理論的根拠となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39356552</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.7554/eLife.95599</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Sensory signals from the body's visceral organs (e.g. the heart) can robustly influence the perception of exteroceptive sensations. This interoceptive-exteroceptive interaction has been argued to underlie self-awareness by situating one's perceptual awareness of exteroceptive stimuli in the context of one's internal state, but studies probing cardiac influences on visual awareness have yielded conflicting findings. In this study, we presented separate grating stimuli to each of subjects' eyes as in a classic binocular rivalry paradigm - measuring the duration for which each stimulus dominates in perception. However, we caused the gratings to 'pulse' at specific times relative to subjects' real-time electrocardiogram, manipulating whether pulses occurred during cardiac systole, when baroreceptors signal to the brain that the heart has contracted, or in diastole when baroreceptors are silent. The influential 'Baroreceptor Hypothesis' predicts the effect of baroreceptive input on visual perception should be uniformly suppressive. In contrast, we observed that dominance durations increased for systole-entrained stimuli, inconsistent with the Baroreceptor Hypothesis. Furthermore, we show that this cardiac-dependent rivalry effect is preserved in subjects who are at-chance discriminating between systole-entrained and diastole-presented stimuli in a separate interoceptive awareness task, suggesting that our results are not dependent on conscious access to heartbeat sensations.",
+            "ja": "体内の内臓器官（例：心臓）からの感覚信号は、外受容感覚の知覚に強力な影響を与える可能性がある。この内受容-外受容相互作用は、自身の内部状態の文脈の中に外受容刺激の知覚的意識を位置付けることで自己意識の基礎となると論じられてきたが、視覚的意識に対する心臓の影響を調べた研究では矛盾する結果が得られていた。本研究では、伝統的な両眼視野闘争パラダイムに従い、被験者の左右の目に異なる格子刺激を提示し、各刺激が知覚上で優位に立つ時間を測定した。しかし、被験者のリアルタイムの心電図に対して特定のタイミングで格子を「パルス」させ、心臓の収縮期（圧力受容体が心臓の収縮を脳に伝達する時期）または拡張期（圧力受容体が消音している時期）にパルスが発生するように操作した。影響力のある「圧力受容体仮説」は、圧力受容入力が視覚知覚に与える影響は一律に抑制的であると予測する。対照的に、我々は収縮期に同期した刺激の優位持続時間が増加することを観察し、これは圧力受容体仮説と一致しなかった。さらに、この心臓依存的な視野闘争効果は、別の内受容意識タスクにおいて収縮期同期刺激と拡張期提示刺激をチャンスレベルでしか識別できない被験者においても維持されていることを示し、我々の結果が心拍自覚への意識的アクセスに依存しないことを示唆している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "interoceptive": {
+      "ipa": "/ˌɪntərəʊˈseptɪv/",
+      "pos": "adj",
+      "ja": "内受容の、身体内部感覚の",
+      "nuance": "心臓や内臓など体内の生理状態を察知する感覚伝達系。"
+    },
+    "exteroceptive": {
+      "ipa": "/ˌekstərəʊˈseptɪv/",
+      "pos": "adj",
+      "ja": "外受容の、外部感覚の",
+      "nuance": "視覚や聴覚など体外環境からの刺激を感知する感覚系。"
+    },
+    "systole": {
+      "ipa": "/ˈsɪstəli/",
+      "pos": "noun",
+      "ja": "収縮期",
+      "nuance": "心室が収縮して血液を送り出し、圧力受容体が最も強く刺激される心拍位相。"
+    },
+    "diastole": {
+      "ipa": "/daɪˈæstəli/",
+      "pos": "noun",
+      "ja": "拡張期",
+      "nuance": "心臓が拡張して血液を満たす時期で、圧力受容体の発火が低下する心拍位相。"
+    },
+    "entrain": {
+      "ipa": "/ɪnˈtreɪn/",
+      "pos": "verb",
+      "ja": "同期させる、引き込む",
+      "nuance": "外部の物理的刺激や周期を心拍などの体内リズムに同調させること。"
+    }
+  }
+}

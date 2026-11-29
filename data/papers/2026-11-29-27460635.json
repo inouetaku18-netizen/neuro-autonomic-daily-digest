@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-29-27460635",
+  "entry_type": "daily_paper",
+  "date": "2026-11-29",
+  "pmid": "27460635",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1080/17461391.2016.1207708",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/27460635/",
+  "pmc_url": "",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "European journal of sport science (2016)",
+  "impact_factor": 2.5,
+  "doi": "10.1080/17461391.2016.1207708",
+  "title_en": "Alterations in autonomic cardiac modulation in response to normobaric hypoxia.",
+  "title_ja": "常圧低酸素暴露に対する自律神経系心臓調節の変動",
+  "tags": [
+    "Heart Rate Variability",
+    "Normobaric Hypoxia",
+    "Sample Entropy",
+    "Detrended Fluctuation Analysis"
+  ],
+  "summary": {
+    "problem": "急性の常圧低酸素環境への曝露が自律神経系による心臓調節機能（心拍変動）に与える具体的な影響および変化の閾値が明確にされていなかった。",
+    "solution_and_method": "健康男性10名を対象に、5段階の吸入酸素積分（FIO2: 20.3%〜9.8%）環境下で仰臥位心電図と動脈血酸素飽和度（SaO2）を測定し、RR間隔の時系列から時間・周波数・非線形解析（DFA-α1, SampEn）を実施した。",
+    "formula_block": "$$SampEn(m, r, N) = -\\ln \\frac{A}{B}$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 27460635</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1080/17461391.2016.1207708</text>\n</svg>",
+    "key_results": "9.8% FIO2への曝露時において、SaO2の有意な低下と心拍数の有意な上昇（d = 1.16）が認められた。また全パワースペクトルlnTP（d = 1.84）およびサンプルエントロピーSampEn（d = 0.98）が有意に低下し、DFA-α1（d = 0.72）は有意に増加した。",
+    "discussion_and_implications": "吸入酸素濃度約9.8%（標高約6000m相当）に臨界閾値が存在し、このレベルを超えると心臓の自律神経系調節および複雑性が顕著に低下・変調することが明らかになった。",
+    "relevance_to_my_research": "非線形HRV指標（SampEnやDFA-α1）を用いた自律神経変調の捉え方は、低酸素・ストレス下における非線形心臓ダイナミクスや点過程モデルの評価指標構築に直接応用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 27460635</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1080/17461391.2016.1207708</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[PURPOSE] The present study aimed to determine if autonomic cardiac modulation was influenced by acute exposure to normobaric hypoxia.\n\n[METHOD] Ten healthy male lowland dwellers completed five block-randomised single-blinded, crossed-over acute exposures to a normobaric hypoxic environment, each separated by 24 hours' recovery (20.3%, 17.4%, 14.5%, 12.0% and 9.8% FIO2). Supine recordings were made of arterial oxygen saturation and electrocardiogram (ECG). RR intervals from the ECG trace were analysed for time (SDNN, lnrMSSD), frequency (lnVLF, lnLF, lnHF, lnTP, LFnu, and HFnu), and nonlinear (DFA-α1 and SampEn) heart rate variability components.\n\n[RESULTS] A significant reduction in arterial SaO2 occurred with reduced FIO2, along with a rise in heart rate (Cohen's d = 1.16, 95% Confidence Interval [2.64-6.46]), significant at 9.8% FIO2. A decrease in autonomic cardiac modulation was also found as shown by a statistically significant (at 9.8% FIO2) decrease in lnTP (d = 1.84 [1.74-1.94]), and SampEn (d = 0.98 [0.83-1.12]) and an increase in DFA-α1 (d = 0.72 [0.60-0.84]) from normoxia at 9.8% FIO2.\n\n[CONCLUSION] The decrease in variability indicated a reduction in autonomic cardiac modulation. There appears to be a threshold ∼9.8% FIO2 (∼6000 m equiv.), below which significant alterations in autonomic control occur.",
+            "ja": "[目的] 本研究は、常圧低酸素への急性暴露が自律神経系心臓調節に影響を与えるかどうかを決定することを目的とした。[方法] 10名の健康な男性低地居住者が、24時間の間隔を空けた5回のブロックランダム化単盲検クロスオーバー急性常圧低酸素環境暴露（20.3%、17.4%、14.5%、12.0%、および9.8% FIO2）を完了した。動脈血酸素飽和度および心電図（ECG）の仰臥位記録が行われた。ECG波形からのRR間隔について、時間領域（SDNN、lnrMSSD）、周波数領域（lnVLF、lnLF、lnHF、lnTP、LFnu、HFnu）、および非線形（DFA-α1およびSampEn）心拍変動成分を解析した。[結果] FIO2の低下に伴い動脈血SaO2の有意な減少が生じ、心拍数の上昇（コーエンのd = 1.16, 95%信頼区間 [2.64-6.46]）に伴い9.8% FIO2で有意であった。また、9.8% FIO2において、常圧状態からのlnTPの統計的に有意な減少（d = 1.84 [1.74-1.94]）、SampEnの減少（d = 0.98 [0.83-1.12]）、およびDFA-α1の増加（d = 0.72 [0.60-0.84]）によって示されるように、自律神経系心臓調節の低下が見られた。[結論] 変動性の低下は自律神経系心臓調節の減少を示した。自律神経調節に有意な変動が生じる約9.8% FIO2（標高約6000 m相当）の閾値が存在すると考えられる。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "hypoxia": {
+      "ipa": "/haɪˈpɒksiə/",
+      "pos": "noun",
+      "ja": "低酸素症、低酸素状態",
+      "nuance": "生体組織へ供給される酸素濃度が正常値より低い状態。"
+    },
+    "autonomic": {
+      "ipa": "/ˌɔːtəˈnɒmɪk/",
+      "pos": "adj",
+      "ja": "自律神経の",
+      "nuance": "心拍や呼吸など無意識に制御される不随意機能を指す。"
+    },
+    "supine": {
+      "ipa": "/ˈsuːpaɪn/",
+      "pos": "adj",
+      "ja": "仰臥位の、仰向けになった",
+      "nuance": "生理学実験において体位を統一するための基本姿勢。"
+    },
+    "modulation": {
+      "ipa": "/ˌmɒdʒuˈleɪʃn/",
+      "pos": "noun",
+      "ja": "調節、変調",
+      "nuance": "自律神経系が心拍数や血管抵抗を動的にコントロールする作用。"
+    },
+    "cross-over": {
+      "ipa": "/ˈkrɒsəʊvə(r)/",
+      "pos": "adj",
+      "ja": "クロスオーバー試験の",
+      "nuance": "同一被験者に複数の異なる条件を順次適用する実験デザイン。"
+    }
+  }
+}

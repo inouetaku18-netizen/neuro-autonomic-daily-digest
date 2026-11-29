@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-29-38082179",
+  "entry_type": "daily_paper",
+  "date": "2026-11-29",
+  "pmid": "38082179",
+  "pmcid": "PMC11357987",
+  "doi_url": "https://doi.org/10.1038/s41551-023-01117-y",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38082179/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357987/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Nature biomedical engineering (2024)",
+  "impact_factor": 25.0,
+  "doi": "10.1038/s41551-023-01117-y",
+  "title_en": "Macroscopic resting-state brain dynamics are best described by linear models.",
+  "title_ja": "巨視的な安静時脳ダイナミクスは線形モデルによって最もよく記述される",
+  "tags": [
+    "Macroscopic Brain Dynamics",
+    "Linear Autoregressive Models",
+    "fMRI BOLD Signal",
+    "Intracranial EEG"
+  ],
+  "summary": {
+    "problem": "大規模な神経ネットワークは複雑な非線形ダイナミクスを示すと一般に仮定されているが、全脳レベルの巨視的な安静時脳活動をモデル化する際に非線形モデルが本当に必須であるかは未検証であった。",
+    "solution_and_method": "Human Connectome Project（700名）のfMRI BOLDデータとRestoring Active Memory project（122名）のiEEG局所電位データに対し、最先端の線形・非線形モデル群（線形自己回帰モデル等）を適用し、予測能力・計算複雑性・残差ダイナミクスの3指標で比較検証した。",
+    "formula_block": "$$x_{t} = \\sum_{i=1}^{p} A_i x_{t-i} + \\epsilon_t$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38082179</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41551-023-01117-y</text>\n</svg>",
+    "key_results": "予測能力、計算複雑性、非説明残差ダイナミクスの3指標すべてにおいて、線形自己回帰モデルが非線形モデル群よりも優れていた。微視的非線形性が巨視化時の「空間平均化」「時間平均化」「観測ノイズ」「制限されたサンプル数」の4因子で遮蔽されることを実証した。",
+    "discussion_and_implications": "安静時における巨視的脳活動の解析や予測には、複雑な非線形モデルよりも、計算コストが低く解釈性に優れる線形モデルを用いることが妥当であると結論付けられた。",
+    "relevance_to_my_research": "巨視的時系列データにおいて微視的非線形性が平均化等により線形近似可能になるという知見は、Koopman作用素を用いた高次元脳心臓ダイナミクスの線形モデル化や計算効率的な動的制御系設計の妥当性を強く補強する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38082179</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41551-023-01117-y</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "It is typically assumed that large networks of neurons exhibit a large repertoire of nonlinear behaviours. Here we challenge this assumption by leveraging mathematical models derived from measurements of local field potentials via intracranial electroencephalography and of whole-brain blood-oxygen-level-dependent brain activity via functional magnetic resonance imaging. We used state-of-the-art linear and nonlinear families of models to describe spontaneous resting-state activity of 700 participants in the Human Connectome Project and 122 participants in the Restoring Active Memory project. We found that linear autoregressive models provide the best fit across both data types and three performance metrics: predictive power, computational complexity and the extent of the residual dynamics unexplained by the model. To explain this observation, we show that microscopic nonlinear dynamics can be counteracted or masked by four factors associated with macroscopic dynamics: averaging over space and over time, which are inherent to aggregated macroscopic brain activity, and observation noise and limited data samples, which stem from technological limitations. We therefore argue that easier-to-interpret linear models can faithfully describe macroscopic brain dynamics during resting-state conditions.",
+            "ja": "大容量のニューロンネットワークは多種多様な非線形挙動を示すと通常想定されている。ここでは、頭蓋内電極脳波検査による局所電位の測定および機能的磁気共鳴画像法による全脳の血中酸素レベル依存性脳活動の測定から導出された数学モデルを活用することにより、この想定に異議を唱える。我々は、Human Connectome Projectの700名の参加者およびRestoring Active Memory projectの122名の参加者の自発的な安静時活動を記述するために、最先端の線形および非線形モデル群を使用した。その結果、線形自己回帰モデルが、予測能力、計算複雑性、モデルで説明されない残差ダイナミクスの程度の3つの性能指標すべてにおいて、両方のデータタイプにわたって最も良く適合することを見出した。この観察を説明するために、我々は微視的な非線形ダイナミクスが、集約された巨視的脳活動に固有である空間的および時間的平均化と、技術的限界に起因する観測ノイズおよび制限されたデータサンプルの4つの因子によって相殺または遮蔽され得ることを示す。したがって、我々は、より解釈が容易な線形モデルが安静時条件下での巨視的脳ダイナミクスを忠実に記述できると主張する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "macroscopic": {
+      "ipa": "/ˌmækrəˈskɒpɪk/",
+      "pos": "adj",
+      "ja": "巨視的な",
+      "nuance": "全脳レベルや大規模ネットワークなど集約されたスケールを指す際に用いられる。"
+    },
+    "autoregressive": {
+      "ipa": "/ˌɔːtəʊrɪˈɡresɪv/",
+      "pos": "adj",
+      "ja": "自己回帰の",
+      "nuance": "過去の自身のデータ値に基づいて未来の値を予測する統計モデルの属性。"
+    },
+    "intracranial": {
+      "ipa": "/ˌɪntrəˈkreɪniəl/",
+      "pos": "adj",
+      "ja": "頭蓋内の",
+      "nuance": "脳内に直接電極を挿入して記録する生体信号（iEEGなど）の性質を表す。"
+    },
+    "counteract": {
+      "ipa": "/ˌkaʊntərˈækt/",
+      "pos": "verb",
+      "ja": "相殺する、打ち消す",
+      "nuance": "ある作用や効果に対して逆の力を及ぼして中和させる現象を表現する。"
+    },
+    "spontaneous": {
+      "ipa": "/spɒnˈteɪniəs/",
+      "pos": "adj",
+      "ja": "自発的な",
+      "nuance": "外部刺激が存在しない安静状態などで自然発生する脳活動を指す。"
+    }
+  }
+}
