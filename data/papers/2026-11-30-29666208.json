@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-30-29666208",
+  "entry_type": "daily_paper",
+  "date": "2026-11-30",
+  "pmid": "29666208",
+  "pmcid": "PMC6124639",
+  "doi_url": "https://doi.org/10.1136/jnnp-2017-315922",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29666208/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6124639/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Journal of neurology, neurosurgery, and psychiatry (2018)",
+  "impact_factor": 11.0,
+  "doi": "10.1136/jnnp-2017-315922",
+  "title_en": "Insights into Parkinson's disease from computational models of the basal ganglia.",
+  "title_ja": "大脳基底核の計算論モデルから得られるパーキンソン病の知見",
+  "tags": [
+    "計算論的神経科学",
+    "大脳基底核ダイナミクス",
+    "ベータ振動",
+    "脳深部刺激療法"
+  ],
+  "summary": {
+    "problem": "運動障害は神経回路の変化が複雑に絡み合うことで生じるが、治療法がこれらの変化に多面的に干渉するため、その作用機序や症状改善の機序が不完全にしか解明されていない点。",
+    "solution_and_method": "パーキンソン病を対象とし、ドパミン脱落のメカニズム、15-30 Hzのベータ振動を生じる神経ダイナミクス、および脳深部刺激療法（DBS）の治療作用を扱った各種計算論モデルを記述レベル横断的にレビュー・整理した。",
+    "formula_block": "$$\\tau \\frac{dr}{dt} = -r + f\\left(\\sum_j W_{ij} r_j + I_{\\text{ext}}\\right)$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 29666208</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1136/jnnp-2017-315922</text>\n</svg>",
+    "key_results": "計算論モデルにより、ドパミン消失が基底核機能に及ぼす影響、15-30 Hzの異常なベータ帯域振動の発生動態、および脳深部刺激療法（DBS）の治療的メカニズムが統一的かつ説得力をもって説明可能であることが示された。",
+    "discussion_and_implications": "多階層にわたる計算論モデリングは、パーキンソン病の原因、症状発現、治療介入効果を包括的かつ定量的に解明するための不可欠なツールである。",
+    "relevance_to_my_research": "基底核の大規模回路モデルやベータ帯域振動の同定手法は、脳-心臓連関における皮質下自律神経中枢のダイナミクス推定や、リザーバコンピューティング（RC）・Koopman作用素を用いた神経回路制御系の同定と閉ループ刺激制御に応用可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 29666208</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1136/jnnp-2017-315922</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Movement disorders arise from the complex interplay of multiple changes to neural circuits. Successful treatments for these disorders could interact with these complex changes in myriad ways, and as a consequence their mechanisms of action and their amelioration of symptoms are incompletely understood. Using Parkinson's disease as a case study, we review here how computational models are a crucial tool for taming this complexity, across causative mechanisms, consequent neural dynamics and treatments. For mechanisms, we review models that capture the effects of losing dopamine on basal ganglia function; for dynamics, we discuss models that have transformed our understanding of how beta-band (15-30 Hz) oscillations arise in the parkinsonian basal ganglia. For treatments, we touch on the breadth of computational modelling work trying to understand the therapeutic actions of deep brain stimulation. Collectively, models from across all levels of description are providing a compelling account of the causes, symptoms and treatments for Parkinson's disease.",
+            "ja": "運動障害は神経回路に対する複数の変化が複雑に相互作用することによって生じる。これらの障害に対する有効な治療法は、この複雑な変化と無数の方法で相互作用する可能性があり、その結果として、作用機序や症状の改善機序は完全には理解されていない。本論文では、パーキンソン病をケーススタディとして用い、原因となるメカニズム、結果として生じる神経ダイナミクス、そして治療法に至るまで、計算論モデルがこの複雑性を克服するための極めて重要なツールであることをレビューする。メカニズムに関しては、ドパミン消失が大脳基底核機能に与える影響を捉えたモデルを概説する。ダイナミクスに関しては、パーキンソン病の大脳基底核においてベータ帯域（15-30 Hz）の振動がどのように生じるかについての我々の理解を変革したモデルについて論じる。治療法に関しては、脳深部刺激療法の治療作用を理解しようとする計算論モデリング研究の広がりについて触れる。総合すると、あらゆる記述レベルにわたるモデルが、パーキンソン病の原因、症状、および治療法に対する説得力のある説明を提供している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "interplay": {
+      "ipa": "/ˈɪntəpleɪ/",
+      "pos": "noun",
+      "ja": "相互作用",
+      "nuance": "複数の要因が互いに複雑に影響し合う状況を表す学術的表現。"
+    },
+    "amelioration": {
+      "ipa": "/əˌmiːliəˈreɪʃn/",
+      "pos": "noun",
+      "ja": "改善、緩和",
+      "nuance": "疾患の症状や好ましくない状態が好転することを指す医学・生物学用語。"
+    },
+    "taming": {
+      "ipa": "/ˈteɪmɪŋ/",
+      "pos": "verb",
+      "ja": "制御する、手なずける",
+      "nuance": "手に負えない複雑なシステムや現象をモデル化などによって扱いやすくすること。"
+    },
+    "oscillations": {
+      "ipa": "/ˌɒsɪˈleɪʃnz/",
+      "pos": "noun",
+      "ja": "振動、発振",
+      "nuance": "神経集団の周期的な同調発火や電位変動を表す標準的な神経科学用語。"
+    },
+    "compelling": {
+      "ipa": "/kəmˈpelɪŋ/",
+      "pos": "adj",
+      "ja": "説得力のある",
+      "nuance": "証拠や論理が非常に明確で強く納得させる性質を示す表現。"
+    }
+  }
+}

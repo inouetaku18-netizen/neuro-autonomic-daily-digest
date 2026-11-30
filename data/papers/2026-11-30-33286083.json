@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-30-33286083",
+  "entry_type": "daily_paper",
+  "date": "2026-11-30",
+  "pmid": "33286083",
+  "pmcid": "PMC7516766",
+  "doi_url": "https://doi.org/10.3390/e22030309",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33286083/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7516766/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Entropy (Basel, Switzerland) (2020)",
+  "impact_factor": 2.8,
+  "doi": "10.3390/e22030309",
+  "title_en": "Nonlinear Methods Most Applied to Heart-Rate Time Series: A Review.",
+  "title_ja": "心拍時系列に最も広く適用されている非線形手法：レビュー",
+  "tags": [
+    "非線形心拍変動",
+    "フラクタル解析",
+    "エントロピー解析",
+    "複雑性理論"
+  ],
+  "summary": {
+    "problem": "心拍変動を評価する多くの非線形数学的手法が研究で成果を収めているものの、臨床応用への実用化には至っていない点。",
+    "solution_and_method": "カオス、フラクタル性、複雑性理論に基づく主要な非線形時系列解析手法（ポアンカレプロット、リカレンスプロット、フラクタル/相関次元、DFA、ハースト指数、リアプノフ指数、各種エントロピー、シンボリックダイナミクス）の定義と応用例を包括的に整理・レビューした。",
+    "formula_block": "$$\\text{SampEn}(m, r, N) = -\\ln\\left(\\frac{A^m(r)}{B^m(r)}\\right)$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33286083</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/e22030309</text>\n</svg>",
+    "key_results": "ポアンカレプロット、リカレンスプロット解析、フラクタル次元、相関次元、DFA、ハースト指数、最大リアプノフ指数、各種エントロピー尺度（シャノン、条件付き、近似、サンプル、マルチスケール）、シンボリックダイナミクスが心拍動態の評価において最も多用されている手法として特定され、その応用性が示された。",
+    "discussion_and_implications": "非線形解析は心血管系の複雑な適応状態や病態を解明する強力なツールであるが、臨床応用への橋渡しを果たすためには標準化や解釈性の向上が求められる。",
+    "relevance_to_my_research": "サンプルエントロピーやDFA、シンボリックダイナミクスなどの指標は、脳心臓点過程モデルにおける局所共分散やKoopman作用素による非線形観測量関数の基底設計に直接寄与する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33286083</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/e22030309</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The heart-rate dynamics are one of the most analyzed physiological interactions. Many mathematical methods were proposed to evaluate heart-rate variability. These methods have been successfully applied in research to expand knowledge concerning the cardiovascular dynamics in healthy as well as in pathological conditions. Notwithstanding, they are still far from clinical practice. In this paper, we aim to review the nonlinear methods most used to assess heart-rate dynamics. We focused on methods based on concepts of chaos, fractality, and complexity: Poincaré plot, recurrence plot analysis, fractal dimension (and the correlation dimension), detrended fluctuation analysis, Hurst exponent, Lyapunov exponent entropies (Shannon, conditional, approximate, sample entropy, and multiscale entropy), and symbolic dynamics. We present the description of the methods along with their most notable applications.",
+            "ja": "心拍ダイナミクスは最も解析されている生理学的相互作用の一つである。心拍変動を評価するために多くの数学的手法が提案されてきた。これらの手法は、健常時ならびに病態時における心血管ダイナミクスに関する知識を拡大するため、研究において成功裏に適用されてきた。それにもかかわらず、これらは依然として臨床現場からは程遠い。本論文では、心拍ダイナミクスの評価に最も用いられている非線形手法をレビューすることを目的とする。我々は、カオス、フラクタル性、および複雑性の概念に基づく手法、すなわちポアンカレプロット、リカレンスプロット解析、フラクタル次元（および相関次元）、トレンド除去変動解析（DFA）、ハースト指数、リアプノフ指数、各種エントロピー（シャノン、条件付き、近似、サンプルエントロピー、およびマルチスケールエントロピー）、ならびにシンボリックダイナミクスに焦点を当てた。我々はこれらの手法の解説を、その最も顕著な応用例とともに提示する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "notwithstanding": {
+      "ipa": "/ˌnɒtwɪθˈstændɪŋ/",
+      "pos": "preposition",
+      "ja": "それにもかかわらず",
+      "nuance": "前述の成果が存在する事実を踏まえつつ、反する現実を対比させる硬い接続表現。"
+    },
+    "fractality": {
+      "ipa": "/frækˈtæləti/",
+      "pos": "noun",
+      "ja": "フラクタル性",
+      "nuance": "自己相似性やスケール不変性を持つ幾何学的・動的構造を指す物理・数学用語。"
+    },
+    "recurrence": {
+      "ipa": "/rɪˈkʌrəns/",
+      "pos": "noun",
+      "ja": "再帰、回帰",
+      "nuance": "力学系が過去の状態の近傍に再び戻ってくる現象を示す解析用語。"
+    },
+    "detrended": {
+      "ipa": "/diːˈtrendɪd/",
+      "pos": "adj",
+      "ja": "トレンド除去された",
+      "nuance": "時系列データから長周期の変動傾向成分を数学的に差し引いた状態。"
+    },
+    "symbolic": {
+      "ipa": "/sɪmˈbɒlɪk/",
+      "pos": "adj",
+      "ja": "シンボリックな、記号化された",
+      "nuance": "連続時系列を離散的な記号列に変換して情報量を評価する手法の呼称。"
+    }
+  }
+}

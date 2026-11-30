@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-30-36608653",
+  "entry_type": "daily_paper",
+  "date": "2026-11-30",
+  "pmid": "36608653",
+  "pmcid": "PMC9990527",
+  "doi_url": "https://doi.org/10.1016/j.cell.2022.11.027",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36608653/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9990527/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Cell (2023)",
+  "impact_factor": 45.5,
+  "doi": "10.1016/j.cell.2022.11.027",
+  "title_en": "An approximate line attractor in the hypothalamus encodes an aggressive state.",
+  "title_ja": "視床下部における近似ラインアトラクターが攻撃状態をコードする",
+  "tags": [
+    "力学系モデリング",
+    "ラインアトラクター",
+    "神経集団活動",
+    "神経状態空間"
+  ],
+  "summary": {
+    "problem": "視床下部が交尾や攻撃などの生得行動を調節する際、異なる神経核（MPOAとVMHvl）がどのような神経集団力学系コードを用いて行動状態を内部表現しているかが未解明であった点。",
+    "solution_and_method": "社会行動中のMPOAおよびVMHvlの神経集団活動に対し教師なし力学系モデリングを実施し、神経状態空間におけるアトラクター構造と時定数を解析した。",
+    "formula_block": "$$\\tau \\frac{d\\mathbf{x}}{dt} = -\\mathbf{x} + \\mathbf{F}(\\mathbf{x}) + \\mathbf{B}\\mathbf{u}$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36608653</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.cell.2022.11.027</text>\n</svg>",
+    "key_results": "VMHvlにおいて時定数50秒以上の支配的次元が近似ラインアトラクターを形成し、その軌道進行が攻撃性のエスカレーションおよび個体差と相関することを発見した。一方、MPOAではラインアトラクターは見られず、速いダイナミクスを持つ行動特異的発火が観察された。",
+    "discussion_and_implications": "類似の生得的社会行動であっても、視床下部核ごとに異なる集団符号化（遅い積分次元による持続的状態 vs 速い行動特異的表現）が使い分けられていることが示された。",
+    "relevance_to_my_research": "遅い時定数を持つラインアトラクターの存在は、リザーバコンピューティング（RC）における長短期記憶特性や、Koopman作用素解析による低次元遅延不変多様体の抽出と状態予測に直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36608653</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.cell.2022.11.027</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The hypothalamus regulates innate social behaviors, including mating and aggression. These behaviors can be evoked by optogenetic stimulation of specific neuronal subpopulations within MPOA and VMHvl, respectively. Here, we perform dynamical systems modeling of population neuronal activity in these nuclei during social behaviors. In VMHvl, unsupervised analysis identified a dominant dimension of neural activity with a large time constant (>50 s), generating an approximate line attractor in neural state space. Progression of the neural trajectory along this attractor was correlated with an escalation of agonistic behavior, suggesting that it may encode a scalable state of aggressiveness. Consistent with this, individual differences in the magnitude of the integration dimension time constant were strongly correlated with differences in aggressiveness. In contrast, approximate line attractors were not observed in MPOA during mating; instead, neurons with fast dynamics were tuned to specific actions. Thus, different hypothalamic nuclei employ distinct neural population codes to represent similar social behaviors.",
+            "ja": "視床下部は、交尾や攻撃を含む生得的な社会行動を調節している。これらの行動は、それぞれ内側視索前野（MPOA）および腹外側部視床下部腹内側核（VMHvl）内の特定の神経細胞サブ集団の光遺伝学的刺激によって誘発され得る。本研究において我々は、社会行動中におけるこれら神経核の集団神経活動の力学系モデリングを実施した。VMHvlにおいて教師なし解析を行ったところ、大きな時定数（50秒以上）を持つ神経活動の支配的な次元が同定され、神経状態空間内に近似ラインアトラクターが生成されていた。このアトラクターに沿った神経軌道の進行は攻撃行動のエスカレーションと相関しており、これが攻撃性のスケーラブルな状態をコードしている可能性が示唆された。これと一致して、積分次元の時定数の大きさにおける個体差は、攻撃性の個体差と強く相関していた。対照的に、交尾中のMPOAでは近似ラインアトラクターは観察されず、代わりに速いダイナミクスを持つニューロンが特定の行動にチューニングされていた。したがって、異なる視床下部核は、類似した社会行動を表現するために明確に異なる神経集団コードを採用している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "innate": {
+      "ipa": "/ɪˈneɪt/",
+      "pos": "adj",
+      "ja": "生得的な",
+      "nuance": "学習によらず生得的に備わっている本能的行動や神経回路特性を指す。"
+    },
+    "attractor": {
+      "ipa": "/əˈtræktə(r)/",
+      "pos": "noun",
+      "ja": "アトラクター、引き込み子",
+      "nuance": "力学系の状態空間において、近傍の軌道が時間とともに収束する不変集合。"
+    },
+    "escalation": {
+      "ipa": "/ˌeskəˈleɪʃn/",
+      "pos": "noun",
+      "ja": "段階的拡大、激化",
+      "nuance": "行動の強度や頻度が時間経過とともに連続的・累進的に高まること。"
+    },
+    "scalable": {
+      "ipa": "/ˈskeɪləbl/",
+      "pos": "adj",
+      "ja": "スケーラブルな、段階可変な",
+      "nuance": "二値的なオン・オフではなく、連続的な強度変調が可能な内部状態を表す。"
+    },
+    "integration": {
+      "ipa": "/ˌɪntɪˈɡreɪʃn/",
+      "pos": "noun",
+      "ja": "積分、統合",
+      "nuance": "神経回路が入力信号を時間的に蓄積・統合して持続的活動を形成するプロセス。"
+    }
+  }
+}

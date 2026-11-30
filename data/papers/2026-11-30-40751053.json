@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-11-30-40751053",
+  "entry_type": "daily_paper",
+  "date": "2026-11-30",
+  "pmid": "40751053",
+  "pmcid": "PMC12316975",
+  "doi_url": "https://doi.org/10.1038/s41598-025-12430-8",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40751053/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12316975/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Scientific reports (2025)",
+  "impact_factor": 3.8,
+  "doi": "10.1038/s41598-025-12430-8",
+  "title_en": "Brain activation and heart rate variability as markers of autonomic function under stress.",
+  "title_ja": "ストレス下における自律神経機能の指標としての脳活動と心拍変動",
+  "tags": [
+    "脳-心臓連関",
+    "中枢自律神経ネットワーク",
+    "一般化加法モデル",
+    "fMRI-HRV同時計測"
+  ],
+  "summary": {
+    "problem": "CANを介した脳-心臓相互作用が生理的・心理的ストレス調節に必須であるにもかかわらず、その基盤となる神経ダイナミクスが不明瞭であった点。",
+    "solution_and_method": "健常被験者32名を対象に、呼吸性リラクゼーション、心理社会的ストレス、回復期の3条件下でfMRIと心拍を同時計測し、非線形一般化加法モデル（GAM）を用いてCAN領域の脳活動から心拍数変化を予測した。",
+    "formula_block": "$$g(\\mathbb{E}[Y]) = \\beta_0 + \\sum_{i=1}^p f_i(X_i)$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40751053</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41598-025-12430-8</text>\n</svg>",
+    "key_results": "呼吸リラクゼーションとストレスの両方が心拍変動に有意な影響を与え、CAN領域の活動を惹起した。またCAN活動はストレス誘発時のHR変動と相関し、慢性ストレスは回復期の脳活動低下と相関した。さらにGAMによりCAN脳活動がHRV変化を予測可能であることが実証された。",
+    "discussion_and_implications": "ストレス自律神経応答における脳心臓軸の動的連関が実証され、ストレス耐性を高めるための神経介入ターゲットとして脳-心臓相互作用の重要性が強調された。",
+    "relevance_to_my_research": "CANのfMRI活動から心拍変動を予測する非線形モデリングは、非線形点過程HRV解析やKoopman作用素に基づく脳心臓連関の閉ループ制御器設計の実験的基盤となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40751053</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41598-025-12430-8</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Efficient brain-heart interactions, mediated by the central autonomic network (CAN), are crucial in regulating physiological and psychological stress. The ability of the autonomic nervous system to adapt to stress predicts resilience to cardiovascular, anxiety, and mood disorders. Since the neural dynamics underlying brain-heart interactions remain poorly understood, this study investigated brain activation and heart rate variability (HRV) during stress and relaxation. Functional magnetic resonance imaging (fMRI) and peripheral heart rate assessment were used to assess brain-heart coupling during breathing-induced relaxation, psychosocial stress and stress recovery in 32 healthy participants. We assessed the relation between perceived stress and brain activation, and employed non-linear generalized additive models to forecast changes in HR based on brain activation in the CAN. Both breathing-induced relaxation and stress induction significantly affected HR variation and triggered brain activation in CAN-related regions. HR variation was related to CAN activity during stress induction, and that chronic stress was linked to reduced brain activation during stress recovery. Finally, we demonstrated that brain activation within the CAN predicts changes in HRV. Our results offer novel insights into dynamic brain-heart interactions during stress-related autonomic regulation and emphasize the brain-heart axis's potential as a target for therapeutic interventions aimed at enhancing stress resilience.",
+            "ja": "中枢自律神経ネットワーク（CAN）によって媒介される効率的な脳-心臓相互作用は、生理学的および心理的ストレスの調節において極めて重要である。自律神経系がストレスに適応する能力は、心血管疾患、不安障害、気分障害に対する回復力を予測する。脳-心臓相互作用を支える神経ダイナミクスは依然として十分に解明されていないため、本研究ではストレスおよびリラクゼーション中における脳活動と心拍変動（HRV）を調査した。32名の健常参加者を対象に、呼吸誘発リラクゼーション、心理社会的ストレス、およびストレス回復期における脳-心臓連関を評価するため、機能的磁気共鳴画像法（fMRI）と末梢心拍測定を用いた。我々は主観的ストレスと脳活動との関係を評価し、非線形一般化加法モデル（GAM）を用いてCAN内の脳活動に基づき心拍数の変化を予測した。呼吸誘発リラクゼーションとストレス誘導の両方がHR変動に有意な影響を与え、CAN関連領域における脳活動を引き起こした。HR変動はストレス誘導中のCAN活動と関連しており、慢性ストレスはストレス回復期における脳活動の低下と関連していた。最終的に、我々はCAN内の脳活動がHRVの変化を予測することを実証した。我々の結果は、ストレス関連の自律神経調節中における動的な脳-心臓相互作用に関する新たな知見を提供し、ストレス回復力向上を目的とした治療介入の標的としての脳-心臓軸の可能性を強調するものである。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "resilience": {
+      "ipa": "/rɪˈzɪliəns/",
+      "pos": "noun",
+      "ja": "回復力、レジリエンス",
+      "nuance": "ストレスや病態負荷に対して元の正常状態に復帰する適応能力。"
+    },
+    "psychosocial": {
+      "ipa": "/ˌsaɪkəʊˈsəʊʃl/",
+      "pos": "adj",
+      "ja": "心理社会的な",
+      "nuance": "心理的要因と社会的環境要因が複合した実験刺激やストレス負荷を指す。"
+    },
+    "perceived": {
+      "ipa": "/pəˈsiːvd/",
+      "pos": "adj",
+      "ja": "知覚された、主観的な",
+      "nuance": "客観的測定値と対比して、被験者自身が認知・評価した心理量を指す。"
+    },
+    "additive": {
+      "ipa": "/ˈædətɪv/",
+      "pos": "adj",
+      "ja": "加法的な",
+      "nuance": "非線形関数の和として出力を表現する統計モデリング用語（GAM等）。"
+    },
+    "interventions": {
+      "ipa": "/ˌɪntəˈvenʃnz/",
+      "pos": "noun",
+      "ja": "介入、治療手段",
+      "nuance": "生体システムや疾患状態を好転させるために外部から働きかける行為。"
+    }
+  }
+}
