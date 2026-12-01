@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-01-41196683",
+  "entry_type": "daily_paper",
+  "date": "2026-12-01",
+  "pmid": "41196683",
+  "pmcid": "PMC12768524",
+  "doi_url": "https://doi.org/10.1016/j.celrep.2025.116507",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41196683/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12768524/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Cell reports (2025)",
+  "impact_factor": 7.5,
+  "doi": "10.1016/j.celrep.2025.116507",
+  "title_en": "Molecular and functional asymmetry in Cckar-expressing vagal sensory neurons.",
+  "title_ja": "Cckar発現迷走神経感覚ニューロンにおける分子および機能的左右非対称性",
+  "tags": [
+    "Vagus Nerve",
+    "Nodose Ganglia",
+    "Asymmetry",
+    "Single-Nucleus RNA-seq"
+  ],
+  "summary": {
+    "problem": "右迷走神経選択的な報酬シグナル伝達およびドパミン放出を駆動する分子・神経節レベルの解剖学的非対称性の詳細が不明であった点。",
+    "solution_and_method": "マウスおよびラットの結節神経節を対象に、単一核RNAシーケンシング（snRNA-seq）、in situ ハイブリダイゼーション、カルシウムイメージングを組み合わせて遺伝子発現パターンと細胞機能を解析した。",
+    "formula_block": "$$\\text{Afferent Signal}_{\\text{Right}} \\neq \\text{Afferent Signal}_{\\text{Left}}$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 41196683</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.celrep.2025.116507</text>\n</svg>",
+    "key_results": "Chrna3とCckarを共発現する特定の神経クラスタが右結節神経節に優位に存在することを発見。この集団はGlp1rやSctrなど消化器シグナル伝達に関連する遺伝子も発現していた。",
+    "discussion_and_implications": "右側の迷走神経結節神経節における特定の化学感受性ニューロンの偏在が、内臓感覚に由来する報酬系の非対称な脳内符号化の分子基盤となっている。",
+    "relevance_to_my_research": "迷走神経入力の左右非対称性は、脳心臓連関モデルや迷走神経刺激（VNS）による自律神経制御（RC+Koopman制御）における入出力非対称性の数理モデル化に不可欠な知見である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 41196683</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.celrep.2025.116507</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The vagus nerves are important carriers of sensory information from the viscera to the brain. Emerging evidence suggests that sensory signaling through the right, but not the left, vagus nerve evokes striatal dopamine release and reinforces appetitive behaviors. However, the extent to which differential gene expression within vagal sensory neurons may underlie this asymmetric reward-related signaling is unknown. Here, we use single-nucleus RNA sequencing, in situ hybridization, and calcium imaging to identify a single cluster of neurons, defined by co-expression of Chrna3 (nicotinic acetylcholine receptor subunit 3) and Cckar (cholecystokinin 1 receptor), that is preferentially expressed in the right nodose ganglia of rats and mice. This neuronal population also expresses several genes implicated in digestive signaling, including Glp1r and Sctr, consistent with a gut-innervating subtype. Our results suggest that right-biased expression of this unique chemosensing vagal cell type may contribute to asymmetric encoding of interoceptive rewards by the vagus nerves.",
+            "ja": "迷走神経は内臓から脳へ感覚情報を伝達する重要な担い手である。左ではなく右の迷走神経を介する感覚シグナル伝達が線条体ドパミン放出を誘発し嗜好行動を強化することを示唆する証拠が増加している。しかし迷走神経感覚ニューロン内の異なる遺伝子発現がこの非対称な報酬関連シグナル伝達の基礎となり得る程度は不明である。本研究では単一核RNAシーケンシング、in situ ハイブリダイゼーション、およびカルシウムイメージングを用いて、ラットおよびマウスの右結節神経節に好んで発現するChrna3（ニコチン性アセチルコリン受容体サブユニット3）とCckar（コレシストキニン1受容体）の共発現によって定義される単一のニューロンクラスタを特定する。このニューロン集団はGlp1rやSctrを含む消化シグナルに関与する複数の遺伝子も発現しており消化管支配サブタイプと一致している。我々の結果はこのユニークな化学感受性迷走神経細胞タイプの右バイアス発現が迷走神経による内受容報酬の非対称な符号化に寄与している可能性を示唆している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "nodose ganglia": {
+      "ipa": "/noʊˈdoʊs ˈɡæŋɡliə/",
+      "pos": "noun",
+      "ja": "結節神経節（迷走神経下神経節）",
+      "nuance": "迷走神経の一次内臓感覚ニューロンの細胞体が集まる解剖学的構造。"
+    },
+    "interoceptive": {
+      "ipa": "/ˌɪntərəʊˈsɛptɪv/",
+      "pos": "adjective",
+      "ja": "内受容性の",
+      "nuance": "内臓や体内環境の状態を感知する身体感覚に関連する用語。"
+    },
+    "single-nucleus rna sequencing": {
+      "ipa": "/ˈsɪŋɡəl ˈnuːkliəs ɑːr ɛn eɪ ˈsiːkwənsɪŋ/",
+      "pos": "noun",
+      "ja": "単一核RNAシーケンシング",
+      "nuance": "個々の細胞核レベルで全トランスクリプトームを解析する高度な分子生物学手法。"
+    },
+    "in situ hybridization": {
+      "ipa": "/ɪn ˈsaɪtjuː ˌhaɪbrɪdɪˈzeɪʃən/",
+      "pos": "noun",
+      "ja": "組織内分子雑種形成法（イン・シチュ・ハイブリダイゼーション）",
+      "nuance": "組織切片上で特定のmRNAの空間的発現位置を可視化する技術。"
+    },
+    "chemosensing": {
+      "ipa": "/ˈkiːmoʊˌsɛnsɪŋ/",
+      "pos": "adjective",
+      "ja": "化学感受性の",
+      "nuance": "化学物質やホルモン等の分子を感知する受容機能を表す。"
+    }
+  }
+}

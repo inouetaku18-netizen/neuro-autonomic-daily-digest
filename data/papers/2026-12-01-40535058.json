@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-01-40535058",
+  "entry_type": "daily_paper",
+  "date": "2026-12-01",
+  "pmid": "40535058",
+  "pmcid": "PMC12174914",
+  "doi_url": "https://doi.org/10.2147/NSS.S515809",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40535058/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12174914/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Nature and science of sleep (2025)",
+  "impact_factor": 3.7,
+  "doi": "10.2147/NSS.S515809",
+  "title_en": "Transcutaneous Auricular Vagus Nerve Stimulation (taVNS) for Insomnia Disorder: A Narrative Review of Effectiveness, Mechanisms and Recommendations for Clinical Practice.",
+  "title_ja": "不眠症に対する経皮耳迷走神経刺激（taVNS）：効果、機序、および臨床実践への推奨に関するナラティブレビュー",
+  "tags": [
+    "taVNS",
+    "Insomnia Disorder",
+    "Autonomic Function",
+    "Brain Networks"
+  ],
+  "summary": {
+    "problem": "不眠症に対する既存療法の効果が不十分であり、非侵襲的アプローチであるtaVNSの臨床的効果、多面的な作用機序、および既存研究の限界を統合整理する必要があった点。",
+    "solution_and_method": "脳ネットワーク変調、神経伝達物質-ホルモン軸、抗炎症作用、自律神経機能変化の4つの視点から、taVNSの不眠症治療に関する臨床・基礎エビデンスを統合的に批評・分析したナラティブレビュー。",
+    "formula_block": "$$\\Delta \\text{PSQI} = f(\\text{taVNS}_{\\text{freq}}, \\text{taVNS}_{\\text{intensity}})$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40535058</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.2147/NSS.S515809</text>\n</svg>",
+    "key_results": "taVNSは睡眠の質、QOL、および抑うつ・不安等の負の感情を改善することが示されているが、現在の臨床試験デザインには手法上の欠陥が存在しエビデンスの質に課題が残る。",
+    "discussion_and_implications": "taVNSは不眠症の多面的治療法として有望であるものの、メカニズムの更なる解明と臨床応用推奨の標準化のために高品質なランダム化比較試験が必要である。",
+    "relevance_to_my_research": "taVNSによる自律神経調節と脳ネットワーク変調の統合的理解は、脳心臓点過程モデルを用いた閉ループ型VNS制御や非線形HRVフィードバック系の構築に直接応用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40535058</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.2147/NSS.S515809</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Insomnia disorder is a very common disease that has received widespread attention in modern society, but the effects of current treatments for insomnia disorder are far from satisfactory. Transcutaneous auricular vagus nerve stimulation (taVNS) is a safe and highly tolerated method, and it might be an alternative therapy for patients with insomnia disorder. This narrative review synthesizes clinical and mechanistic evidence of taVNS for insomnia disorder, critically analyzing its multimodal therapeutic actions from the perspectives of brain networks modulation, neurotransmitter-hormone axis regulation, anti-inflammatory effects, and changes in autonomic nerve function. Existing studies have shown that taVNS can improve sleep quality, quality of life and the accompanying negative emotions. However, the deficiencies in the current trial methods may lead to a reduction in the quality of evidence. Although existing findings support taVNS as a promising strategy for treating insomnia, more high-quality trials are needed to verify its benefits and elucidate its mechanisms of action.",
+            "ja": "不眠症は現代社会で広く関心を集めている非常に一般的な疾患であるが現在の不眠症治療の効果は満足のいくものからは程遠い。経皮耳迷走神経刺激（taVNS）は安全で耐容性の高い方法であり不眠症患者に対する代替療法となり得る。このナラティブレビューは不眠症に対するtaVNSの臨床的およびメカニズム的エビデンスを統合し脳ネットワークの変調、神経伝達物質-ホルモン軸の調節、抗炎症効果、および自律神経機能の変化の観点からその多面的な治療作用を批判的に分析する。既存の研究はtaVNSが睡眠の質、生活の質、および伴随する負の感情を改善できることを示している。しかし現在の試行方法における不備がエビデンスの質の低下につながる可能性がある。既存の知見は不眠症治療の有望な戦略としてtaVNSを支持しているもののその利益を検証し作用メカニズムを解明するにはさらなる高品質な試行が必要である。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "transcutaneous auricular vagus nerve stimulation": {
+      "ipa": "/ˌtrænzkjuːˈteɪniəs ɔːˈrɪkjʊlər ˈveɪɡəs nɜːrv ˌstɪmjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "経皮的耳介迷走神経刺激（taVNS）",
+      "nuance": "耳介の迷走神経皮膚枝を体外から電気刺激する非侵襲的治療技術。"
+    },
+    "insomnia disorder": {
+      "ipa": "/ɪnˈsɑːmniə dɪsˈɔːrdər/",
+      "pos": "noun",
+      "ja": "不眠症・不眠障害",
+      "nuance": "入眠困難や睡眠維持困難により日中の機能障害を惹起する病態。"
+    },
+    "narrative review": {
+      "ipa": "/ˈnærətɪv rɪˈvjuː/",
+      "pos": "noun",
+      "ja": "ナラティブレビュー（叙述的文献考察）",
+      "nuance": "メタアナリシスとは異なり、広範なテーマについて定性的に論述・整理する記述的レビュー。"
+    },
+    "autonomic nerve function": {
+      "ipa": "/ˌɔːtəˈnɑːmɪk nɜːrv ˈfʌŋkʃən/",
+      "pos": "noun",
+      "ja": "自律神経機能",
+      "nuance": "交感神経および副交感神経（迷走神経）による不随意な生理機能調節。"
+    },
+    "multimodal": {
+      "ipa": "/ˌmʌltiˈmoʊdəl/",
+      "pos": "adjective",
+      "ja": "多峰性の・多面的な",
+      "nuance": "複数の異なる経路やメカニズム（脳内ネットワーク、炎症、ホルモン等）に作用する性質。"
+    }
+  }
+}

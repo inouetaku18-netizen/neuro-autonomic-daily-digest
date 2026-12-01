@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-01-41006782",
+  "entry_type": "daily_paper",
+  "date": "2026-12-01",
+  "pmid": "41006782",
+  "pmcid": "PMC12475431",
+  "doi_url": "https://doi.org/10.1038/s41598-025-18554-1",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41006782/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12475431/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Scientific reports (2025)",
+  "impact_factor": 3.8,
+  "doi": "10.1038/s41598-025-18554-1",
+  "title_en": "An improved feature extraction algorithm for EEG-based driving fatigue recognition.",
+  "title_ja": "脳波に基づく運転疲労認識のための改善された特徴抽出アルゴリズム",
+  "tags": [
+    "EEG",
+    "Fatigue Detection",
+    "FastICA",
+    "Sample Entropy"
+  ],
+  "summary": {
+    "problem": "生EEG信号に含まれる眼電図（EOG）アーティファクトの干渉、および単一の特徴抽出手法では運転疲労に関連する特徴を十分に捉えきれず識別精度が制限される点。",
+    "solution_and_method": "EEMDとFastICAを組み合わせてEOGアーティファクトを除去する前処理を開発。その後、WPTによる時周波数特徴の抽出とSampEnによる非線形特性の評価を融合した多次元特徴ベクトルを生成し、SVMを用いて分類を行った。",
+    "formula_block": "$$SampEn(m, r, N) = -\\ln \\left( \\frac{A^m(r)}{B^m(r)} \\right)$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 41006782</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41598-025-18554-1</text>\n</svg>",
+    "key_results": "単一の特徴抽出手法と比較して、WPTとSampEnを統合した多次元特徴融合アプローチにより疲労脳波信号の詳細情報が正確に捕捉され、運転疲労の識別精度が顕著に向上した。",
+    "discussion_and_implications": "提案されたEEMD-FastICAおよびWPT-SampEn-SVMパイプラインは、ノイズの多い脳波データの精度向上に寄与し、実用的な運転疲労監視システムの開発に貢献する。",
+    "relevance_to_my_research": "脳波のSampEn解析や時周波数解釈は、非線形HRV解析やRC+Koopman制御における高次元生体時系列からの状態空間再構成・特徴抽出に応用可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 41006782</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41598-025-18554-1</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Fatigue driving detection is essential to prevent traffic accidents and ensure driving safety. Electroencephalogram (EEG) signals serving as the key physiological indicators of brain activity are widely used to assess the driving fatigue. However, the main challenge in EEG-based fatigue detection is the efficient extraction of features closely related to driving fatigue. This study explores preprocessing and feature extraction methods for fatigue EEG signals. Addressed the susceptibility of raw EEG signals to electrooculography (EOG) artifact interference, an innovative method combining Ensemble Empirical Mode Decomposition (EEMD) and Fast Independent Component Analysis (FastICA) is proposed. This method can effectively filter out EOG artifacts, resulting in purer EEG signals. Additionally, to overcome the limitations of single-method feature extraction and enhance detection accuracy, a novel strategy integrating Wavelet Packet Transform (WPT) and Sample Entropy (SampEn) is introduced. This approach first employs WPT to extract time-frequency features from purer EEG signals, then applies SampEn to capture their nonlinear features, and finally integrates these features into a comprehensive vector, which is classified using an Support Vector Machine (SVM). The experimental results demonstrate that compared to the single feature extraction methods, the proposed multi-feature fusion approach can more effectively capture the detailed information in fatigue EEG signals, significantly improving the recognition accuracy of driving fatigue detection.",
+            "ja": "疲労運転の検出は交通事故を防止し運転の安全を確保するために不可欠である。脳活動の重要な生理学的指標である脳波（EEG）信号は運転疲労の評価に広く利用されている。しかし脳波に基づく疲労検出における主な課題は運転疲労に密接に関連する特徴を効率的に抽出することである。本研究では疲労脳波信号の前処理および特徴抽出手法を探求する。生脳波信号の眼電図（EOG）アーティファクト干渉に対する感受性に対処するため集合経験的モード分解（EEMD）と高速独立成分分析（FastICA）を組み合わせた革新的な手法を提案する。この手法はEOGアーティファクトを効果的にろ過しより純粋なEEG信号をもたらす。さらに単一手法による特徴抽出の限界を克服し検出精度を向上させるためウェーブレットパケット変換（WPT）とサンプルエントロピー（SampEn）を統合する新しい戦略を導入する。この手法はまず純粋なEEG信号からWPTを用いて時空間周波数特徴を抽出し次いでSampEnを適用して非線形特徴を捉え最終的にこれらの特徴を包括的なベクトルに統合してサポートベクターマシン（SVM）により分類する。実験結果は提案された多次元特徴融合アプローチが単一特徴抽出手法と比較して疲労脳波信号の細部情報をより効果的に取得し運転疲労検出の識別精度を顕著に向上させることを示している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "electroencephalogram": {
+      "ipa": "/ɪˌlɛktroʊɛnˈsɛfələˌɡræm/",
+      "pos": "noun",
+      "ja": "脳波（図）",
+      "nuance": "脳の電位変動を記録した生理学的信号を指す場合に用いる。"
+    },
+    "ensemble empirical mode decomposition": {
+      "ipa": "/ɑːnˈsɑːmbəl ɛmˈpɪrɪkəl moʊd dˌiːkɑːmpəˈzɪʃən/",
+      "pos": "noun",
+      "ja": "集合経験的モード分解",
+      "nuance": "信号の非線形・非定常成分を適応的に分解する適応型信号処理手法。"
+    },
+    "sample entropy": {
+      "ipa": "/ˈsæmpəl ˈɛntrəpi/",
+      "pos": "noun",
+      "ja": "サンプルエントロピー",
+      "nuance": "時系列データの複雑性や規則性を評価する非線形指標。"
+    },
+    "artifact": {
+      "ipa": "/ˈɑːrtɪfækt/",
+      "pos": "noun",
+      "ja": "アーティファクト・雑音成分",
+      "nuance": "生体信号解析において生理的目的以外のノイズ（目まばたき等）を指す。"
+    },
+    "support vector machine": {
+      "ipa": "/səˈpɔːrt ˈvɛktər məˈʃiːn/",
+      "pos": "noun",
+      "ja": "サポートベクターマシン",
+      "nuance": "パターン認識や二値・多クラス分類に広く用いられる機械学習アルゴリズム。"
+    }
+  }
+}

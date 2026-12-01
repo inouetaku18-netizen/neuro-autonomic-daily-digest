@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-01-40528744",
+  "entry_type": "daily_paper",
+  "date": "2026-12-01",
+  "pmid": "40528744",
+  "pmcid": "PMC12258805",
+  "doi_url": "https://doi.org/10.1161/HYPERTENSIONAHA.125.24749",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40528744/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12258805/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Hypertension (Dallas, Tex. : 1979) (2025)",
+  "impact_factor": 7.9,
+  "doi": "10.1161/HYPERTENSIONAHA.125.24749",
+  "title_en": "Sympathetic Overactivation in the Resistant Hypertensive Phenotype: A Meta-Analysis of Published Studies.",
+  "title_ja": "治療抵抗性高血圧フェノタイプにおける交感神経過剰活性化：公表文献のメタアナリシス",
+  "tags": [
+    "Resistant Hypertension",
+    "MSNA",
+    "Sympathetic Drive",
+    "Baroreflex"
+  ],
+  "summary": {
+    "problem": "治療抵抗性高血圧（RHT）における交感神経活性化の有無、その増幅の程度、および心拍数や血漿ノルエピネフリン等の代用指標の妥当性が未解明であった点。",
+    "solution_and_method": "MSNA（筋肉交感神経活動）を測定した12の適格研究（508例）を対象にメタアナリシスを実施し、正常血圧群および非RHT群と比較解析した。",
+    "formula_block": "$$\\text{MSNA Burst Frequency} = \\frac{\\text{Bursts}}{\\text{Heartbeats}} \\times 100$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40528744</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1161/HYPERTENSIONAHA.125.24749</text>\n</svg>",
+    "key_results": "MSNAはRHTで73.2±6.6 bursts/100 heartbeatsであり、正常血圧（46.1±11.1）および非RHT（59.8±8.4）より有意に高値であった（P<0.001）。またRHTではMSNAの上昇が心拍数や血漿ノルエピネフリンと相関しなかった。",
+    "discussion_and_implications": "RHTは非常に強い交感神経過剰駆動を伴っており、従来の心拍数や血漿ノルエピネフリン測定ではこの著しい交感神経活性化を評価できないため、直接的な交感神経評価の重要性が示唆される。",
+    "relevance_to_my_research": "心拍数や化学的マーカーが交感神経の直接的インパルス（MSNA）と乖離する現象は、脳心臓点過程モデルにおける非定常な点過程強度推定や非線形HRV解析の必要性を裏付ける。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40528744</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1161/HYPERTENSIONAHA.125.24749</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[BACKGROUND] Indirect and direct approaches to assess sympathetic cardiovascular drive have shown that patients with essential hypertension responsive to the blood pressure-lowering effects of antihypertensive drugs are characterized by a pronounced adrenergic overactivity. Whether an emerging clinical hypertensive phenotype such as drug-resistant hypertension (RHT) is also characterized by sympathetic activation and whether its magnitude and underlying pathophysiological mechanisms differ from those of non-RHT is undefined.\n\n[METHODS] Among the 54 studies identified providing information in RHT on muscle sympathetic nerve traffic (MSNA), 12 were eligible (508 patients) and meta-analyzed, grouping them based on clinically relevant questions: (1) Is MSNA increased in RHT? (2) Does the magnitude of the sympathetic activation differ from that observed in non-RHT? (3) Are heart rate and plasma norepinephrine valuable surrogate markers of MSNA in RHT? and (4) Is baroreflex-MSNA control impaired?\n\n[RESULTS] MSNA was significantly greater in patients with RHT than in normotensive patients (73.2±6.6 versus 46.1±11.1 bursts/100 heartbeats, means±SD; P<0.0001) and this was the case also when data were compared with patients with non-RHT (59.8±8.4 bursts/100 heartbeats; P<0.001), despite the greater number of antihypertensive drugs. At variance from non-RHT, in RHT, elevated MSNA was unrelated to heart rate and plasma venous norepinephrine. Similar to non-RHT, MSNA in RHT was inversely related to the baroreflex function.\n\n[CONCLUSIONS] RHT is characterized by a sustained sympathetic overdrive, significantly greater in magnitude than the 1 detected in non-RHT. Neither heart rate nor norepinephrine are capable of reflecting the marked adrenergic overdrive seen in this condition via MSNA recordings.",
+            "ja": "背景：交感神経性心血管駆動力を評価する直接的および間接的アプローチにより降圧薬の血圧低下効果に反応する本態性高血圧患者では顕著なアドレナリン作動性過剰活性化が特徴であることが示されている。治療抵抗性高血圧（RHT）のような新しい臨床的高血圧フェノタイプも交感神経活性化を特徴とするかまたその程度および背景にある病態生理学的メカニズムが非RHTと異なるかは未定義である。方法：RHTにおける筋肉交感神経活動（MSNA）の情報を提供する54の研究のうち12研究（508名）が対象基準を満たし臨床的に関連する問に基づきメタアナリシスされた。(1)RHTでMSNAは増加しているか？(2)交感神経活性化の程度は非RHTと異なるか？(3)心拍数および血漿ノルエピネフリンはRHTにおけるMSNAの有用なサロゲートマーカーか？(4)バーロリフレックスMSNA調節は障害されているか？結果：MSNAは正常血圧者と比較してRHT患者で有意に高かった（73.2±6.6対46.1±11.1 bursts/100 heartbeats; P<0.0001）。これは抗高血圧薬の処方数が多いにもかかわらず非RHT患者と比較した場合（59.8±8.4 bursts/100 heartbeats; P<0.001）でも同様であった。非RHTとは異なりRHTにおけるMSNA上昇は心拍数および静脈血漿ノルエピネフリンに関連していなかった。非RHTと同様にRHTのMSNAは受容体反射（バーロリフレックス）機能と逆相関していた。結論：RHTは非RHTで検出されるものよりも有意に大きい持続的な交感神経過剰駆動を特徴とする。心拍数もノルエピネフリンもMSNA記録で観察されるこの状態の著しいアドレナリン作動性過剰駆動を反映できない。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "resistant hypertension": {
+      "ipa": "/rɪˈzɪstənt ˌhaɪpərˈtɛnʃən/",
+      "pos": "noun",
+      "ja": "治療抵抗性高血圧",
+      "nuance": "複数の降圧薬を使用しても目標血圧に達しない高血圧状態。"
+    },
+    "muscle sympathetic nerve activity": {
+      "ipa": "/ˈmʌsəl sɪmˈpæθətɪk nɜːrv ækˈtɪvəti/",
+      "pos": "noun",
+      "ja": "筋肉交感神経活動",
+      "nuance": "微小針電極法を用いて直接測定される末梢交感神経遠心性放電。"
+    },
+    "baroreflex": {
+      "ipa": "/ˌbærəʊˈriːflɛks/",
+      "pos": "noun",
+      "ja": "血管受容体反射・圧力受容体反射",
+      "nuance": "血圧の急激な変化に応じて心拍数や血管抵抗を調節する自律神経フィードバック機構。"
+    },
+    "surrogate marker": {
+      "ipa": "/ˈsɜːrəɡət ˈmɑːrkər/",
+      "pos": "noun",
+      "ja": "サロゲートマーカー（代替指標）",
+      "nuance": "直接測定が困難な臨床的終点の代わりに用いられる測定可能な指標。"
+    },
+    "adrenergic overactivity": {
+      "ipa": "/ˌædrəˈnɜːrdʒɪk ˌoʊvərækˈtɪvəti/",
+      "pos": "noun",
+      "ja": "アドレナリン作動性過剰活性",
+      "nuance": "交感神経系からのアドレナリン・ノルアドレナリン放出や受容体刺激の過剰状態。"
+    }
+  }
+}
