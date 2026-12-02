@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-03-36233794",
+  "entry_type": "daily_paper",
+  "date": "2026-12-03",
+  "pmid": "36233794",
+  "pmcid": "PMC9571900",
+  "doi_url": "https://doi.org/10.3390/jcm11195927",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36233794/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9571900/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Journal of clinical medicine (2022)",
+  "impact_factor": 3.0,
+  "doi": "10.3390/jcm11195927",
+  "title_en": "Neuromodulation Applied to Diseases: The Case of HRV Biofeedback.",
+  "title_ja": "疾患に応用される神経調節法：HRVバイオフィードバックの事例",
+  "tags": [
+    "HRVバイオフィードバック",
+    "迷走神経",
+    "副交感神経系",
+    "自律神経調節"
+  ],
+  "summary": {
+    "problem": "生活習慣病・慢性疾患（高血圧、糖尿病、CHD、疼痛、認知症等）における迷走神経活動低下と、非侵襲的神経修飾法としてのHRV-Bの臨床的有効性および作用機序の体系的整理の不足。",
+    "solution_and_method": "HRVを指標とした迷走神経動態の生理学的機序をナラティブレビューし、上記6疾患に対するHRV-B介入研究の文献調査を実施、研究の質と臨床効果のエビデンスレベルを評価した。",
+    "formula_block": "$$\\mathrm{RMSSD} = \\sqrt{\\frac{1}{N-1} \\sum_{i=1}^{N-1} (RR_{i+1} - RR_i)^2}$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36233794</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/jcm11195927</text>\n</svg>",
+    "key_results": "HRV-Bによる臨床的改善のエビデンスレベルは冠動脈疾患（CHD）、疼痛、高血圧において高く、がんでは中等度、糖尿病と認知症では低いと判定された。",
+    "discussion_and_implications": "HRVフィードバックを伴う緩徐呼吸は迷走神経を自己賦活化する有効な非侵襲的アプローチであり、心血管疾患や疼痛管理において有力な介入手段となり得る。",
+    "relevance_to_my_research": "HRV-Bによる心拍呼吸同期ダイナミクスは、脳-心臓連関における閉ループ刺激・フィードバック制御やクープマン作用素を用いた生体非線形系の制御モデルに直接応用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36233794</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/jcm11195927</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The vagus or \"wandering\" nerve is the main branch of the parasympathetic nervous system (PNS), innervating most internal organs crucial for health. Activity of the vagus nerve can be non-invasively indexed by heart-rate variability parameters (HRV). Specific HRV parameters predict less all-cause mortality, lower risk of and better prognosis after myocardial infarctions, and better survival in cancer. A non-invasive manner for self-activating the vagus is achieved by performing a slow-paced breathing technique while receiving visual feedback of one's HRV, called HRV-biofeedback (HRV-B). This article narratively reviews the biological mechanisms underlying the role of vagal activity and vagally mediated HRV in hypertension, diabetes, coronary heart disease (CHD), cancer, pain, and dementia. After searching the literature for HRV-B intervention studies in each condition, we report the effects of HRV-B on clinical outcomes in these health conditions, while evaluating the methodological quality of these studies. Generally, the levels of evidence for the benefits of HRV-B is high in CHD, pain, and hypertension, moderate in cancer, and poor in diabetes and dementia. Limitations and future research directions are discussed.",
+            "ja": "迷走神経（「彷徨する」神経）は副交感神経系（PNS）の主幹であり、健康にとって極めて重要な大部分の内臓器官を支配している。迷走神経の活動は、心拍変動パラメータ（HRV）によって非侵襲的に指標化することができる。特定のHRVパラメータは、全死因死亡率の低下、心筋梗塞のリスク低減および梗塞後の予後改善、ならびにがんにおける生存率の向上を予測する。迷走神経を自己活性化させる非侵襲的な手法は、HRVバイオフィードバック（HRV-B）と呼ばれる、自身のHRVの視覚的フィードバックを受けながらゆっくりとしたペースの呼吸法を実行することによって達成される。本稿は、高血圧、糖尿病、冠動脈疾患（CHD）、がん、疼痛、および認知症において、迷走神経活動および迷走神経性HRVが果たす役割の根底にある生物学的メカニズムをナラティブにレビューする。各疾患におけるHRV-B介入研究の文献検索を行った後、これらの研究の方法論的質を評価しつつ、これら健康状態における臨床アウトカムに対するHRV-Bの効果を報告する。概して、HRV-Bの有益性に関するエビデンスレベルは、CHD、疼痛、および高血圧では高く、がんでは中等度であり、糖尿病および認知症では低い。限界点および将来の研究方向性が議論される。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "innervating": {
+      "ipa": "ˈɪnərveɪtɪŋ",
+      "pos": "verb",
+      "ja": "神経支配している",
+      "nuance": "神経線維が特定の組織・臓器に分布して刺激や調節を伝達する動作。"
+    },
+    "biofeedback": {
+      "ipa": "ˌbaɪoʊˈfiːdbæk",
+      "pos": "noun",
+      "ja": "バイオフィードバック",
+      "nuance": "生体情報を測定して被験者にリアルタイム提示し自己制御を促す訓練手法。"
+    },
+    "prognosis": {
+      "ipa": "prɒɡˈnoʊsɪs",
+      "pos": "noun",
+      "ja": "予後",
+      "nuance": "病気や治療の経過についての医学的な将来予測。"
+    },
+    "narratively": {
+      "ipa": "ˈnærətɪvli",
+      "pos": "adv",
+      "ja": "記述的に、物語風に",
+      "nuance": "定量的メタアナリシスに対し、包括的な文脈記述として総説を行う形式。"
+    },
+    "slow-paced": {
+      "ipa": "ˌsloʊˈpeɪst",
+      "pos": "adj",
+      "ja": "低頻度の、ゆっくりしたペースの",
+      "nuance": "共振周波数呼吸（約0.1 Hz前後）などを設定する際の修飾語。"
+    }
+  }
+}

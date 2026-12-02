@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-03-36842851",
+  "entry_type": "daily_paper",
+  "date": "2026-12-03",
+  "pmid": "36842851",
+  "pmcid": "PMC10101889",
+  "doi_url": "https://doi.org/10.1016/j.tics.2023.02.001",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36842851/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10101889/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Trends in cognitive sciences (2023)",
+  "impact_factor": 19.9,
+  "doi": "10.1016/j.tics.2023.02.001",
+  "title_en": "Towards a pluralistic neurobiological understanding of consciousness.",
+  "title_ja": "意識の多元論的神経生物学的理解に向けて",
+  "tags": [
+    "意識",
+    "神経相関",
+    "共同決定要因理論",
+    "神経回路動態"
+  ],
+  "summary": {
+    "problem": "従来の意識理論は単一の統一的な神経生物学的基盤を仮定していたが、同一感覚様相内ですら神経活動の部位・時間・情報流が内外要因によって変動し、単一モデルでは説明がつかない点。",
+    "solution_and_method": "視覚知覚等の最新の神経科学的知見を再検討し、単一の普遍的NCC仮説の限界を指摘した上で、多元的アプローチに基づく新枠組み「共同決定要因理論（JDT）」を提示した。",
+    "formula_block": "$$\\mathcal{C} = f(\\mathbf{x}_{\\mathrm{ext}}, \\mathbf{x}_{\\mathrm{int}}, \\mathcal{G}_{\\mathrm{circuit}})$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36842851</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.tics.2023.02.001</text>\n</svg>",
+    "key_results": "意識的知覚に関与する神経活動の解剖学的局在、発火タイミング、情報流は状況に応じて変動することが示され、画一的な意識の神経相関の特定には限界があることが論証された。",
+    "discussion_and_implications": "JDTは、知覚・意志・記憶・感情・思考といった多様な意識内容と統合的体験を支える多元的な神経回路メカニズムを包括的に説明できる理論的枠組みとなり得る。",
+    "relevance_to_my_research": "意識や情動ダイナミクスが単一固定回路ではなく文脈依存的なネットワーク状態遷移（非線形制御）として捉えられる知見は、脳-心臓相互作用の大域的動態モデル構築における理論的支柱となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36842851</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.tics.2023.02.001</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Theories of consciousness are often based on the assumption that a single, unified neurobiological account will explain different types of conscious awareness. However, recent findings show that, even within a single modality such as conscious visual perception, the anatomical location, timing, and information flow of neural activity related to conscious awareness vary depending on both external and internal factors. This suggests that the search for generic neural correlates of consciousness may not be fruitful. I argue that consciousness science requires a more pluralistic approach and propose a new framework: joint determinant theory (JDT). This theory may be capable of accommodating different brain circuit mechanisms for conscious contents as varied as percepts, wills, memories, emotions, and thoughts, as well as their integrated experience.",
+            "ja": "意識理論は多くの場合、単一の統一された神経生物学的説明が異なる種類の意識的自覚を説明するという仮定に基づいている。しかし、最近の知見は、意識的視覚知覚のような単一の様相内であっても、意識的自覚に関連する神経活動の解剖学的位置、タイミング、および情報流が、外部要因と内部要因の両方に依存して変化することを示している。このことは、意識の一般的な神経相関（NCC）の探索が実りあるものではない可能性があることを示唆している。私は、意識科学はより多元的なアプローチを必要としていると主張し、新たな枠組みである「共同決定要因理論（joint determinant theory: JDT）」を提案する。この理論は、知覚、意志、記憶、感情、思考などの多様な意識内容、ならびにそれらの統合された経験に対する異なる脳回路メカニズムを包摂する能力を持ち得る。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "pluralistic": {
+      "ipa": "ˌplʊərəˈlɪstɪk",
+      "pos": "adj",
+      "ja": "多元的な",
+      "nuance": "単一の原理ではなく複数の独立した原理やメカニズムを認める態度。"
+    },
+    "determinant": {
+      "ipa": "dɪˈtɜːrmɪnənt",
+      "pos": "noun",
+      "ja": "決定要因",
+      "nuance": "結果や状態の発生を左右・決定づける因果的要素。"
+    },
+    "modality": {
+      "ipa": "moʊˈdæləti",
+      "pos": "noun",
+      "ja": "様相、モダリティ",
+      "nuance": "感覚器系（視覚、聴覚等）や特定の刺激伝達様式を分類する概念。"
+    },
+    "correlates": {
+      "ipa": "ˈkɔːrələts",
+      "pos": "noun",
+      "ja": "相関物、相関子",
+      "nuance": "特定の認知現象（意識など）と体系的に併発する神経活動の対応物（NCC等）。"
+    },
+    "percepts": {
+      "ipa": "ˈpɜːrsɛpts",
+      "pos": "noun",
+      "ja": "知覚内容、知覚子",
+      "nuance": "知覚処理によって生じる主観的な知覚対象や表象。"
+    }
+  }
+}

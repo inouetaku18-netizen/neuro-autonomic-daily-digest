@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-03-31031694",
+  "entry_type": "daily_paper",
+  "date": "2026-12-03",
+  "pmid": "31031694",
+  "pmcid": "PMC6474181",
+  "doi_url": "https://doi.org/10.3389/fneur.2019.00363",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31031694/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6474181/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Frontiers in neurology (2019)",
+  "impact_factor": 3.4,
+  "doi": "10.3389/fneur.2019.00363",
+  "title_en": "Autonomic Dysfunction in α-Synucleinopathies.",
+  "title_ja": "α-シヌクレイノパチーにおける自律神経機能障害",
+  "tags": [
+    "α-シヌクレイノパチー",
+    "自律神経機能不全",
+    "起立性低血圧",
+    "心拍変動低下"
+  ],
+  "summary": {
+    "problem": "α-シヌクレイノパチー（PD, DLB, MSA, PAF）における重篤な自律神経障害の病態生理の解明、および運動症状発症前の早期バイオマーカーとしての定量的評価の確立。",
+    "solution_and_method": "中枢・末梢のα-シヌクレイン病理、心血管自律神経機能検査（起立性低血圧、HRV低下など）、PAFから中枢疾患への移行リスクに関する最新の臨床・病理知見を統合した包括的レビュー。",
+    "formula_block": "$$\\Delta\\mathrm{BP}_{\\mathrm{ortho}} = \\mathrm{BP}_{\\mathrm{supine}} - \\mathrm{BP}_{\\mathrm{standing}}$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 31031694</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fneur.2019.00363</text>\n</svg>",
+    "key_results": "全α-シヌクレイノパチーに共通して起立性低血圧やHRV低下が出現し、運動症状に先行して観察される。またPAF患者では運動・認知障害なしにHRV低下や起立性低血圧を呈し、将来的にPD/DLB/MSAへ進行する疾患連続体であることが示された。",
+    "discussion_and_implications": "自律神経症状の早期検出・定量的評価は発症前診断やリスク層別化に直結し、早期介入の鍵を握る。自律神経障害は病態進展を反映する重要指標である。",
+    "relevance_to_my_research": "HRV低下や血圧調節不全（心血管圧受容体反射失調）の早期検出は、点過程心拍数ダイナミクスや自律神経系非線形解析を用いた神経変性早期診断アルゴリズムの直接的な応用対象となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 31031694</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fneur.2019.00363</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The α-synucleinopathies are a group of neurodegenerative diseases characterized by abnormal accumulation of insoluble α-synuclein in neurons and glial cells, comprising Parkinson's disease (PD), dementia with Lewy bodies (DLB) and multiple system atrophy (MSA). Although varying in prevalence, symptom patterns, and severity among disorders, all α-synucleinopathies have in common autonomic nervous system dysfunctions, which reduce quality of life. Frequent symptoms among α-synucleinopathies include constipation, urinary and sexual dysfunction, and cardiovascular autonomic symptoms such as orthostatic hypotension, supine hypertension, and reduced heart rate variability. Symptoms due to autonomic dysfunction can appear before motor symptom onset, particularly in MSA and PD, hence, detection and quantitative analysis of these symptoms can enable early diagnosis and initiation of treatment, as well as identification of at-risk populations. While patients with PD, DLB, and MSA show both central and peripheral nervous system involvement of α-synuclein pathology, pure autonomic failure (PAF) is a condition characterized by generalized dysregulation of the autonomic nervous system with neuronal cytoplasmic α-synuclein inclusions in the peripheral autonomic small nerve fibers. Patients with PAF often present with orthostatic hypotension, reduced heart rate variability, anhydrosis, erectile dysfunction, and constipation, without motor or cognitive impairment. These patients also have an increased risk of developing an α-synucleinopathy with central involvement, such as PD, DLB, or MSA in later life, possibly indicating a pathophysiological disease continuum. Pathophysiological aspects, as well as developments in diagnosing and treating dysautonomic symptoms in patients with α-synucleinopathies are discussed in this review.",
+            "ja": "α-シヌクレイノパチーは、神経細胞およびグリア細胞における不溶性α-シヌクレインの異常蓄積を特徴とする神経変性疾患群であり、パーキンソン病（PD）、レビー小体型認知症（DLB）、および多系統萎縮症（MSA）から構成される。疾患間隔で有病率、症状パターン、および重症度に差異はあるものの、すべてのα-シヌクレイノパチーはQOLを低下させる自律神経系機能不全を共通して有している。α-シヌクレイノパチーにおける頻繁な症状には、便秘、排尿および性機能障害、ならびに起立性低血圧、臥位高血圧、心拍変動低下などの心血管自律神経症状が含まれる。自律神経機能不全による症状は、特にMSAおよびPDにおいて運動症状の発現前に現れることがあるため、これらの症状の検出と定量的分析は、早期診断と治療開始、ならびにハイリスク集団の特定を可能にし得る。PD、DLB、およびMSAの患者がα-シヌクレイン病理の中枢および末梢神経系の両方の関与を示す一方で、純粋自律神経不全症（PAF）は、末梢自律神経小線維における神経細胞質内α-シヌクレイン封入体を伴う全般的な自律神経系調節不全を特徴とする病態である。PAF患者は運動障害や認知機能障害を伴わずに、起立性低血圧、心拍変動低下、無汗症、勃起不全、および便秘を呈することが多い。また、これらの患者は後年にPD、DLB、またはMSAなど中枢病変を伴うα-シヌクレイノパチーを発症するリスクが高く、病態生理学的な疾患連続体（コンティニュアム）を示している可能性がある。本レビューでは、α-シヌクレイノパチー患者における自律神経不全症状の診断と治療における進展および病態生理学的側面について論じる。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "inclusions": {
+      "ipa": "ɪnˈkluːʒənz",
+      "pos": "noun",
+      "ja": "封入体",
+      "nuance": "細胞内に異常蓄積・凝集した不溶性のタンパク質凝集体を指す。"
+    },
+    "orthostatic": {
+      "ipa": "ˌɔːrθəˈstætɪk",
+      "pos": "adj",
+      "ja": "起立性の",
+      "nuance": "立位姿勢を取ることによって生じる血圧変動などの生理的変化を修飾。"
+    },
+    "dysautonomic": {
+      "ipa": "ˌdɪsˌɔːtəˈnɒmɪk",
+      "pos": "adj",
+      "ja": "自律神経異常の、自律神経障害性の",
+      "nuance": "自律神経系の機能失調に起因する病態・症状を表現する専門語。"
+    },
+    "continuum": {
+      "ipa": "kənˈtɪnjuəm",
+      "pos": "noun",
+      "ja": "連続体",
+      "nuance": "明確な境界がなく連続的に推移・進行する病態スペクトラムを指す。"
+    },
+    "dysregulation": {
+      "ipa": "ˌdɪsˌrɛɡjʊˈleɪʃən",
+      "pos": "noun",
+      "ja": "調節不全",
+      "nuance": "生体の恒常性維持や制御機構が破綻・逸脱している状態を示す。"
+    }
+  }
+}

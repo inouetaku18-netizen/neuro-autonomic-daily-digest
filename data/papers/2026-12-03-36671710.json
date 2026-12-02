@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-03-36671710",
+  "entry_type": "daily_paper",
+  "date": "2026-12-03",
+  "pmid": "36671710",
+  "pmcid": "PMC9855644",
+  "doi_url": "https://doi.org/10.3390/biology12010017",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36671710/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9855644/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Biology (2022)",
+  "impact_factor": 3.6,
+  "doi": "10.3390/biology12010017",
+  "title_en": "Heart Rate Variability in Elite International ITF Junior Davis Cup Tennis Players.",
+  "title_ja": "エリート国際ITFジュニアデビスカップテニス選手における心拍変動",
+  "tags": [
+    "心拍変動",
+    "サンプルエントロピー",
+    "試合前ストレス",
+    "自律神経系"
+  ],
+  "summary": {
+    "problem": "国際大会に出場するエリートジュニアアスリートにおいて、試合前の心理的ストレスが心拍変動（自律神経活動）の動態に及ぼす影響の解明。",
+    "solution_and_method": "11名のジュニア選手を対象に、大会前日、第1試合前、第2試合前の計3回、各5分間の心電位記録を行い、時間領域、周波数領域（LFNu, HFNu, LF/HF）、非線形指標（SampEn）および不安質問票（CSAI-2r, STAI-S）を比較解析した。",
+    "formula_block": "$$\\mathrm{SampEn}(m, r, N) = -\\ln\\left(\\frac{A}{B}\\right)$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36671710</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/biology12010017</text>\n</svg>",
+    "key_results": "ストレスによるHRV全体の一律な低下は見られなかったが、ベースラインと第2試合前比較でLFNu、HFNu、LF/HF（いずれもp=0.008）、SampEn（p=0.033）に有意差が検出された。また第1試合前は第2試合前より認知的不安（p=0.017）と状態不安（p=0.042）が有意に高かった。",
+    "discussion_and_implications": "国際大会での経験や環境適応が自律神経および不安動態に影響を与えており、HRV指標がジュニア選手の試合前コンディション管理ツールとして有用であることが示唆された。",
+    "relevance_to_my_research": "心拍変動の非線形エントロピー動態（SampEn）が急性ストレスや環境適応を鋭敏に反映する点から、点過程心拍モデルやリアルタイムHRVモニタリングによる自律神経調節状態の追従手法に直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36671710</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/biology12010017</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The aim of the present study was to investigate the evolution of the HRV during an international team tennis tournament in elite junior tennis players. A total of 11 tennis players, with a mean age of 15.36 (0.67) from six nationalities, participated in this cross-sectional study. Participants were measured one day before the event, before the first match, and before the second match of the ITF Junior Davis Cup event. Each of the registers lasted 5 min and the time domain, frequency domain and non-linear variables were extracted. The tournament took place in Valencia (Spain). Results showed that there was not a significant decrease in the heart rate variability (HRV) induced by precompetitive stress. However, significant differences (p-value < 0.05) were found between baseline and second match pre-competition HRV values in low frequency (LFNu) (p-value = 0.008) and high frequency (HFNu) power (p-value = 0.008), LF/HF ratio (p-value = 0.008) and Sample Entropy (SampEn) (p-value = 0.033) variables. Furthermore, cognitive anxiety (measured by CSAI-2r) (p-value = 0.017) and anxiety (measured by STAI-S) (p-value = 0.042) were higher before the first match than before the second match. Coaches and physical trainers could use HRV to control and manage the precompetitive anxiety of junior tennis players. The experience in international tournaments and the familiarization with the environment in the second match could explain these results.",
+            "ja": "本研究の目的は、エリートジュニアテニス選手において、国際団体テニストーナメント中のHRVの推移を調査することであった。6カ国から平均年齢15.36（0.67）歳の計11名のテニス選手が、この横断研究に参加した。参加者は、ITFジュニアデビスカップ大会のイベント前日、第1試合前、および第2試合前に測定された。各記録は5分間継続し、時間領域、周波数領域、および非線形変数が抽出された。トーナメントはバレンシア（スペイン）で開催された。結果は、試合前ストレスによって引き起こされる心拍変動（HRV）の有意な低下は存在しなかったことを示した。しかし、低周波数（LFNu）（p値 = 0.008）および高周波数（HFNu）パワー（p値 = 0.008）、LF/HF比（p値 = 0.008）、ならびにサンプルエントロピー（SampEn）（p値 = 0.033）の変数において、ベースラインと第2試合前の試合前HRV値との間に有意差（p値 < 0.05）が認められた。さらに、認知的不安（CSAI-2rによって測定）（p値 = 0.017）および不安（STAI-Sによって測定）（p値 = 0.042）は、第2試合前よりも第1試合前の方が高かった。コーチやフィジカルトレーナーは、ジュニアテニス選手の試合前不安を制御および管理するためにHRVを使用できる可能性がある。国際トーナメントでの経験や第2試合における環境への適応が、これらの結果を説明し得る。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "cross-sectional": {
+      "ipa": "ˌkrɔːsˈsɛkʃənl",
+      "pos": "adj",
+      "ja": "横断的な",
+      "nuance": "一時点または短期間の複数対象のデータを比較観察する研究デザインを指す。"
+    },
+    "sample entropy": {
+      "ipa": "ˈsæmpəl ˈɛntrəpi",
+      "pos": "noun",
+      "ja": "サンプルエントロピー",
+      "nuance": "時系列データの規則性・複雑性を評価する非線形指標（自己一致を除外）。"
+    },
+    "precompetitive": {
+      "ipa": "ˌpriːkəmˈpɛtɪtɪv",
+      "pos": "adj",
+      "ja": "試合前の、競技前の",
+      "nuance": "競技会や試合の本番直前に生じる身体的・心理的状態を修飾する。"
+    },
+    "power": {
+      "ipa": "ˈpaʊər",
+      "pos": "noun",
+      "ja": "パワー、スペクトル検出力",
+      "nuance": "周波数解析において特定帯域の分散成分の大きさを表す。"
+    },
+    "familiarization": {
+      "ipa": "fəˌmɪliəraɪˈzeɪʃən",
+      "pos": "noun",
+      "ja": "習熟、慣れ、適応",
+      "nuance": "実験手順や特定の競技環境に対して慣れが生じる過程を指す。"
+    }
+  }
+}

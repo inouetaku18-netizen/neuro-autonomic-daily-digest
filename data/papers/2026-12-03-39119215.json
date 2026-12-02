@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-03-39119215",
+  "entry_type": "daily_paper",
+  "date": "2026-12-03",
+  "pmid": "39119215",
+  "pmcid": "PMC11306145",
+  "doi_url": "https://doi.org/10.3389/fphys.2024.1425582",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39119215/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11306145/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Frontiers in physiology (2024)",
+  "impact_factor": 4.0,
+  "doi": "10.3389/fphys.2024.1425582",
+  "title_en": "A novel methodology for emotion recognition through 62-lead EEG signals: multilevel heterogeneous recurrence analysis.",
+  "title_ja": "62誘導脳波信号を用いた感情認識のための新規方法論：マルチレベル不均一リカレンス解析",
+  "tags": [
+    "脳波感情認識",
+    "不均一リカレンス解析",
+    "多様体埋め込み",
+    "非線形ダイナミクス"
+  ],
+  "summary": {
+    "problem": "脳波（EEG）信号は複雑性・非線形性・非定常性を有するため微細な動態を捉えることが難しく、従来法では限界があり、深層学習では説明可能性が不足していた。",
+    "solution_and_method": "SJTU-SEED IVデータセット（62誘導EEG）に対し、UMAPによる低次元空間への多様体埋め込み、マルチレベル不均一リカレンス解析（MHRA）による状態遷移ダイナミクス抽出、ツリー型アンサンブル学習による4感情分類を統合した。",
+    "formula_block": "$$R_{i,j} = \\Theta(\\epsilon - \\|x_i - x_j\\|)$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39119215</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fphys.2024.1425582</text>\n</svg>",
+    "key_results": "提案アプローチにより精度0.7885、AUC 0.7552を達成し、既存手法を上回った。感情間で安定した認識性能を示し、感度分析から感情固有のMHRA指標が特定された。",
+    "discussion_and_implications": "説明可能性を保ちつつ非線形・非定常動態を捉える本枠組みは、情動処理の理解と医療等へ応用可能な信頼性の高い感情認識システムの構築に寄与する。",
+    "relevance_to_my_research": "マルチチャネル多変量データからの低次元多様体抽出とリカレンスプロット指標の組み合わせは、脳波と心拍変動（HRV）の結合ダイナミクス解析やリザーバコンピューティングへの入力特徴量設計に直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39119215</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fphys.2024.1425582</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[OBJECTIVE] Recognizing emotions from electroencephalography (EEG) signals is a challenging task due to the complex, nonlinear, and nonstationary characteristics of brain activity. Traditional methods often fail to capture these subtle dynamics, while deep learning approaches lack explainability. In this research, we introduce a novel three-phase methodology integrating manifold embedding, multilevel heterogeneous recurrence analysis (MHRA), and ensemble learning to address these limitations in EEG-based emotion recognition.\n\n[APPROACH] The proposed methodology was evaluated using the SJTU-SEED IV database. We first applied uniform manifold approximation and projection (UMAP) for manifold embedding of the 62-lead EEG signals into a lower-dimensional space. We then developed MHRA to characterize the complex recurrence dynamics of brain activity across multiple transition levels. Finally, we employed tree-based ensemble learning methods to classify four emotions (neutral, sad, fear, happy) based on the extracted MHRA features.\n\n[MAIN RESULTS] Our approach achieved high performance, with an accuracy of 0.7885 and an AUC of 0.7552, outperforming existing methods on the same dataset. Additionally, our methodology provided the most consistent recognition performance across different emotions. Sensitivity analysis revealed specific MHRA metrics that were strongly associated with each emotion, offering valuable insights into the underlying neural dynamics.\n\n[SIGNIFICANCE] This study presents a novel framework for EEG-based emotion recognition that effectively captures the complex nonlinear and nonstationary dynamics of brain activity while maintaining explainability. The proposed methodology offers significant potential for advancing our understanding of emotional processing and developing more reliable emotion recognition systems with broad applications in healthcare and beyond.",
+            "ja": "[目的] 脳波（EEG）信号からの感情認識は、脳活動の複雑、非線形、かつ非定常な特性のために困難な課題である。従来の手法ではこれらの微小なダイナミクスを捉えることができないことが多く、一方で深層学習アプローチは説明可能性に欠けている。本研究では、脳波ベースの感情認識におけるこれらの限界に対処するため、多様体埋め込み、マルチレベル不均一リカレンス解析（MHRA）、およびアンサンブル学習を統合した新規な3フェーズの方法論を導入する。[アプローチ] 提案手法はSJTU-SEED IVデータベースを用いて評価された。まず、62誘導脳波信号を低次元空間に多様体埋め込みするために、一様多様体近似および投影（UMAP）を適用した。次に、複数の遷移レベルにわたる脳活動の複雑なリカレンスダイナミクスを特徴付けるMHRAを開発した。最後に、抽出されたMHRA特徴量に基づいて4つの感情（中立、悲しみ、恐怖、幸福）を分類するために、ツリーベースのアンサンブル学習手法を採用した。[主な結果] 提案アプローチは精度0.7885、AUC 0.7552という高性能を達成し、同一データセットにおける既存手法を上回った。さらに、本方法論は異なる感情間において最も一貫した認識性能を提供した。感度分析により、各感情と強く関連する特定のMHRA指標が明らかになり、基礎となる神経ダイナミクスに関する貴重な知見がもたらされた。[意義] 本研究は、説明可能性を維持しながら脳活動の複雑な非線形かつ非定常なダイナミクスを効果的に捉える、脳波ベース感情認識のための新規フレームワークを提示する。提案された方法論は、感情処理の理解を深め、医療内外で幅広い応用を持つ、より信頼性の高い感情認識システムを開発するための大きな可能性を提供する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "nonstationary": {
+      "ipa": "ˌnɒnˈsteɪʃənəri",
+      "pos": "adj",
+      "ja": "非定常な",
+      "nuance": "時間経過に伴い統計的性質が変化する信号やダイナミクスを修飾する。"
+    },
+    "manifold": {
+      "ipa": "ˈmænɪfoʊld",
+      "pos": "noun",
+      "ja": "多様体",
+      "nuance": "高次元データが潜在的に内在する局所ユークリッド的な幾何構造を指す。"
+    },
+    "recurrence": {
+      "ipa": "rɪˈkɜːrəns",
+      "pos": "noun",
+      "ja": "再帰、リカレンス",
+      "nuance": "相空間において軌道が過去の状態近傍に再び戻る現象を表す。"
+    },
+    "heterogeneous": {
+      "ipa": "ˌhɛtərəˈdʒiːniəs",
+      "pos": "adj",
+      "ja": "不均一な、異質な",
+      "nuance": "単一でなく複数の異なる特性やレベルが混在する状態を指す。"
+    },
+    "explainability": {
+      "ipa": "ɪkˌspleɪnəˈbɪlɪti",
+      "pos": "noun",
+      "ja": "説明可能性",
+      "nuance": "AIや数理モデルの出力理由を人間が解釈・検証できる性質を示す。"
+    }
+  }
+}
