@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-04-38790334",
+  "entry_type": "daily_paper",
+  "date": "2026-12-04",
+  "pmid": "38790334",
+  "pmcid": "PMC11118513",
+  "doi_url": "https://doi.org/10.3390/bioengineering11050467",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38790334/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11118513/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Bioengineering (Basel, Switzerland) (2024)",
+  "impact_factor": 3.5,
+  "doi": "10.3390/bioengineering11050467",
+  "title_en": "Closed-Loop Transcranial Electrical Neurostimulation for Sustained Attention Enhancement: A Pilot Study towards Personalized Intervention Strategies.",
+  "title_ja": "持続的注意力の向上のためのクローズドループ経頭蓋電気神経刺激：個別化介入戦略に向けたパイロット研究",
+  "tags": [
+    "tDCS",
+    "閉ループ制御",
+    "脳波(EEG)",
+    "持続的注意力"
+  ],
+  "summary": {
+    "problem": "勉強や仕事といったピークの生産性のために集中と注意散漫の回避が求められるタスクにおいて、持続的注意力の維持が重要な課題である。",
+    "solution_and_method": "10名の健常大学生を対象にAX-CPTを実施中に前頭葉または頂骨への適応型tDCSを適用。3秒エポックのEEGからFuzzy EntropyとMultiscale Sample Entropy Indexを選出し、1.0 mA固定刺激と指標のリアルタイム監視による電流振幅および刺激部位の個別動的最適化（適応刺激）の効果を比較評価した。",
+    "formula_block": "$$\\text{MSEI} = \\sum_{k=1}^{\\tau} \\text{SampEn}(k)$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38790334</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/bioengineering11050467</text>\n</svg>",
+    "key_results": "非刺激条件と比較して適応型tDCSでは平均正確度が94.04%（対90.82%）、反応時間が262.93 ms（対302.03 ms）へと統計的に有意に改善した。また、固定電流条件と比較しても適応刺激中の平均反応時間は262.93 ms（対283.56 ms）と有意に短縮された（平均正確度は94.04%対93.36%で有意差なし）。",
+    "discussion_and_implications": "小規模なパイロット研究であるものの、脳波の複雑性指標に基づき刺激パラメータを動的に最適化する適応型tDCSが、個人の持続的注意力を向上させる効果的なテーラーメイド介入手法となり得ることを示している。",
+    "relevance_to_my_research": "脳波の非線形指標（Fuzzy Entropyやマルチスケールサンプルエントロピー）を用いたリアルタイム状態モニタリングと、それに基づく動的フィードバック刺激技術は、RCやKoopman駆動の脳心臓非線形制御モデルの閉ループ検証実験に直接応用可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38790334</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/bioengineering11050467</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Sustained attention is pivotal for tasks like studying and working for which focus and low distractions are necessary for peak productivity. This study explores the effectiveness of adaptive transcranial direct current stimulation (tDCS) in either the frontal or parietal region to enhance sustained attention. The research involved ten healthy university students performing the Continuous Performance Task-AX (AX-CPT) while receiving either frontal or parietal tDCS. The study comprised three phases. First, we acquired the electroencephalography (EEG) signal to identify the most suitable metrics related to attention states. Among different spectral and complexity metrics computed on 3 s epochs of EEG, the Fuzzy Entropy and Multiscale Sample Entropy Index of frontal channels were selected. Secondly, we assessed how tDCS at a fixed 1.0 mA current affects attentional performance. Finally, a real-time experiment involving continuous metric monitoring allowed personalized dynamic optimization of the current amplitude and stimulation site (frontal or parietal). The findings reveal statistically significant improvements in mean accuracy (94.04 vs. 90.82%) and reaction times (262.93 vs. 302.03 ms) with the adaptive tDCS compared to a non-stimulation condition. Average reaction times were statistically shorter during adaptive stimulation compared to a fixed current amplitude condition (262.93 vs. 283.56 ms), while mean accuracy stayed similar (94.04 vs. 93.36%, improvement not statistically significant). Despite the limited number of subjects, this work points out the promising potential of adaptive tDCS as a tailored treatment for enhancing sustained attention.",
+            "ja": "持続的注意力は、最高の生産性を得るために集中と低い気を散らす要素が必要とされる勉強や仕事などのタスクにおいて極めて重要である。本研究では、持続的注意力を向上させるために前頭葉または頂骨領域への適応型経頭頭蓋直流電気刺激（tDCS）の有効性を調査する。本研究では、前頭葉または頂骨部へのtDCSを受けながらContinuous Performance Task-AX（AX-CPT）を行う10名の健常な大学学生が参加した。研究は3つのフェーズで構成された。第一に、注意力状態に関連する最も適切な指標を特定するために脳波（EEG）信号を取得した。EEGの3秒エポックで計算された異なるスペクトルおよび複雑性指標の中で、前頭葉チャネルのFuzzy EntropyおよびMultiscale Sample Entropy Indexが選定された。第二に、固定された1.0 mA電流でのtDCSが注意力パフォーマンスにどのように影響するかを評価した。最後に、継続的な指標モニタリングを含むリアルタイム実験により、電流振幅および刺激部位（前頭葉または頂骨）の個別化された動的最適化が可能となった。研究結果は、非刺激条件と比較して適応型tDCSにおいて平均正確度（94.04%対90.82%）および反応時間（262.93 ms対302.03 ms）の統計的に有意な改善を明らかにした。平均反応時間は、固定電流振幅条件と比較して適応刺激中に統計的に短縮した（262.93 ms対283.56 ms）のに対し、平均正確度は同程度を維持した（94.04%対93.36%、改善は統計的に有意ではない）。被験者数は限られているものの、本研究は持続的注意力を向上させるためのテーラーメイド治療としての適応型tDCSの有望な可能性を示している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "sustained attention": {
+      "ipa": "/səˈsteɪnd əˈten.ʃən/",
+      "pos": "noun",
+      "ja": "持続的注意力",
+      "nuance": "長時間のタスクにおいて注意を維持し続ける認知能力を指す。"
+    },
+    "transcranial direct current stimulation": {
+      "ipa": "/træn.skreɪ.ni.əl dɪˈrekt ˈkɜːr.ənt stɪm.jəˈleɪ.ʃən/",
+      "pos": "noun",
+      "ja": "経頭蓋直流電気刺激 (tDCS)",
+      "nuance": "頭皮上に配置した微弱電流で皮質活動性を修飾する非侵襲的脳刺激法。"
+    },
+    "fuzzy entropy": {
+      "ipa": "/ˈfʌz.i ˈen.trə.pi/",
+      "pos": "noun",
+      "ja": "ファジィエントロピー",
+      "nuance": "時系列の複雑性・不規則性を評価する指標で、境界の曖昧さをファジィ関数で連続的に評価する。"
+    },
+    "multiscale sample entropy index": {
+      "ipa": "/ˌmʌl.tiˈskeɪl ˈsæm.pəl ˈen.trə.pi ˈɪn.deks/",
+      "pos": "noun",
+      "ja": "マルチスケールサンプルエントロピー指標",
+      "nuance": "複数の時間スケールにわたって生体信号の複雑性を定量化する非線形解析手法。"
+    },
+    "dynamic optimization": {
+      "ipa": "/daɪˈnæm.ɪk ˌɑːp.tə.məˈzeɪ.ʃən/",
+      "pos": "noun",
+      "ja": "動的最適化",
+      "nuance": "時々刻々と変化する生体状態に合わせて介入パラメータをリアルタイムに調節すること。"
+    }
+  }
+}

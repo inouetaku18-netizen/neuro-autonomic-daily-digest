@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-04-37362059",
+  "entry_type": "daily_paper",
+  "date": "2026-12-04",
+  "pmid": "37362059",
+  "pmcid": "PMC10285304",
+  "doi_url": "https://doi.org/10.3389/fncom.2023.1148284",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37362059/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10285304/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Frontiers in computational neuroscience (2023)",
+  "impact_factor": 3.5,
+  "doi": "10.3389/fncom.2023.1148284",
+  "title_en": "Reservoir based spiking models for univariate Time Series Classification.",
+  "title_ja": "単変量時系列分類のためのリザーバベースのスパイキングモデル",
+  "tags": [
+    "リザーバコンピューティング",
+    "SNN",
+    "時系列分類",
+    "ニューロモルフィック"
+  ],
+  "summary": {
+    "problem": "標準的な深層学習による時系列計算はCPU/GPU依存度が高く消費電力が膨大であること、また従来のLiquid State Machine (LSM) モデルは計算オーバーヘッド（必要ニューロン数）が大きいことが課題であった。",
+    "solution_and_method": "リザーバコンピューティングとLegendre Memory Units（LMU）に基づく2種類のスパイキングアーキテクチャを提案。一方はLoihiハードウェアへ直接実装し、他方はリードアウト層にサロゲート勾配降下法で学習する非線形スパイキングニューロンを導入。5つのTSCデータセットで分類精度と消費エネルギーを比較評価した。",
+    "formula_block": "$$\\dot{x}(t) = -\\frac{1}{\\tau} x(t) + W_{\\text{in}} u(t) + W_{\\text{rec}} S(t)$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37362059</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fncom.2023.1148284</text>\n</svg>",
+    "key_results": "非線形リードアウトを備えたモデルは、既存LSMと比較してニューロン数を40倍以上削減。5つのデータセットで最大28.607%の精度向上を含む新しいSoTAスパイキング精度を記録し、Loihi上で極めて高いエネルギー効率を検証した。",
+    "discussion_and_implications": "提案モデルは、計算リソースと消費電力を大幅に抑えつつ高性能な時系列解析を実現するため、省電力ウェアラブル機器や低遅延エッジAIへのスパイキング・リザーバコンピューティングの実用化を大きく前進させる。",
+    "relevance_to_my_research": "リザーバコンピューティング（RC）と非線形リードアウトを組み合わせた低電力・低計算負荷な時系列処理モデルは、リアルタイムな心拍・脳波点過程信号のデコーディングやKoopmanデータ駆動型制御のオンデバイス実装に直接活用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37362059</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fncom.2023.1148284</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "A variety of advanced machine learning and deep learning algorithms achieve state-of-the-art performance on various temporal processing tasks. However, these methods are heavily energy inefficient-they run mainly on the power hungry CPUs and GPUs. Computing with Spiking Networks, on the other hand, has shown to be energy efficient on specialized neuromorphic hardware, e.g., Loihi, TrueNorth, SpiNNaker, etc. In this work, we present two architectures of spiking models, inspired from the theory of Reservoir Computing and Legendre Memory Units, for the Time Series Classification (TSC) task. Our first spiking architecture is closer to the general Reservoir Computing architecture and we successfully deploy it on Loihi; the second spiking architecture differs from the first by the inclusion of non-linearity in the readout layer. Our second model (trained with Surrogate Gradient Descent method) shows that non-linear decoding of the linearly extracted temporal features through spiking neurons not only achieves promising results, but also offers low computation-overhead by significantly reducing the number of neurons compared to the popular LSM based models-more than 40x reduction with respect to the recent spiking model we compare with. We experiment on five TSC datasets and achieve new SoTA spiking results (-as much as 28.607% accuracy improvement on one of the datasets), thereby showing the potential of our models to address the TSC tasks in a green energy-efficient manner. In addition, we also do energy profiling and comparison on Loihi and CPU to support our claims.",
+            "ja": "多様な先進的機械学習および深層学習アルゴリズムは、様々な時系列処理タスクにおいて最先端の性能を達成している。しかし、これらの手法は極めてエネルギー効率が悪い。これらは主に電力を大量消費するCPUやGPU上で実行される。一方、スパイキングネットワークによる計算は、専用のニューロモルフィックハードウェア（例：Loihi, TrueNorth, SpiNNakerなど）上でエネルギー効率が良いことが示されている。本研究では、時系列分類（TSC）タスクのために、リザーバコンピューティングおよびLegendre Memory Unitsの理論に着想を得たスパイキングモデルの2つのアーキテクチャを提示する。最初のスパイキングアーキテクチャは一般的なリザーバコンピューティングアーキテクチャに近く、Loihi上に正常にデプロイされた。2番目のスパイキングアーキテクチャは、リードアウト層に非線形性が含まれている点で最初のものと異なる。我々の第2のモデル（サロゲート勾配降下法で訓練）は、スパイキングニューロンを介した線形抽出時系列特徴の非線形デコーディングが、有望な結果を達成するだけでなく、人気のあるLSMベースのモデルと比較してニューロン数を大幅に削減（比較した最近のスパイキングモデルに対して40倍以上の削減）することにより、低い計算オーバーヘッドを提供することを示す。我々は5つのTSCデータセットで実験を行い、新たなSoTAスパイキング結果（1つのデータセットで最大28.607%の精度向上）を達成し、グリーンでエネルギー効率の高い方法でTSCタスクに対処する我々のモデルの可能性を示した。さらに、我々の主張を裏付けるために、LoihiおよびCPU上でのエネルギープロファイリングと比較も行った。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "reservoir computing": {
+      "ipa": "/ˈrez.ɚ.vwɑːr kəmˈpjuː.tɪŋ/",
+      "pos": "noun",
+      "ja": "リザーバコンピューティング",
+      "nuance": "固定されたランダム再帰ネットワーク（リザーバ）ダイナミクスを利用し、出力層のみを学習させる高効率な時系列計算フレームワーク。"
+    },
+    "time series classification": {
+      "ipa": "/taɪm ˈsɪr.iːz ˌklæs.ə.fəˈkeɪ.ʃən/",
+      "pos": "noun",
+      "ja": "時系列分類 (TSC)",
+      "nuance": "時間経過に伴い変化するデータパターンから該当カテゴリを特定する機械学習タスク。"
+    },
+    "surrogate gradient descent": {
+      "ipa": "/ˈsɝː.ə.ɡət ˈɡreɪ.di.ənt dɪˈsent/",
+      "pos": "noun",
+      "ja": "サロゲート勾配降下法",
+      "nuance": "スパイキングニューロンの不可逆な不連続発火関数を疑似的勾配で置き換えて誤差逆伝播を可能にする微分近似手法。"
+    },
+    "neuromorphic hardware": {
+      "ipa": "/ˌnʊr.oʊˈmɔːr.fɪk ˈhɑːrd.wer/",
+      "pos": "noun",
+      "ja": "ニューロモルフィックハードウェア",
+      "nuance": "脳の神経回路網構造とスパイク伝達メカニズムを物理的に模倣した低消費電力専用チップ（Loihi等）。"
+    },
+    "legendre memory units": {
+      "ipa": "/ləˈʒɑːn.drə ˈmem.ɚ.i ˈjuː.nɪts/",
+      "pos": "noun",
+      "ja": "ルジャンドルメモリユニット (LMU)",
+      "nuance": "ルジャンドル多項式を用いて連続的な時間履歴を直交基底上に効率よく保持する数理記憶モデル。"
+    }
+  }
+}

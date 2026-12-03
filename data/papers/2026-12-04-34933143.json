@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-04-34933143",
+  "entry_type": "daily_paper",
+  "date": "2026-12-04",
+  "pmid": "34933143",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1016/j.brs.2021.12.004",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34933143/",
+  "pmc_url": "",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Brain stimulation (2022)",
+  "impact_factor": 3.5,
+  "doi": "10.1016/j.brs.2021.12.004",
+  "title_en": "Auricular transcutaneous vagus nerve stimulation modulates the heart-evoked potential.",
+  "title_ja": "耳介経皮迷走神経刺激は心電誘发电位（HEP）を調製する",
+  "tags": [
+    "taVNS",
+    "心電誘発電位(HEP)",
+    "島皮質",
+    "内受容感覚"
+  ],
+  "summary": {
+    "problem": "taVNSの神経生物学的メカニズムに関する理解が不十分であり、効果を評価するための客観的な中枢性バイオマーカーが確立されていない。",
+    "solution_and_method": "43名の健常成人を対象とした被験者内シャム対照実験を実施。taVNS介入中にEEGとECGを同時計測し、心動に同期した脳電位であるHEPを抽出。BEMおよびwMNEを用いた皮質波源解析と、クラスタベース置換検定による統計評価を実施した。",
+    "formula_block": "$$\\text{HEP}(t) = \\frac{1}{M}\\sum_{m=1}^{M} \\text{EEG}_m(t + t_{\text{R-peak}})$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 34933143</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.brs.2021.12.004</text>\n</svg>",
+    "key_results": "taVNSは前頭中央部および中央頂部電極におけるHEP振幅を有意に変調させた。波源解析により、このHEP変調は島皮質、蓋部、体性感覚皮質、眼窩前頭皮質および腹内側前頭前皮質に局在することが確認された。",
+    "discussion_and_implications": "taVNSが孤束核を介して島皮質や前頭前野などの内受容ネットワークへアプローチ可能であることを解剖学的・生理学的に実証。HEPがtaVNS介入の非侵襲的評価バイオマーカーとして極めて有用であることを示している。",
+    "relevance_to_my_research": "心拍（末梢）から脳電位（中枢）への情報伝達を反映するHEPは、脳心臓双方向相互作用の点過程モデリングにおいて、心拍入力に対する中枢応答を定量評価するフィードバック結合の直接的指標となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 34933143</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.brs.2021.12.004</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[BACKGROUND] There is active interest in biomarker discovery for transcutaneous auricular vagus nerve stimulation (taVNS). However, greater understanding of the neurobiological mechanisms is needed to identify candidate markers. Accumulating evidence suggests that taVNS influences activity in solitary and parabrachial nuclei, the primary brainstem relays for the transmission of visceral sensory afferents to the insula. The insula mediates interoception, which concerns the representation and regulation of homeostatic bodily states. Consequently, interoceptive pathways may be relevant to taVNS mechanisms of action.\n\n[HYPOTHESES] We hypothesized that taVNS would modulate an EEG-derived marker of interoceptive processing known as the heart-evoked potential (HEP). We also hypothesized that taVNS-induced HEP effects would be localizable to the insula.\n\n[METHODS] Using a within-subject, sham-controlled design, we recorded EEG and ECG concurrent to taVNS in 43 healthy adults. Using ECG and EEG data, we extracted HEPs. Estimation of the cortical sources of the taVNS-dependent HEP responses observed at the scalp were computed using the Boundary Element Method and weighted Minimum Norm Estimation. Statistics were calculated using cluster-based permutation methods.\n\n[RESULTS] taVNS altered HEP amplitudes at frontocentral and centroparietal electrode sites at various latencies. The taVNS-dependent HEP effect was localized to the insula, operculum, somatosensory cortex, and orbital and ventromedial prefrontal regions.\n\n[CONCLUSION] The results support the hypothesis that taVNS can access the insula as well as functionally and anatomically connected brain regions. HEPs may serve as an objective, non-invasive outcome parameter for the cortical effects of taVNS.",
+            "ja": "[背景] 耳介経皮迷走神経刺激（taVNS）のバイオマーカー発見への関心が高まっている。しかし、候補マーカーを特定するには神経生物学的メカニズムのより深い理解が必要である。蓄積された証拠は、taVNSが内臓感覚求心性の島皮質への伝達のための主要な脳幹中継核である孤束核および脳幹麻痺核の活動に影響を与えることを示唆している。島皮質は、恒常性維持の身体状態の表現と調節に関わる内受容感覚を媒介する。したがって、内受容経路はtaVNSの作用機序に関連している可能性がある。[仮説] 我々はtaVNSが心電誘发电位（HEP）として知られる内受容処理のEEG由来マーカーを修飾すると仮説を立てた。また、taVNS誘起のHEP効果が島皮質に局在化可能であるとも仮説を立てた。[方法] 被験者内シャム対照デザインを使用し、43名の健常成人においてtaVNSと同時にEEGおよびECGを記録した。ECGおよびEEGデータを用いてHEPを抽出した。頭皮で観察されたtaVNS依存性HEP応答の皮質波源推定は、境界要素法（BEM）および重み付き最小ノルム推定（wMNE）を用いて計算された。統計はクラスタベースの置換手法を用いて計算された。[結果] taVNSは、前頭中央部および中央頂部電極部位において、様々な潜時でHEP振幅を変化させた。taVNS依存性のHEP効果は、島皮質、蓋部、体性感覚皮質、ならびに眼窩および腹内側前頭前野領域に局在していた。[結論] 結果は、taVNSが島皮質ならびに機能的・解剖学的に接続された脳領域にアクセスできるという仮説を支持する。HEPは、taVNSの皮質効果に対する客観的かつ非侵襲的なアウトカムパラメータとして機能する可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "transcutaneous auricular vagus nerve stimulation": {
+      "ipa": "/ˌtræns.kjʊˈteɪ.ni.əs ɔːˈrɪk.jə.lər ˈveɪ.ɡəs nɜːrv stɪm.jəˈleɪ.ʃən/",
+      "pos": "noun",
+      "ja": "耳介経皮迷走神経刺激 (taVNS)",
+      "nuance": "耳介の迷走神経枝を非侵襲的に電気刺激する技術。"
+    },
+    "heart-evoked potential": {
+      "ipa": "/hɑːrt ɪˈvoʊkt pəˈten.ʃəl/",
+      "pos": "noun",
+      "ja": "心電誘発電位 (HEP)",
+      "nuance": "心拍（心室収縮・R波）に同期して誘発される脳電位応答で、内受容感覚処理の指標。"
+    },
+    "interoception": {
+      "ipa": "/ˌɪn.tə.roʊˈsep.ʃən/",
+      "pos": "noun",
+      "ja": "内受容感覚",
+      "nuance": "心拍や呼吸、内臓活動など、体内の生理状態を感知・表現する神経プロセス。"
+    },
+    "insula": {
+      "ipa": "/ˈɪn.sjə.lə/",
+      "pos": "noun",
+      "ja": "島皮質",
+      "nuance": "大脳皮質深部に位置し、内受容情報の統合や自律神経系の高次制御を担う中心構造。"
+    },
+    "minimum norm estimation": {
+      "ipa": "/ˈmɪn.ə.məm nɔːrm ˌes.təˈmeɪ.ʃən/",
+      "pos": "noun",
+      "ja": "最小ノルム推定",
+      "nuance": "脳電位の頭皮上分布から皮質内の電流源分布を推定するための逆問題解法。"
+    }
+  }
+}

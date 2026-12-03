@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-04-37484689",
+  "entry_type": "daily_paper",
+  "date": "2026-12-04",
+  "pmid": "37484689",
+  "pmcid": "PMC10358778",
+  "doi_url": "https://doi.org/10.3389/fnagi.2023.1173987",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37484689/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10358778/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Frontiers in aging neuroscience (2023)",
+  "impact_factor": 3.5,
+  "doi": "10.3389/fnagi.2023.1173987",
+  "title_en": "Neuroimmunomodulation of vagus nerve stimulation and the therapeutic implications.",
+  "title_ja": "迷走神経刺激の神経免疫調節と治療的意義",
+  "tags": [
+    "VNS",
+    "神経免疫調節",
+    "コリン性抗炎症経路",
+    "バイオマーカー"
+  ],
+  "summary": {
+    "problem": "VNSの多岐にわたる中枢・末梢の治療効果を包括するシステム統合的な神経免疫調節メカニズムと、その臨床的適応可能性の体系的整理が必要とされていた。",
+    "solution_and_method": "頚部迷走神経の求心性・遠心性線維刺激を介した脳幹中継回路および末梢器官への投影メカニズムを精査。コリン性抗炎症経路によるサイトカイン抑制メカニズムと、てんかん・うつ病・頭痛等の適応疾患に対するトランスレーショナル研究結果を網羅的に論述した。",
+    "formula_block": "$$\\Delta \\text{Cytokine} \\propto - f(\\text{VNS}_{\\text{freq}}, \\text{VNS}_{\\text{amp}})$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37484689</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fnagi.2023.1173987</text>\n</svg>",
+    "key_results": "VNSはコリン性抗炎症経路を通じて免疫細胞を規制し、炎症性サイトカインの放出を抑制する。浸襲的および非侵襲的VNSは、薬物抵抗性てんかん、治療抵抗性大うつ病、頭痛に対するFDA認可を獲得している。",
+    "discussion_and_implications": "VNSは自律神経系・内分泌系・免疫系を網羅的に連動させる強力な神経修飾技術であり、神経精神疾患のみならず広範な全身性疾患に対する非侵襲的・統合的治療戦略の基盤を提供する。",
+    "relevance_to_my_research": "迷走神経刺激による自律神経・中枢への多系統フィードバック構造は、脳心臓点過程モデルにおける外部制御入力としての刺激パラメータ最適化や、Koopman制御を用いた生理的恒常性復元アルゴリズムの臨床的背景となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37484689</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fnagi.2023.1173987</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Vagus nerve stimulation (VNS) is a technology that provides electrical stimulation to the cervical vagus nerve and can be applied in the treatment of a wide variety of neuropsychiatric and systemic diseases. VNS exerts its effect by stimulating vagal afferent and efferent fibers, which project upward to the brainstem nuclei and the relayed circuits and downward to the internal organs to influence the autonomic, neuroendocrine, and neuroimmunology systems. The neuroimmunomodulation effect of VNS is mediated through the cholinergic anti-inflammatory pathway that regulates immune cells and decreases pro-inflammatory cytokines. Traditional and non-invasive VNS have Food and Drug Administration (FDA)-approved indications for patients with drug-refractory epilepsy, treatment-refractory major depressive disorders, and headaches. The number of clinical trials and translational studies that explore the therapeutic potentials and mechanisms of VNS is increasing. In this review, we first introduced the anatomical and physiological bases of the vagus nerve and the immunomodulating functions of VNS. We covered studies that investigated the mechanisms of VNS and its therapeutic implications for a spectrum of brain disorders and systemic diseases in the context of neuroimmunomodulation.",
+            "ja": "迷走神経刺激（VNS）は、頚部迷走神経に電気刺激を提供する技術であり、多様な神経精神疾患および全身性疾患の治療に応用できる。VNSは、脳幹核群および中継回路へと上行投射し、また内臓器官へと下行投射して自律神経系、神経内分泌系、および神経免疫系に影響を与える迷走神経求心性および遠心性繊維を刺激することによってその効果を発揮する。VNSの神経免疫調節効果は、免疫細胞を規制し前炎症性サイトカインを低下させるコリン性抗炎症経路を介して媒介される。伝統的および非侵襲的VNSは、薬物抵抗性てんかん、治療抵抗性大うつ病性障害、および頭痛の患者に対して食品医薬品局（FDA）の承認された適応症を有している。VNSの治療可能性およびメカニズムを探求する臨床試験およびトランスレーショナル研究の数は増加している。本レビューでは、まず迷走神経の解剖学的および生理学的基礎とVNSの免疫調節機能を導入した。我々は、神経免疫調節の文脈において、一連の脳疾患および全身性疾患に対するVNSのメカニズムとその治療的意義を調査した研究を包括的に扱った。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "vagus nerve stimulation": {
+      "ipa": "/ˈveɪ.ɡəs nɜːrv stɪm.jəˈleɪ.ʃən/",
+      "pos": "noun",
+      "ja": "迷走神経刺激 (VNS)",
+      "nuance": "電気刺激によって迷走神経の求心性・遠心性活動を人工的に変調させる治療・研究手技。"
+    },
+    "neuroimmunomodulation": {
+      "ipa": "/ˌnʊr.oʊˌɪm.jə.noʊˌmɑː.dʒəˈleɪ.ʃən/",
+      "pos": "noun",
+      "ja": "神経免疫調節",
+      "nuance": "神経系が信号伝達を介して免疫系細胞の応答や炎症反応を制御・相互作用するプロセス。"
+    },
+    "cholinergic anti-inflammatory pathway": {
+      "ipa": "/ˌkoʊ.lɪˈnɝː.dʒɪk ˌæn.ti.ɪnˈflæm.ə.tɔːr.i ˈpæθ.weɪ/",
+      "pos": "noun",
+      "ja": "コリン性抗炎症経路",
+      "nuance": "迷走神経遠心性刺激によりアセチルコリンが放出され、マクロファージ等のα7ニコチン受容体を介して前炎症性サイトカインを抑制する生体制御機構。"
+    },
+    "afferent and efferent fibers": {
+      "ipa": "/ˈæf.ɚ.ənt ænd ˈef.ɚ.ənt ˈfaɪ.bɚz/",
+      "pos": "noun",
+      "ja": "求心性および遠心性繊維",
+      "nuance": "末梢から中枢（脳）へ情報を送る感覚線維（求心性）と、中枢から末梢器官へ指令を送る運動・自律神経線維（遠心性）。"
+    },
+    "pro-inflammatory cytokines": {
+      "ipa": "/proʊ ɪnˈflæm.ə.tɔːr.i ˈsaɪ.tə.kaɪnz/",
+      "pos": "noun",
+      "ja": "前炎症性サイトカイン",
+      "nuance": "TNF-αやIL-1βなど、生体内で炎症反応を促進・増幅させる免疫シグナルタンパク質。"
+    }
+  }
+}

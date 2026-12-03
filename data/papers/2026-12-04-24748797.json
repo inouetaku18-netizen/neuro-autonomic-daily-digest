@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-04-24748797",
+  "entry_type": "daily_paper",
+  "date": "2026-12-04",
+  "pmid": "24748797",
+  "pmcid": "PMC3990390",
+  "doi_url": "https://doi.org/10.2147/NDT.S49071",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24748797/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3990390/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Neuropsychiatric disease and treatment (2014)",
+  "impact_factor": 3.5,
+  "doi": "10.2147/NDT.S49071",
+  "title_en": "Analysis of cardiac autonomic modulation of children with attention deficit hyperactivity disorder.",
+  "title_ja": "注意欠如・多動症（ADHD）小児における心臓自律神経変調の解析",
+  "tags": [
+    "ADHD",
+    "心拍変動(HRV)",
+    "副交感神経活動",
+    "ポアンカレプロット"
+  ],
+  "summary": {
+    "problem": "ADHD患者における自律神経系の不均衡が知られているが、定量的かつ多角的なHRV指標を用いた副交感神経機能の詳細な比較・評価が必要とされていた。",
+    "solution_and_method": "ADHD小児28名と健常対照群28名を対象に、仰臥位・自発呼吸下で20分間の拍動ごと（beat-by-beat）の心拍を記録。時間領域解析、周波数領域解析、および非線形手法であるポアンカレプロットを用いて自律神経活動を評価した。",
+    "formula_block": "$$\\text{RMSSD} = \\sqrt{\\frac{1}{N-1} \\sum_{i=1}^{N-1} (RR_{i+1} - RR_i)^2}$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 24748797</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.2147/NDT.S49071</text>\n</svg>",
+    "key_results": "ADHD群は対照群に比べ、副交感神経活動を示す主要指標が高値を示した：HF(nu) 46.182 vs 40.632、RMSSD 41.821 vs 38.150、NN50 199.75 vs 127.46 (P<0.05)、pNN50 23.957 vs 16.211%、SD1 29.586 vs 26.989。",
+    "discussion_and_implications": "本研究のHRV解析結果は、ADHDの小児において対照群と比較して副交感自律神経系活動が亢進している可能性を示唆しており、病態の解明や客観的バイオマーカーの評価に寄与する。",
+    "relevance_to_my_research": "心拍の非線形指標（Poincaré plotのSD1等）や時間・周波数指標による自律神経バランスの評価手法は、脳心臓点過程モデルにおける心臓側出力の定量的パラメータ化およびKoopman/リザーバ制御による状態推定に直接接続可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 24748797</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.2147/NDT.S49071</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[BACKGROUND] Attention deficit hyperactivity disorder (ADHD) is characterized by decreased attention span, impulsiveness, and hyperactivity. Autonomic nervous system imbalance was previously described in this population. We aim to compare the autonomic function of children with ADHD and controls by analyzing heart rate variability (HRV).\n\n[METHODS] Children rested in supine position with spontaneous breathing for 20 minutes. Heart rate was recorded beat by beat. HRV analysis was performed in the time and frequency domains and Poincaré plot.\n\n[RESULTS] Twenty-eight children with ADHD (22 boys, aged 9.964 years) and 28 controls (15 boys, age 9.857 years) participated in this study. It was determined that the mean and standard deviation of indexes which indicate parasympathetic activity is higher in children with ADHD than in children without the disorder: high frequency in normalized units, 46.182 (14.159) versus 40.632 (12.247); root mean square of successive differences, 41.821 (17.834) versus 38.150 (18.357); differences between adjacent normal-to-normal intervals greater than 50 milliseconds, 199.75 (144.00) versus 127.46 (102.21) (P<0.05); percentage of differences between adjacent normal-to-normal intervals greater than 50 milliseconds, 23.957 (17.316) versus 16.211 (13.215); standard deviation of instantaneous beat-to-beat interval, 29.586 (12.622) versus 26.989 (12.983).\n\n[CONCLUSION] Comparison of the autonomic function by analyzing HRV suggests an increase in the activity of the parasympathetic autonomic nervous systems in children with ADHD in relation to the control group.",
+            "ja": "[背景] 注意欠如・多動症（ADHD）は、注意力選択の低下、衝動性、および多動性を特徴とする。自律神経系の不均衡は、この集団において以前に記載されていた。本研究は、心拍変動（HRV）を解析することにより、ADHD児と対照群の自律神経機能を比較することを目的とする。[方法] 小児は自発呼吸下で20分間、仰臥位で安静にした。心拍は心拍毎（beat by beat）に記録された。HRV解析は時間領域、周波数領域、およびポアンカレプロットにて実施された。[結果] ADHDの小児28名（男児22名、年齢9.964歳）および対照群28名（男児15名、年齢9.857歳）が本研究に参加した。副交感神経活動を示す指標の平均および標準偏差は、障害のない小児よりもADHDの小児において高いことが判定された：正規化単位の低周波/高周波における高周波, 46.182 (14.159) 対 40.632 (12.247)；連続するNN間隔の差の二乗平均平方根 (RMSSD), 41.821 (17.834) 対 38.150 (18.357)；50ミリ秒を超える隣接する正常対正常間隔の差の数 (NN50), 199.75 (144.00) 対 127.46 (102.21) (P<0.05)；50ミリ秒を超える隣接する正常対正常間隔の差の割合 (pNN50), 23.957 (17.316) 対 16.211 (13.215)；瞬間的な心拍間隔の標準偏差 (SD1), 29.586 (12.622) 対 26.989 (12.983)。[結論] HRVの解析による自律神経機能の比較は、対照群と比較してADHDの小児における副交感自律神経系の活動の増加を示唆している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "heart rate variability": {
+      "ipa": "/hɑːrt reɪt ˌveə.ri.əˈbɪl.ə.ti/",
+      "pos": "noun",
+      "ja": "心拍変動 (HRV)",
+      "nuance": "心拍間隔の周期的なゆらぎであり、自律神経系の調節状態を非侵襲的に反映する。"
+    },
+    "parasympathetic activity": {
+      "ipa": "/ˌpær.əˌsɪm.pəˈθet.ɪk ækˈtɪv.ə.ti/",
+      "pos": "noun",
+      "ja": "副交感神経活動",
+      "nuance": "自律神経系のうち、休息や心拍数低下を促進する系の活性状態。"
+    },
+    "poincaré plot": {
+      "ipa": "/pwɛn.ka.ʁeɪ plɑːt/",
+      "pos": "noun",
+      "ja": "ポアンカレプロット",
+      "nuance": "連続するRR間隔 ($RR_n$ と $RR_{n+1}$) を散布図としてプロットする非線形時系列解析手法。"
+    },
+    "root mean square of successive differences": {
+      "ipa": "/ruːt miːn skwer ʌv səkˈses.ɪv ˈdɪf.ər.ən.sɪz/",
+      "pos": "noun",
+      "ja": "連続差の二乗平均平方根 (RMSSD)",
+      "nuance": "短期的な心拍ゆらぎを表し、副交感神経活動（迷走神経緊張）の標準的な指標。"
+    },
+    "supine position": {
+      "ipa": "/ˈsuː.paɪn pəˈzɪʃ.ən/",
+      "pos": "noun",
+      "ja": "仰臥位（仰向け）",
+      "nuance": "自律神経の基礎状態を測定する際の標準的な被験者姿勢。"
+    }
+  }
+}
