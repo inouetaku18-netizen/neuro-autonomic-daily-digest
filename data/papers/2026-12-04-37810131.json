@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-04-37810131",
+  "entry_type": "daily_paper",
+  "date": "2026-12-04",
+  "pmid": "37810131",
+  "pmcid": "PMC10559672",
+  "doi_url": "https://doi.org/10.1016/j.heliyon.2023.e19995",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37810131/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10559672/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Heliyon (2023)",
+  "impact_factor": 3.4,
+  "doi": "10.1016/j.heliyon.2023.e19995",
+  "title_en": "Parametric identification of the mathematical model of the micro-arc oxidation process.",
+  "title_ja": "マイクロアーク酸化プロセスの数学的モデルにおけるパラメータ同定",
+  "tags": [
+    "パラメータ同定",
+    "非線形モデル",
+    "ニューラルネットワーク",
+    "逐次学習"
+  ],
+  "summary": {
+    "problem": "マイクロアーク酸化のような非線形対象モデルにおいて、実験データからモデルパラメータを正確に同定・推定する手法の確立が課題であった。",
+    "solution_and_method": "実験結果から訓練・検証データを構築し、ニューラルネットワークの逐次学習を用いて非線形物理モデルの未知パラメータ推定値を計算するアルゴリズムを提案・実装した。",
+    "formula_block": "$$\\theta^* = \\arg\\min_\\theta \\sum_{k=1}^N \\left( y_k - f(x_k; \\theta) \\right)^2$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37810131</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.heliyon.2023.e19995</text>\n</svg>",
+    "key_results": "提案手法による実験的検証において、電流および電圧の公称値からの標準偏差は±4%以内に収まる高い同定精度が確認された。",
+    "discussion_and_implications": "提案された同定手法は、保護被膜生成用のインテリジェントなハードウェア・ソフトウェア制御システムの開発に応用され、非線形プロセスの高精度同定における有用性が実証された。",
+    "relevance_to_my_research": "非線形モデルとニューラルネットワークの逐次学習を組み合わせたパラメータ同定手法は、リザーバコンピューティング（RC）やクープマン演算子による非線形生体制御器の同定枠組みに応用可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37810131</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.heliyon.2023.e19995</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The article is aimed at solving the problem of parametric identification of non-linear object models using the example of a mathematical model of the micro-arc oxidation process. An algorithm for parametric identification, based on an experiment in the micro-arc oxidation process, the results of which form a training and control sample is proposed; sequential training of neural networks and calculation of the parameters estimates of the nonlinear model according to experimental data are performed. Experimental testing of the proposed method of neural network parametric identification on the example of the micro-arc oxidation process confirmed that the standard deviation of current and voltage from the nominal values does not exceed ±4%. The obtained results were used in the development of an intelligent hardware-software complex for the production of protective coatings by the micro-arc oxidation method.",
+            "ja": "本論文は、マイクロアーク酸化プロセスの数学的モデルを例として、非線形対象モデルのパラメータ同定問題を解決することを目的としている。マイクロアーク酸化プロセスにおける実験に基づいて、その結果が訓練サンプルおよび制御サンプルを形成するパラメータ同定アルゴリズムを提案する。ニューラルネットワークの逐次学習、および実験データに応じた非線形モデルのパラメータ推定値の計算が実行される。マイクロアーク酸化プロセスの例における提案されたニューラルネットワーク・パラメータ同定法の実験的検証により、公称値からの電流および電圧の標準偏差が±4%を超えないことが確認された。得られた結果は、マイクロアーク酸化法による保護被膜を生成するためのインテリジェントなハードウェア・ソフトウェア複合体の開発において利用された。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "parametric identification": {
+      "ipa": "/ˌpærəˈmɛtrɪk aɪˌdɛntɪfɪˈkeɪʃən/",
+      "pos": "noun",
+      "ja": "パラメータ同定",
+      "nuance": "数理モデルの未知パラメータを入力出力データから推定・決定するシステム同定操作"
+    },
+    "sequential training": {
+      "ipa": "/sɪˈkwɛnʃəl ˈtreɪnɪŋ/",
+      "pos": "noun",
+      "ja": "逐次学習",
+      "nuance": "データが入力される順序に従って逐次的に重みやパラメータを更新していく機械学習法"
+    },
+    "training and control sample": {
+      "ipa": "/ˈtreɪnɪŋ ænd kənˈtroʊl ˈsɑːmpəl/",
+      "pos": "noun",
+      "ja": "訓練サンプルおよび対照（検証）サンプル",
+      "nuance": "機械学習モデルの最適化用データと汎化性能検証用データ"
+    },
+    "standard deviation": {
+      "ipa": "/ˈstændəd ˌdiːviˈeɪʃən/",
+      "pos": "noun",
+      "ja": "標準偏差",
+      "nuance": "モデル予測値や測定値の基準・公称値からのばらつき度合い"
+    },
+    "nominal values": {
+      "ipa": "/ˈnɒmɪnəl ˈvæljuːz/",
+      "pos": "noun",
+      "ja": "公称値・目標設定値",
+      "nuance": "システムが設計上維持すべき基準または規定の動作値"
+    }
+  }
+}

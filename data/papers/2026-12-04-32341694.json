@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-04-32341694",
+  "entry_type": "daily_paper",
+  "date": "2026-12-04",
+  "pmid": "32341694",
+  "pmcid": "PMC7175442",
+  "doi_url": "https://doi.org/10.25122/jml-2019-0085",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32341694/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7175442/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Journal of medicine and life (2020)",
+  "impact_factor": 1.6,
+  "doi": "10.25122/jml-2019-0085",
+  "title_en": "The Role of Quantitative EEG in the Diagnosis of Neuropsychiatric Disorders.",
+  "title_ja": "神経精神疾患の診断における定量脳波（QEEG）の役割",
+  "tags": [
+    "定量脳波(QEEG)",
+    "神経精神疾患",
+    "信号複雑性",
+    "ネットワーク解析"
+  ],
+  "summary": {
+    "problem": "QEEGの臨床的応用範囲は広範である一方、臨床診断においてQEEGが果たすべき具体的な役割や実用上の位置づけを既存エビデンスに基づいて明確化する必要があった。",
+    "solution_and_method": "複雑な数学的アルゴリズムを用いて周波数帯域、信号複雑性、結合性、ネットワークを抽出するQEEGの臨床応用（神経精神疾患、てんかん、脳卒中、認知症等）に関する既存エビデンスを網羅的にレビューした。",
+    "formula_block": "$$SE = -\\sum_{i=1}^{M} p_i \\ln p_i$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 32341694</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.25122/jml-2019-0085</text>\n</svg>",
+    "key_results": "QEEGは単独で即時診断をピンポイントに確定する役割ではなく、他の診断評価と併用されることで、正確な診断、重症度評価、治療反応性評価に必要な客観的追加情報をもたらすことが示された。",
+    "discussion_and_implications": "QEEGは疾患の確定診断のみならず、重症度の適正な評価や治療反応性の定量的モニタリングにおいて補助的・客観的洞察を提供する臨床ツールとして位置づけられる。",
+    "relevance_to_my_research": "脳心臓連関や中枢自律神経モニタリングにおいて、脳活動の複雑性や周波数帯域結合性の指標を心拍変動の点過程モデルと統合するための特徴抽出手法として活用可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 32341694</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.25122/jml-2019-0085</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Quantitative electroencephalography (QEEG) is a modern type of electroencephalography (EEG) analysis that involves recording digital EEG signals which are processed, transformed, and analyzed using complex mathematical algorithms. QEEG has brought new techniques of EEG signals feature extraction: analysis of specific frequency band and signal complexity, analysis of connectivity, and network analysis. The clinical application of QEEG is extensive, including neuropsychiatric disorders, epilepsy, stroke, dementia, traumatic brain injury, mental health disorders, and many others. In this review, we talk through existing evidence on the practical applications of this clinical tool. We conclude that to date, the role of QEEG is not necessarily to pinpoint an immediate diagnosis but to provide additional insight in conjunction with other diagnostic evaluations in order to objective information necessary for obtaining a precise diagnosis, correct disease severity assessment, and specific treatment response evaluation.",
+            "ja": "定量脳波（QEEG）は脳波（EEG）解析の現代的な形態であり、複雑な数学的アルゴリズムを用いて処理、変換、解析されるデジタルEEG信号の記録を伴う。QEEGは、特定の周波数帯域や信号の複雑性の解析、結合性（コネクティビティ）の解析、ネットワーク解析といったEEG信号の特徴抽出に関する新たな技術をもたらした。QEEGの臨床応用は広範であり、神経精神疾患、てんかん、脳卒中、認知症、外傷性脳損傷、メンタルヘルス障害、その他多数が含まれる。本総説では、この臨床ツールの実用的な応用に関する既存のエビデンスについて論じる。我々は、現在までのところ、QEEGの役割は必ずしも直接的な診断をピンポイントで特定することではなく、正確な診断の取得、疾患の重症度の正しい評価、特定の治療反応性の評価に必要な客観的情報を提供するために、他の診断評価と併せて追加の洞察を提供することであると結論付ける。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "quantitative electroencephalography": {
+      "ipa": "/ˈkwɒntɪtətɪv ɪˌlɛktroʊɪnˌsɛfəˈlɒɡrəfi/",
+      "pos": "noun",
+      "ja": "定量脳波 (QEEG)",
+      "nuance": "デジタル信号処理や数理アルゴリズムを用いて客観的数値を算出する脳波解析法"
+    },
+    "feature extraction": {
+      "ipa": "/ˈfiːtʃər ɪkˈstrækʃən/",
+      "pos": "noun",
+      "ja": "特徴抽出",
+      "nuance": "生体信号から低次元かつ識別能力の高い数値指標を抽出する工学的操作"
+    },
+    "signal complexity": {
+      "ipa": "/ˈsɪɡnəl kəmˈplɛksəti/",
+      "pos": "noun",
+      "ja": "信号の複雑性",
+      "nuance": "エントロピーやフラクタル次元などで表される時系列の非線形・動的特性"
+    },
+    "connectivity": {
+      "ipa": "/ˌkɒnɛkˈtɪvɪti/",
+      "pos": "noun",
+      "ja": "結合性・コネクティビティ",
+      "nuance": "脳領域間における信号の機能的または実効的な相互連関"
+    },
+    "treatment response evaluation": {
+      "ipa": "/ˈtriːtmənt rɪˈspɒns ɪˌvæljuˈeɪʃən/",
+      "pos": "noun",
+      "ja": "治療反応性評価",
+      "nuance": "投薬や治療介入後の生体ダイナミクスの変化を定量的に判定するプロセス"
+    }
+  }
+}

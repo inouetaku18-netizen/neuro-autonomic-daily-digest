@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-04-36298346",
+  "entry_type": "daily_paper",
+  "date": "2026-12-04",
+  "pmid": "36298346",
+  "pmcid": "PMC9611389",
+  "doi_url": "https://doi.org/10.3390/s22207995",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36298346/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9611389/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Sensors (Basel, Switzerland) (2022)",
+  "impact_factor": 3.9,
+  "doi": "10.3390/s22207995",
+  "title_en": "Validity of Ultra-Short-Term HRV Analysis Using PPG-A Preliminary Study.",
+  "title_ja": "PPGを用いた超短期心拍変動（HRV）解析の妥当性：予備的研究",
+  "tags": [
+    "超短期HRV",
+    "光電容積脈波(PPG)",
+    "非線形特徴量",
+    "可視化グラフ"
+  ],
+  "summary": {
+    "problem": "ウェアラブルPPGによる短時間・超短時間（1分30秒等）のHRV解析が、標準的な5分超のECG基準測定値とどの程度一致し妥当であるかの検証が求められていた。",
+    "solution_and_method": "健常者5名の18夜のPPGとECGを同時計測し、5分30秒および1分30秒区間から時間領域・周波数領域・非線形・可視化グラフ（48特徴量）を算出。反復測定相関、Bland-Altman、Cliffのデルタ、同等性検定で比較評価した。",
+    "formula_block": "$$\\text{RMSSD} = \\sqrt{\\frac{1}{N-1} \\sum_{i=1}^{N-1} (RR_{i+1} - RR_i)^2}$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36298346</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/s22207995</text>\n</svg>",
+    "key_results": "短時間（5分30秒）PPGでは48特徴量中37特徴量でECGと一致した。さらに超短時間（1分30秒）記録においても16特徴量が非常に強い相関、微小バイアス、統計的同等性を維持して妥当性が確認された。",
+    "discussion_and_implications": "市販PPGデバイスにより、1分30秒という超短時間記録からでも信頼性の高いHRV特徴量抽出が可能であり、日常的な生理状態モニタリングへの適用性が支持された。",
+    "relevance_to_my_research": "点過程モデルやクープマン作用素を用いたリアルタイム閉ループ自律神経制御において、1分30秒単位の超短期PPG-HRV特徴量を入力状態変数として活用できる可能性を示している。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36298346</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/s22207995</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Continuous measurement of heart rate variability (HRV) in the short and ultra-short-term using wearable devices allows monitoring of physiological status and prevention of diseases. This study aims to evaluate the agreement of HRV features between a commercial device (Bora Band, Biosency) measuring photoplethysmography (PPG) and reference electrocardiography (ECG) and to assess the validity of ultra-short-term HRV as a surrogate for short-term HRV features. PPG and ECG recordings were acquired from 5 healthy subjects over 18 nights in total. HRV features include time-domain, frequency-domain, nonlinear, and visibility graph features and are extracted from 5 min 30 s and 1 min 30 s duration PPG recordings. The extracted features are compared with reference features of 5 min 30 s duration ECG recordings using repeated-measures correlation, Bland-Altman plots with 95% limits of agreements, Cliff's delta, and an equivalence test. Results showed agreement between PPG recordings and ECG reference recordings for 37 out of 48 HRV features in short-term durations. Sixteen of the forty-eight HRV features were valid and retained very strong correlations, negligible to small bias, with statistical equivalence in the ultra-short recordings (1 min 30 s). The current study concludes that the Bora Band provides valid and reliable measurement of HRV features in short and ultra-short duration recordings.",
+            "ja": "ウェアラブルデバイスを用いた短時間および超短時間の心拍変動（HRV）の連続測定は、生理的状態のモニタリングや疾患予防を可能にする。本研究は、光電容積脈波（PPG）を測定する市販デバイス（Bora Band, Biosency）と基準心電図（ECG）との間におけるHRV特徴量の一致度を評価し、短時間HRV特徴量の代替としての超短時間HRVの妥当性を評価することを目的とする。健常被験者5名から計18夜にわたりPPGおよびECG記録を取得した。HRV特徴量には時間領域、周波数領域、非線形、可視化グラフ特徴量が含まれ、5分30秒および1分30秒のPPG記録から抽出された。抽出された特徴量は、反復測定相関、95%一致限界を伴うBland-Altmanプロット、Cliffのデルタ、および同等性検定を用いて、5分30秒のECG記録の基準特徴量と比較された。結果として、短時間の記録において48個中37個のHRV特徴量でPPG記録とECG基準記録との一致が示された。48個中16個のHRV特徴量は、超短時間記録（1分30秒）においても極めて強い相関、無視できる〜小さなバイアス、統計的同等性を維持し、妥当であった。本研究は、Bora Bandが短時間および超短時間の記録において妥当で信頼性の高いHRV特徴量の測定を提供すると結論付ける。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "photoplethysmography": {
+      "ipa": "/ˌfoʊtoʊplɪˌθɪzˈmɒɡrəfi/",
+      "pos": "noun",
+      "ja": "光電容積脈波 (PPG)",
+      "nuance": "光学センサを用いて末梢組織の容積変動・血流波形を非侵襲的に計測する技術"
+    },
+    "ultra-short-term": {
+      "ipa": "/ˌʌltrə ˈʃɔːt tɜːm/",
+      "pos": "adj",
+      "ja": "超短期の",
+      "nuance": "従来の標準的な5分間HRV計測よりも大幅に短い時間枠（本研究では1分30秒）"
+    },
+    "visibility graph": {
+      "ipa": "/ˌvɪzəˈbɪləti ɡræf/",
+      "pos": "noun",
+      "ja": "可視化グラフ",
+      "nuance": "時系列データをグラフ構造に変換して幾何学的・ネットワーク的性質を解析する手法"
+    },
+    "repeated-measures correlation": {
+      "ipa": "/rɪˈpiːtɪd ˈmɛʒərz ˌkɒrəˈleɪʃən/",
+      "pos": "noun",
+      "ja": "反復測定相関",
+      "nuance": "同一被験者から得た複数の対データを考慮して級内関係を評価する統計手法"
+    },
+    "equivalence test": {
+      "ipa": "/ɪˈkwɪvələns tɛst/",
+      "pos": "noun",
+      "ja": "同等性検定",
+      "nuance": "差がないことだけでなく、差が臨床的・統計的許容範囲内にあるかを検証する検定"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-04-36902505",
+  "entry_type": "daily_paper",
+  "date": "2026-12-04",
+  "pmid": "36902505",
+  "pmcid": "PMC10003006",
+  "doi_url": "https://doi.org/10.3390/jcm12051717",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36902505/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10003006/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Journal of clinical medicine (2023)",
+  "impact_factor": 3.9,
+  "doi": "10.3390/jcm12051717",
+  "title_en": "Vagus Nerve Stimulation and Its Cardioprotective Abilities: A Systematic Review.",
+  "title_ja": "迷走神経刺激とその心臓保護機能：システマティック・レビュー",
+  "tags": [
+    "迷走神経刺激(VNS)",
+    "心臓保護",
+    "選択的迷走神経刺激(sVNS)",
+    "経皮的刺激"
+  ],
+  "summary": {
+    "problem": "VNSの心臓保護効果が注目されているものの、多くの研究がメカニズムの解明に至っておらず、線維選択的刺激（sVNS）等の機能的有効性についての体系的知見が不足していた。",
+    "solution_and_method": "522件の文献アーカイブからスクリーニングを行い、基準を満たした35件の実験・臨床研究（不整脈、心停止、虚血再灌流傷害、心不全を対象）を対象に系統的抽出・評価を実施した。",
+    "formula_block": "$$\\Delta \\text{HR} = - k \\cdot f_{\\text{stim}} \\cdot I_{\\text{stim}}$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36902505</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/jcm12051717</text>\n</svg>",
+    "key_results": "522件中35件が採択された。線維選択性と空間的標的化刺激の併用が実現可能であること、および植込み型と比較して経皮的VNSが最小限の副作用で最良の臨床転帰をもたらすことが示された。",
+    "discussion_and_implications": "VNSは心拍動ダイナミクス、炎症カスケード、細胞構造の変調を通じて強力な心保護をもたらす有望な手法であり、特に非侵襲的な経皮刺激が今後の心血管制御治療の主軸となり得る。",
+    "relevance_to_my_research": "迷走神経刺激による心拍動ダイナミクス変調特性や経皮的刺激のパラメータ設定は、脳心臓連関モデルに基づく閉ループ電気刺激制御系の設計において必須の参照データとなる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36902505</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/jcm12051717</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Despite the vagus nerve stimulator (VNS) being used in neuroscience, it has recently been highlighted that it has cardioprotective functions. However, many studies related to VNS are not mechanistic in nature. This systematic review aims to focus on the role of VNS in cardioprotective therapy, selective vagus nerve stimulators (sVNS), and their functional capabilities. A systemic review of the current literature was conducted on VNS, sVNS, and their ability to induce positive effects on arrhythmias, cardiac arrest, myocardial ischemia/reperfusion injury, and heart failure. Both experimental and clinical studies were reviewed and assessed separately. Of 522 research articles retrieved from literature archives, 35 met the inclusion criteria and were included in the review. Literature analysis proves that combining fiber-type selectivity with spatially-targeted vagus nerve stimulation is feasible. The role of VNS as a tool for modulating heart dynamics, inflammatory response, and structural cellular components was prominently seen across the literature. The application of transcutaneous VNS, as opposed to implanted electrodes, provides the best clinical outcome with minimal side effects. VNS presents a method for future cardiovascular treatment that can modulate human cardiac physiology. However, continued research is needed for further insight.",
+            "ja": "迷走神経刺激（VNS）は神経科学分野で使用されているにもかかわらず、近年、心臓保護機能を有することが注目されている。しかし、VNSに関する多くの研究は本質的にメカニズムを解明したものではない。本システマティック・レビューは、心臓保護治療におけるVNSの役割、選択的迷走神経刺激装置（sVNS）、およびそれらの機能的能力に焦点を当てることを目的とする。VNS、sVNS、および不整脈、心停止、心筋虚血再灌流傷害、心不全に対して好影響を誘導するそれらの能力に関して、現在の文献のシステマティック・レビューが実施された。実験的研究と臨床研究の両方が個別にレビューされ、評価された。文献アーカイブから検索された522件の研究論文のうち、35件が選択基準を満たし、レビューに含まれた。文献解析により、神経線維型の選択性と空間的標的化を伴う迷走神経刺激の組み合わせが実現可能であることが証明された。心臓ダイナミクス、炎症反応、細胞構造構成要素を調節するためのツールとしてのVNSの役割が、文献全体を通じて顕著に観察された。植込み型電極とは対照的に、経皮的VNSの適用は最小限の副作用で最良の臨床結果をもたらす。VNSは、ヒトの心臓生理を調節できる将来の心血管治療のための手法を提示している。しかし、さらなる洞察を得るためには継続的な研究が必要である。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "cardioprotective": {
+      "ipa": "/ˌkɑːdioʊprəˈtɛktɪv/",
+      "pos": "adj",
+      "ja": "心臓保護的な",
+      "nuance": "心筋傷害、虚血、不整脈などの心臓病態から心機能を防御・維持する特性"
+    },
+    "selective vagus nerve stimulators": {
+      "ipa": "/sɪˈlɛktɪv ˈveɪɡəs nɜːv ˈstɪmjʊleɪtəz/",
+      "pos": "noun",
+      "ja": "選択的迷走神経刺激装置 (sVNS)",
+      "nuance": "特定の神経線維型（A, B, C線維等）や空間的方向を標的化して刺激する高度なデバイス"
+    },
+    "ischemia/reperfusion injury": {
+      "ipa": "/ɪˈskiːmiə ˌriːpɜːˈfjuːʒən ˈɪndʒəri/",
+      "pos": "noun",
+      "ja": "虚血再灌流傷害",
+      "nuance": "血流途絶後の再開通時に組織損傷や酸化ストレスが増幅する病態現象"
+    },
+    "transcutaneous": {
+      "ipa": "/ˌtrænskjuːˈteɪniəs/",
+      "pos": "adj",
+      "ja": "経皮的な",
+      "nuance": "電極を外科的に植え込まず、皮膚表面から非侵襲的・安全に通電を行う形態"
+    },
+    "heart dynamics": {
+      "ipa": "/hɑːt daɪˈnæmɪks/",
+      "pos": "noun",
+      "ja": "心臓ダイナミクス",
+      "nuance": "心拍数、RR間隔変動、伝導性など心臓活動の時間的・力学的動態変化"
+    }
+  }
+}

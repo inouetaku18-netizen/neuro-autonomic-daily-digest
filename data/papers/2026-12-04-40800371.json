@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-04-40800371",
+  "entry_type": "daily_paper",
+  "date": "2026-12-04",
+  "pmid": "40800371",
+  "pmcid": "PMC12224469",
+  "doi_url": "https://doi.org/10.1162/imag_a_00094",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40800371/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12224469/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Imaging neuroscience (Cambridge, Mass.) (2024)",
+  "impact_factor": 3.5,
+  "doi": "10.1162/imag_a_00094",
+  "title_en": "Sympathetic and parasympathetic central autonomic networks.",
+  "title_ja": "交感神経系および副交感神経系の中枢自律神経ネットワーク",
+  "tags": [
+    "中枢自律神経ネットワーク",
+    "fMRI",
+    "心拍動ダイナミクス",
+    "交感神経活動指標(SAI)"
+  ],
+  "summary": {
+    "problem": "副交感神経性のCANに関する知見は蓄積されていたが、交感神経系へと投射・連関する中枢自律神経ネットワーク（交感神経性CAN）の脳内局在や構成は十分に解明されていなかった。",
+    "solution_and_method": "Human Connectome Projectの安静時fMRIデータと心拍動ダイナミクスを用い、正規直交自己回帰記述子から算出した交感神経活動指標（SAI）を参照信号として脳内機能的結合を同定した。",
+    "formula_block": "$$\\text{SAI}(t) = \\sum_{k=1}^p \\phi_k \\, y(t-k)$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40800371</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1162/imag_a_00094</text>\n</svg>",
+    "key_results": "全大脳皮質葉、皮質下領域、小脳、脳幹にまたがる広範な交感神経性CANが同定され、このネットワークは副交感神経活動を駆動する領域と空間的に重複していることが明らかになった。",
+    "discussion_and_implications": "中枢自律神経ネットワークにおける交感・副交感の共有・重複基盤が示され、精神・神経疾患に伴う自律神経異常のメカニズム解明に繋がる基礎的基盤となる。",
+    "relevance_to_my_research": "心拍動の自己回帰記述子に基づく交感神経代理指標（SAI）とfMRI活動の結合性は、脳心臓点過程モデルにおける中枢神経入力項や状態変数の定式化に直結する知見である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40800371</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1162/imag_a_00094</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The central-autonomic network (CAN) comprises brain regions that are functionally linked to the activity of peripheral autonomic nerves. While parasympathetic CAN (i.e., the CAN projecting onto parasympathetic branches) has recently been investigated and is known to be involved in neurological and neuropsychiatric disorders, sympathetic CAN (i.e., the CAN projecting onto sympathetic nerves) has not been fully characterized. Using functional magnetic resonance imaging (fMRI) data from the Human Connectome Project in conjunction with heartbeat dynamics and its orthonormal autoregressive descriptors as a proxy for sympathetic activity estimation, namely, the sympathetic activity index (SAI), we uncover brain regions belonging to the sympathetic CAN at rest. We uncover a widespread CAN comprising both cortical (in all lobes) and subcortical areas, including the cerebellum and brainstem, which is functionally linked to sympathetic activity and overlaps with brain regions driving parasympathetic activity. These findings may constitute fundamental knowledge linking brain and bodily dynamics, including the link between neurological and psychiatric disorders and autonomic dysfunctions.",
+            "ja": "中枢自律神経ネットワーク（CAN）は、末梢自律神経の活動と機能的に連関している脳領域で構成される。副交感神経性CAN（すなわち副交感神経枝へと投射するCAN）は近年研究が進み、神経疾患や神経精神疾患に関与していることが知られている一方で、交感神経性CAN（すなわち交感神経へと投射するCAN）は十分に特徴付けられていない。ヒューマン・コネクトーム・プロジェクトの機能的磁気共鳴画像法（fMRI）データを、交感神経活動推定のプロキシ（代理指標）としての心拍動ダイナミクスおよびその正規直交自己回帰記述子（すなわち交感神経活動指標、SAI）と併用することで、我々は安静時における交感神経性CANに属する脳領域を明らかにした。我々は、小脳や脳幹を含む皮質（全葉）および皮質下の両領域から構成され、交感神経活動と機能的に連関し、副交感神経活動を駆動する脳領域と重複する広範なCANを同定した。これらの知見は、神経疾患および精神疾患と自律神経機能障害との関連を含む、脳と身体のダイナミクスを関連付ける基礎的な知見を構成する可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "central-autonomic network": {
+      "ipa": "/ˈsɛntrəl ɔːtəˈnɒmɪk ˈnɛtwɜːk/",
+      "pos": "noun",
+      "ja": "中枢自律神経ネットワーク (CAN)",
+      "nuance": "中枢神経系内で末梢自律神経出力の統御・受容を担う一連の脳領域群"
+    },
+    "orthonormal autoregressive descriptors": {
+      "ipa": "/ˌɔːθəʊˈnɔːməl ˌɔːtəʊrɪˈɡrɛsɪv dɪˈskrɪptəz/",
+      "pos": "noun",
+      "ja": "正規直交自己回帰記述子",
+      "nuance": "信号の線形結合や直交基底展開を用いて時系列ダイナミクスを分離・推定する数理パラメータ"
+    },
+    "sympathetic activity index": {
+      "ipa": "/ˌsɪmpəˈθɛtɪk ækˈtɪvɪti ˈɪndɛks/",
+      "pos": "noun",
+      "ja": "交感神経活動指標 (SAI)",
+      "nuance": "心拍ダイナミクス等から交感神経のトーンを数理的に分離推定した代理指標"
+    },
+    "proxy": {
+      "ipa": "/ˈprɒksi/",
+      "pos": "noun",
+      "ja": "プロキシ（代替指標・代理変数）",
+      "nuance": "直接測定が困難な交感神経活動などを間接的に反映・代用する変数"
+    },
+    "subcortical areas": {
+      "ipa": "/sʌbˈkɔːtɪkəl ˈeəriəz/",
+      "pos": "noun",
+      "ja": "皮質下領域",
+      "nuance": "視床、視床下部、大脳基底核など、大脳皮質の下層に位置する自律神経中枢を含む神経群"
+    }
+  }
+}
