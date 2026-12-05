@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-05-38372446",
+  "entry_type": "daily_paper",
+  "date": "2026-12-05",
+  "pmid": "38372446",
+  "pmcid": "PMC10875714",
+  "doi_url": "https://doi.org/10.1111/cns.14544",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38372446/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10875714/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "CNS neuroscience & therapeutics (2024)",
+  "impact_factor": 5.2,
+  "doi": "10.1111/cns.14544",
+  "title_en": "Autonomic dysfunction and treatment strategies in intracerebral hemorrhage.",
+  "title_ja": "脳内出血における自律神経機能障害と治療戦略",
+  "tags": [
+    "脳内出血",
+    "中枢自律神経ネットワーク",
+    "自律神経機能障害",
+    "心拍変動"
+  ],
+  "summary": {
+    "problem": "脳内出血（ICH）後の中枢自律神経ネットワーク損傷に伴う自律神経機能不全は頻発し重篤な転帰を招くが、その病態機序、評価法、介入戦略の包括的な整理が求められている。",
+    "solution_and_method": "CANを構成する解剖学的領域、合併症、HRVや圧受容器反射感受性（BRS）などの評価指標、交感・副交感神経バランス調整による治療介入戦略について文献を系統的にレビュー・要約した。",
+    "formula_block": "$$\\mathrm{BRS} = \\frac{\\Delta \\mathrm{RR}}{\\Delta \\mathrm{SBP}}$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38372446</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1111/cns.14544</text>\n</svg>",
+    "key_results": "島皮質や孤束核などを含むCANの障害が心合併症、血圧変動、免疫抑制等に直結すること、ならびにHRV、BRS、皮膚交感神経活動、血漿カテコールアミンが自律神経モニタリング指標として有効であることが示された。",
+    "discussion_and_implications": "ICH後の自律神経活動に基づくリスク層別化と、自律神経バランス（交感神経・副交感神経）の正常化を目指した介入が、患者の臨床的転帰を改善しうる有望なアプローチである。",
+    "relevance_to_my_research": "脳損傷と心機能変動を結ぶ中枢自律神経ネットワーク（CAN）の神経解剖学的基盤およびHRV指標の記述は、脳-心臓連関のクローズドループ制御や数理モデリングの基礎として極めて有用。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38372446</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1111/cns.14544</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[AIMS] Autonomic dysfunction with central autonomic network (CAN) damage occurs frequently after intracerebral hemorrhage (ICH) and contributes to a series of adverse outcomes. This review aims to provide insight and convenience for future clinical practice and research on autonomic dysfunction in ICH patients.\n\n[DISCUSSION] We summarize the autonomic dysfunction in ICH from the aspects of potential mechanisms, clinical significance, assessment, and treatment strategies. The CAN structures mainly include insular cortex, anterior cingulate cortex, amygdala, hypothalamus, nucleus of the solitary tract, ventrolateral medulla, dorsal motor nucleus of the vagus, nucleus ambiguus, parabrachial nucleus, and periaqueductal gray. Autonomic dysfunction after ICH is closely associated with neurological functional outcomes, cardiac complications, blood pressure fluctuation, immunosuppression and infection, thermoregulatory dysfunction, hyperglycemia, digestive dysfunction, and urogenital disturbances. Heart rate variability, baroreflex sensitivity, skin sympathetic nerve activity, sympathetic skin response, and plasma catecholamine concentration can be used to assess the autonomic functional activities after ICH. Risk stratification of patients according to autonomic functional activities, and development of intervention approaches based on the restoration of sympathetic-parasympathetic balance, would potentially improve clinical outcomes in ICH patients.\n\n[CONCLUSION] The review systematically summarizes the evidence of autonomic dysfunction and its association with clinical outcomes in ICH patients, proposing that targeting autonomic dysfunction could be potentially investigated to improve the clinical outcomes.",
+            "ja": "［目的］中枢自律神経ネットワーク（CAN）の損傷を伴う自律神経機能障害は、脳内出血（ICH）後に頻繁に発生し、一連の有害な転帰の一因となる。本総説は、ICH患者における自律神経機能障害に関する将来の臨床診療および研究に対して、知見と利便性を提供することを目的とする。［考察］我々は、ICHにおける自律神経機能障害を、潜在的な機序、臨床的意義、評価、および治療戦略の側面から要約する。CANの構造には、主に島皮質、前帯状皮質、扁桃体、視床下部、孤束核、腹外側延髄、迷走神経背側運動核、疑核、結合腕傍核、および中脳水道周囲灰白質が含まれる。ICH後の自律神経機能障害は、神経学的機能予後、心臓合併症、血圧変動、免疫抑制および感染症、体温調節障害、高血糖、消化器機能障害、ならびに泌尿生殖器障害と密接に関連している。心拍変動、圧受容器反射感受性、皮膚交感神経活動、交感神経皮膚反応、および血漿カテコールアミン濃度は、ICH後の自律神経機能活性を評価するために使用できる。自律神経機能活性に応じた患者のリスク層別化、および交感神経・副交感神経バランスの回復に基づく介入アプローチの開発は、ICH患者における臨床転帰を改善する可能性がある。［結論］本総説は、ICH患者における自律神経機能障害のエビデンスおよび臨床転帰との関連性を系統的に要約し、自律神経機能障害を標的とすることが臨床転帰を改善するために研究される可能性があることを提唱する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intracerebral hemorrhage": {
+      "ipa": "/ˌɪntrəsəˈriːbrəl ˈhɛmərɪdʒ/",
+      "pos": "noun",
+      "ja": "脳内出血",
+      "nuance": "脳実質内に出血が生じる急性脳血管疾患。"
+    },
+    "central autonomic network": {
+      "ipa": "/ˈsɛntrəl ˌɔːtəˈnɒmɪk ˈnɛtwɜːrk/",
+      "pos": "noun",
+      "ja": "中枢自律神経ネットワーク（CAN）",
+      "nuance": "大脳皮質から脳幹にかけて自律神経機能を統御する中枢神経網。"
+    },
+    "baroreflex sensitivity": {
+      "ipa": "/ˌbærəʊrɪˈflɛks ˌsɛnsɪˈtɪvɪti/",
+      "pos": "noun",
+      "ja": "圧受容器反射感受性",
+      "nuance": "血圧変化に対する心拍間隔の応答性を表す心血管自律神経機能指標。"
+    },
+    "risk stratification": {
+      "ipa": "/rɪsk ˌstrætɪfɪˈkeɪʃn/",
+      "pos": "noun",
+      "ja": "リスク層別化",
+      "nuance": "患者の重症度や予後リスクに応じて群分けを行う臨床的分類手法。"
+    },
+    "sympathetic-parasympathetic balance": {
+      "ipa": "/ˌsɪmpəˈθɛtɪk ˌpærəsɪmpəˈθɛtɪk ˈbæləns/",
+      "pos": "noun",
+      "ja": "交感神経・副交感神経バランス",
+      "nuance": "自律神経系の拮抗的かつ協調的な活動平衡状態。"
+    }
+  }
+}

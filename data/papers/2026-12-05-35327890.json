@@ -1,0 +1,87 @@
+{
+  "id": "paper-2026-12-05-35327890",
+  "entry_type": "daily_paper",
+  "date": "2026-12-05",
+  "pmid": "35327890",
+  "pmcid": "PMC8947316",
+  "doi_url": "https://doi.org/10.3390/e24030379",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35327890/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8947316/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Entropy (Basel, Switzerland) (2022)",
+  "impact_factor": 2.8,
+  "doi": "10.3390/e24030379",
+  "title_en": "Entropy Analysis of Heart Rate Variability in Different Sleep Stages.",
+  "title_ja": "異なる睡眠段階における心拍変動のエントロピー解析",
+  "tags": [
+    "心拍変動",
+    "エントロピー解析",
+    "睡眠ステージング",
+    "XGBoost"
+  ],
+  "summary": {
+    "problem": "各睡眠ステージにおける心拍変動（HRV）の複雑性や不規則性の動態、および睡眠自動判定におけるエントロピー指標の寄与度が十分に解明されていない。",
+    "solution_and_method": "270秒と300秒のエポック長から抽出したRR間隔時系列に対し、ApEn、SampEn、FuzzyEn、DistEn、CE、PermEnを算出。XGBoostを用いて5クラス、4クラス、3クラス分類タスクにおける分類能と特徴量重要度を評価した。",
+    "formula_block": "$$\\mathrm{SampEn}(m, r, N) = -\\ln \\left( \\frac{A}{B} \\right)$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35327890</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/e24030379</text>\n</svg>",
+    "key_results": "SampEn、FuzzyEn、CEは覚醒（W）からN3へ有意に増加しREMで減少。DistEnはWからN1で増加、N2・N3で低下、REMで増加した。平均分類精度は270秒エポックで42.1%、59.1%、60.8%、300秒エポックで54.3%、63.1%、67.5%であった。エントロピー追加による有意な精度向上はなかったが、PermEn、DistEn、FuzzyEnは線形指標を上回る重要度を示した。",
+    "discussion_and_implications": "300秒エポックは270秒よりも有意に高い精度をもたらす。エントロピー指標の追加自体は総合精度を有意に上げないものの、決定木ベースの機械学習において高い寄与度を持つことが示された。",
+    "relevance_to_my_research": "非線形HRV解析における窓長（エポック長）の影響の大きさや、PermEn・DistEn・FuzzyEnの動態差異は、脳心連関点過程モデリングの特徴量抽出手法として直接活用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35327890</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/e24030379</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "How the complexity or irregularity of heart rate variability (HRV) changes across different sleep stages and the importance of these features in sleep staging are not fully understood. This study aimed to investigate the complexity or irregularity of the RR interval time series in different sleep stages and explore their values in sleep staging. We performed approximate entropy (ApEn), sample entropy (SampEn), fuzzy entropy (FuzzyEn), distribution entropy (DistEn), conditional entropy (CE), and permutation entropy (PermEn) analyses on RR interval time series extracted from epochs that were constructed based on two methods: (1) 270-s epoch length and (2) 300-s epoch length. To test whether adding the entropy measures can improve the accuracy of sleep staging using linear HRV indices, XGBoost was used to examine the abilities to differentiate among: (i) 5 classes [Wake (W), non-rapid-eye-movement (NREM), which can be divide into 3 sub-stages: stage N1, stage N2, and stage N3, and rapid-eye-movement (REM)]; (ii) 4 classes [W, light sleep (combined N1 and N2), deep sleep (N3), and REM]; and (iii) 3 classes: (W, NREM, and REM). SampEn, FuzzyEn, and CE significantly increased from W to N3 and decreased in REM. DistEn increased from W to N1, decreased in N2, and further decreased in N3; it increased in REM. The average accuracy of the three tasks using linear and entropy features were 42.1%, 59.1%, and 60.8%, respectively, based on 270-s epoch length; all were significantly lower than the performance based on 300-s epoch length (i.e., 54.3%, 63.1%, and 67.5%, respectively). Adding entropy measures to the XGBoost model of linear parameters did not significantly improve the classification performance. However, entropy measures, especially PermEn, DistEn, and FuzzyEn, demonstrated greater importance than most of the linear parameters in the XGBoost model.300-s270-s.",
+            "ja": "心拍変動（HRV）の複雑性または不規則性が異なる睡眠段階にわたってどのように変化するか、またこれらの特徴が睡眠ステージングにおいて持つ重要性は完全には理解されていない。本研究は、異なる睡眠段階におけるRR間隔時系列の複雑性または不規則性を調査し、睡眠ステージングにおけるそれらの価値を探索することを目的とした。我々は、2つの方法：（1）270秒のエポック長、（2）300秒のエポック長、に基づいて構築されたエポックから抽出されたRR間隔時系列に対して、近似エントロピー（ApEn）、サンプルエントロピー（SampEn）、ファジィエントロピー（FuzzyEn）、分布エントロピー（DistEn）、条件付きエントロピー（CE）、および順列エントロピー（PermEn）の解析を実施した。エントロピー指標の追加が線形HRV指標を用いた睡眠ステージングの精度を向上させることができるかを検証するため、XGBoostを用いて、(i) 5クラス［覚醒（W）、3つのサブステージ（ステージN1、N2、N3）に分割できる非急速眼球運動（NREM）、および急速眼球運動（REM）］、(ii) 4クラス［W、浅い睡眠（N1とN2の結合）、深い睡眠（N3）、およびREM］、(iii) 3クラス［W、NREM、REM］の間を識別する能力を検証した。SampEn、FuzzyEn、およびCEはWからN3にかけて有意に増加し、REMで減少した。DistEnはWからN1へ増加し、N2で減少し、N3でさらに減少し、REMで増加した。線形特徴およびエントロピー特徴を用いた3つのタスクの平均精度は、270秒エポック長に基づくとそれぞれ42.1%、59.1%、60.8%であり、これらはすべて300秒エポック長に基づく性能（それぞれ54.3%、63.1%、67.5%）よりも有意に低かった。線形パラメータのXGBoostモデルにエントロピー指標を追加しても、分類性能は有意に向上しなかった。しかしながら、エントロピー指標、特にPermEn、DistEn、およびFuzzyEnは、XGBoostモデルにおいて大半の線形パラメータよりも高い重要度を示した。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "sleep staging": {
+      "ipa": "/sliːp ˈsteɪdʒɪŋ/",
+      "pos": "noun",
+      "ja": "睡眠ステージング、睡眠段階判定",
+      "nuance": "睡眠ポリグラフ等から睡眠の深さや種類（NREM/REM等）を分類・同定する作業。"
+    },
+    "approximate entropy": {
+      "ipa": "/əˈprɒksɪmət ˈɛntrəpi/",
+      "pos": "noun",
+      "ja": "近似エントロピー",
+      "nuance": "時系列データの規則性や複雑さを測る非線形解析指標。"
+    },
+    "sample entropy": {
+      "ipa": "/ˈsɑːmpl ˈɛntrəpi/",
+      "pos": "noun",
+      "ja": "サンプルエントロピー",
+      "nuance": "自己一致を除外し、近似エントロピーの偏りを改善した複雑性指標。"
+    },
+    "fuzzy entropy": {
+      "ipa": "/ˈfʌzi ˈɛntrəpi/",
+      "pos": "noun",
+      "ja": "ファジィエントロピー",
+      "nuance": "ベクトルの類似度判定にファジィ所属関数を導入したエントロピー指標。"
+    },
+    "permutation entropy": {
+      "ipa": "/ˌpɜːrmjuˈteɪʃn ˈɛntrəpi/",
+      "pos": "noun",
+      "ja": "順列エントロピー",
+      "nuance": "時系列の値の大小関係の順列パターン分布に基づく計算負荷の低いエントロピー。"
+    },
+    "epoch length": {
+      "ipa": "/ˈɛpək lɛŋkθ/",
+      "pos": "noun",
+      "ja": "エポック長",
+      "nuance": "解析単位となる区切り時間区間の長さ。"
+    }
+  }
+}

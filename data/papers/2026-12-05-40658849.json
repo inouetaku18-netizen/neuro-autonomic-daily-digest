@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-05-40658849",
+  "entry_type": "daily_paper",
+  "date": "2026-12-05",
+  "pmid": "40658849",
+  "pmcid": "PMC12305078",
+  "doi_url": "https://doi.org/10.1073/pnas.2424991122",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40658849/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12305078/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America (2025)",
+  "impact_factor": 11.1,
+  "doi": "10.1073/pnas.2424991122",
+  "title_en": "Optomechanical reservoir computing.",
+  "title_ja": "光力学的リザバーコンピューティング",
+  "tags": [
+    "物理リザバーコンピューティング",
+    "光力学システム",
+    "非線形ダイナミクス",
+    "身体性知能"
+  ],
+  "summary": {
+    "problem": "従来の物理リザバーは単一の非線形性源に依存することが多く、またリザバーの基礎能力の解析的評価と実用タスク性能評価との間に乖離が存在していた。",
+    "solution_and_method": "双線形ばね（機械的非線形性）と光ファイバーセンシング（光学的非線形性）を複合した光力学リザバーを構築。新奇探索（novelty search）によるシミュレーション最適化と実験検証を行い、周波数成分指標を導入して生成可能な非線形周波数を評価した。",
+    "formula_block": "$$\\mathbf{x}(t+\\Delta t) = f(\\mathbf{W}_{in}\\mathbf{u}(t) + \\mathbf{W}_{res}\\mathbf{x}(t))$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40658849</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1073/pnas.2424991122</text>\n</svg>",
+    "key_results": "双線形ばねと光ファイバー双方が非線形周波数スペクトルの拡大に有意に寄与することを実証した。新奇探索により高性能な物理リザバー構造を同定し、実験的に検証するとともに、周波数成分指標によってリザバーの計算タスク適合性を評価可能にした。",
+    "discussion_and_implications": "マルチフィジックス（力学＋光学）による複数非線形性の融合と周波数成分評価指標は、動的タスクに応じたリザバーの合理的設計を可能にし、自律知能（Embodied Intelligence）の基盤となる。",
+    "relevance_to_my_research": "非線形ダイナミクスを用いたリザバー設計（RC）およびクープマン作用素解析において、物理的・機械的非線形性の周波数応答特性やスペクトル同定手法を応用する上で直接的なヒントとなる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40658849</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1073/pnas.2424991122</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Nonlinear dynamics are pervasive phenomena in natural and synthetic material systems, where time-varying signals from different physical stimuli in the environment influence the material system behavior. Physical reservoir computing leverages these nonlinear dynamics to produce complex input-output mappings by interpreting the dynamical system as a physical recurrent neural network. A source of physical nonlinearity is crucial for enabling the reservoir to predict nonlinear relationships. Despite the significance of nonlinearity, most physical reservoirs leverage only a single source of nonlinearity. Furthermore, there exists a gap between analyses that examine fundamental capabilities of reservoir computers and those that evaluate the practical performance of reservoir computers. In this study, an optomechanical reservoir is introduced that combines both the nonlinear dynamics from bilinear springs and nonlinear sensing from optical fibers. Both the nonlinear springs and the optical fibers are shown to contribute significantly to the range of nonlinear frequency content produced by the optomechanical reservoir. A novelty search of simulated reservoirs highlights the range of performance exhibited by the optomechanical reservoir, and several high performing designs are validated experimentally. Additionally, a frequency content metric is introduced to characterize the nature of a given reservoir's nonlinearity, highlighting what kinds of frequencies the reservoir can and cannot produce. This analysis is an important step toward the rational design of reservoir computers as it allows one to match reservoir computers with computational tasks. The development of both analytical techniques and multiphysics designs lays the groundwork for more effective embodied intelligence in dynamic systems.",
+            "ja": "非線形ダイナミクスは、環境からの異なる物理刺激に由来する時間変動信号が材料システムの挙動に影響を及ぼす天然および合成材料システムにおいて広く見られる現象である。物理リザバーコンピューティングは、力学系を物理的な再帰型ニューラルネットワークとして解釈することにより、これら非線形ダイナミクスを活用して複雑な入出力マッピングを生成する。物理的非線形性の源泉は、リザバーが非線形関係を予測できるようにするために極めて重要である。非線形性の重要性にもかかわらず、ほとんどの物理リザバーは単一の非線形性源しか活用していない。さらに、リザバーコンピュータの基礎的能力を調べる解析と、リザバーコンピュータの実用性能を評価する解析との間にはギャップが存在する。本研究では、双線形ばねによる非線形ダイナミクスと光ファイバーによる非線形センシングを組み合わせた光力学リザバーを導入する。非線形ばねと光ファイバーの双方が、光力学リザバーによって生成される非線形周波数成分の範囲に大きく寄与することが示される。シミュレートされたリザバーの新奇探索により、光力学リザバーが示す性能の範囲が強調され、いくつかの高性能な設計が実験的に検証される。さらに、特定のリザバーの非線形性の性質を特徴づけ、そのリザバーがどのような周波数を生成でき、どのような周波数を生成できないかを強調するための周波数成分指標が導入される。この解析は、リザバーコンピュータと計算タスクを適合させることを可能にするため、リザバーコンピュータの合理的な設計に向けた重要なステップとなる。解析技術とマルチフィジックス設計の双方の開発は、動的システムにおけるより効果的な身体性知能の基礎を築くものである。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "physical reservoir computing": {
+      "ipa": "/ˈfɪzɪkl ˈrɛzərvwɑːr kəmˈpjuːtɪŋ/",
+      "pos": "noun",
+      "ja": "物理リザバーコンピューティング",
+      "nuance": "物理現象そのものを再帰型ニューラルネットワークの隠れ層として計算に用いる技術。"
+    },
+    "novelty search": {
+      "ipa": "/ˈnɒvəlti sɜːrtʃ/",
+      "pos": "noun",
+      "ja": "新奇探索、ノベルティサーチ",
+      "nuance": "固定された目的関数ではなく行動の新規性・多様性を基準に探索を行う進化的アルゴリズム。"
+    },
+    "embodied intelligence": {
+      "ipa": "/ɪmˈbɒdid ɪnˈtɛlɪdʒəns/",
+      "pos": "noun",
+      "ja": "身体性知能",
+      "nuance": "物理的身体の構造や環境との相互作用ダイナミクスから創発する知能。"
+    },
+    "multiphysics": {
+      "ipa": "/ˌmʌltiˈfɪzɪks/",
+      "pos": "noun",
+      "ja": "マルチフィジックス、複数物理領域連成",
+      "nuance": "力学、光学、電磁気学など複数の物理現象が相互作用する体系。"
+    },
+    "bilinear springs": {
+      "ipa": "/baɪˈlɪniər sprɪŋz/",
+      "pos": "noun",
+      "ja": "双線形ばね",
+      "nuance": "変位領域によって剛性（ばね定数）が2段階に変化する非線形力学要素。"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-05-41146865",
+  "entry_type": "daily_paper",
+  "date": "2026-12-05",
+  "pmid": "41146865",
+  "pmcid": "PMC12554288",
+  "doi_url": "https://doi.org/10.2147/CIA.S546762",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41146865/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12554288/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Clinical interventions in aging (2025)",
+  "impact_factor": 3.5,
+  "doi": "10.2147/CIA.S546762",
+  "title_en": "Transcutaneous Auricular Vagus Nerve Stimulation for Prevention of Postoperative Delirium in Older Adults Undergoing Total Knee Arthroplasty: A Multicenter Randomized Controlled Trial Protocol.",
+  "title_ja": "人工膝関節全置換術を受ける高齢者における術後せん妄予防のための経皮的耳介迷走神経刺激：多施設共同ランダム化比較試験プロトコル",
+  "tags": [
+    "経皮的耳介迷走神経刺激",
+    "術後せん妄",
+    "心拍変動",
+    "神経修飾療法"
+  ],
+  "summary": {
+    "problem": "高齢者の術後せん妄は最大65%に発生し死亡率上昇等を招くが、既存の予防法は実施障壁が高く、簡便な非薬物介入が求められている。",
+    "solution_and_method": "65〜80歳の待機的人工膝関節全置換術患者1448例を対象に、実刺激（耳甲介艇・耳珠）またはシャム刺激（耳垂・対耳輪）を25 Hz、250 μsで術前2回施行する二重盲検多施設RCTを実施。主要項目は術後72時間のCAM評価せん妄発症率、副次項目にHRVや炎症マーカー等を解析する。",
+    "formula_block": "$$\\mathrm{HRV}_{\\mathrm{HF}} = \\int_{0.15}^{0.40} S(f)\\, df$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 41146865</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.2147/CIA.S546762</text>\n</svg>",
+    "key_results": "本プロトコル論文における計画結果として、主要評価項目である術後72時間以内のせん妄発生率、副次評価項目としてのIL-1/IL-6/TNF-α等の炎症指標、心拍変動（自律神経機能）、認知推移が測定される予定である。",
+    "discussion_and_implications": "taVNSによる抗炎症および自律神経調節を介したせん妄抑制が証明されれば、高齢手術患者における非侵襲的で実用的な臨床標準予防法となる可能性がある。",
+    "relevance_to_my_research": "迷走神経刺激（VNS）による自律神経調節・心拍変動変化（HRV）のリアルタイムモニタリングおよびフィードバック制御システムの構築における臨床プロトコル設計の好例。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 41146865</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.2147/CIA.S546762</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[PURPOSE] Postoperative delirium affects up to 65% of elderly surgical patients, leading to increased mortality and cognitive decline. Current prevention strategies face implementation barriers, necessitating accessible, non-pharmacological interventions. Transcutaneous auricular vagus nerve stimulation (taVNS), a non-invasive neuromodulation technique, reduces neuroinflammation and regulates autonomic function, offering potential for delirium prevention. This multicenter, randomized, double-blind, sham-controlled trial evaluates whether taVNS can prevent postoperative delirium in older adults undergoing total knee arthroplasty.\n\n[PATIENTS AND METHODS] We will enroll 1448 patients aged 65-80 years undergoing elective knee replacement under general anesthesia at four hospitals in Fujian Province, China. Participants will be randomized equally to receive active taVNS (25 Hz, 250 μs targeting the cymba conchae and tragus) or sham stimulation (25 Hz, 250 μs targeting the earlobe and antihelix). Both groups will receive interventions at two timepoints: the afternoon before surgery and the morning of surgery before anesthesia. The primary outcome is delirium incidence within 72 hours postoperatively, assessed using the Confusion Assessment Method. Secondary outcomes include inflammatory markers (interleukin-1, interleukin-6, tumor necrosis factor-alpha), autonomic function (heart rate variability), cognitive trajectories, psychological status, sleep quality, pain scores, and recovery parameters. Safety monitoring will follow standardized adverse event reporting guidelines.\n\n[CONCLUSION] If effective, taVNS could provide a practical, non-invasive method to reduce delirium incidence in elderly patients undergoing knee replacement, potentially improving postoperative outcomes and reducing healthcare costs.",
+            "ja": "［目的］術後せん妄は高齢手術患者の最大65%に発生し、死亡率の増加や認知機能低下につながる。現在の予防戦略は導入への障壁に直面しており、利用しやすく非薬物的な介入が必要とされている。非侵襲的神経修飾技術である経皮的耳介迷走神経刺激（taVNS）は、神経炎症を軽減し自律神経機能を調節するため、せん妄予防の可能性を提供する。この多施設共同無作為化二重盲検プラセボ（シャム）対照試験は、taVNSが人工膝関節全置換術を受ける高齢者において術後せん妄を予防できるかどうかを評価する。［患者および方法］中国・福建省の4つの病院において、全身麻酔下で待機的膝関節置換術を受ける65〜80歳の患者1448例を登録する。参加者は、実刺激taVNS（耳甲介艇および耳珠を標的とする25 Hz、250 μs）またはシャム刺激（耳垂および対耳輪を標的とする25 Hz、250 μs）を受ける群に等しくランダムに割り付けられる。両群ともに介入は2つの時点、すなわち手術前日の午後と手術当日の麻酔前の午前に実施される。主要評価項目は、せん妄判定法（CAM）を用いて評価される術後72時間以内のせん妄発症率である。副次評価項目には、炎症マーカー（インターロイキン-1、インターロイキン-6、腫瘍壊死因子アルファ）、自律神経機能（心拍変動）、認知的軌跡、心理状態、睡眠の質、疼痛スコア、および回復パラメータが含まれる。安全性モニタリングは標準化された有害事象報告ガイドラインに従う。［結論］有効である場合、taVNSは膝関節置換術を受ける高齢患者におけるせん妄発症率を低下させるための実用的かつ非侵襲的な手法を提供し、術後転帰の改善と医療費の削減をもたらす可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "transcutaneous auricular vagus nerve stimulation": {
+      "ipa": "/trænzˈkjuːteɪniəs ɔːˈrɪkjʊlər ˈveɪɡəs nɜːrv ˌstɪmjuˈleɪʃn/",
+      "pos": "noun",
+      "ja": "経皮的耳介迷走神経刺激（taVNS）",
+      "nuance": "耳介に分布する迷走神経分枝を非侵襲的に電気刺激する神経調節法。"
+    },
+    "postoperative delirium": {
+      "ipa": "/ˌpəʊstˈɒpərətɪv dɪˈlɪriəm/",
+      "pos": "noun",
+      "ja": "術後せん妄",
+      "nuance": "手術後に急性発症する可逆的な認知・注意の機能障害。"
+    },
+    "sham-controlled trial": {
+      "ipa": "/ʃæm kənˈtrəʊld ˈtraɪəl/",
+      "pos": "noun",
+      "ja": "プラセボ（シャム）対照試験",
+      "nuance": "非刺激部位など生理的作用を欠く対照刺激を用いて盲検性を保つ臨床試験。"
+    },
+    "cymba conchae": {
+      "ipa": "/ˈsɪmbə ˈkɒŋkaɪ/",
+      "pos": "noun",
+      "ja": "耳甲介艇",
+      "nuance": "迷走神経耳介枝が密に分布する外耳の解剖学的位置。"
+    },
+    "confusion assessment method": {
+      "ipa": "/kənˈfjuːʒn əˈsɛsmənt ˈmɛθəd/",
+      "pos": "noun",
+      "ja": "せん妄判定法（CAM）",
+      "nuance": "臨床でせん妄を標準的かつ迅速に評価するための診断アルゴリズム。"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-05-37029315",
+  "entry_type": "daily_paper",
+  "date": "2026-12-05",
+  "pmid": "37029315",
+  "pmcid": "PMC11421303",
+  "doi_url": "https://doi.org/10.1007/s12028-023-01706-4",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37029315/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11421303/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Neurocritical care (2023)",
+  "impact_factor": 3.7,
+  "doi": "10.1007/s12028-023-01706-4",
+  "title_en": "Measuring Consciousness in the Intensive Care Unit.",
+  "title_ja": "集中治療室における意識の測定",
+  "tags": [
+    "意識評価",
+    "経頭蓋磁気刺激脳波",
+    "重度脳損傷",
+    "集中治療"
+  ],
+  "summary": {
+    "problem": "重度脳損傷患者において意識の早期回復は長期的予後を予測する重要な指標であるが、集中治療室（ICU）内で意識を確実に検出できるツールが不足している。",
+    "solution_and_method": "集中治療室における意識状態の評価および回復予測ツールとして、経頭蓋磁気刺激脳波検査（TMS-EEG）の適用を検討・提案している。",
+    "formula_block": "$$\\mathrm{PCI} = -\\sum_{i} p_i \\log_2 p_i$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37029315</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s12028-023-01706-4</text>\n</svg>",
+    "key_results": "アブストラクトには特定の数値データは記載されていないが、TMS-EEGがICUにおける意識の検出、回復の予測、および生命維持治療の時期尚早な中止の防止に対して潜在的な能力を持つことが示されている。",
+    "discussion_and_implications": "TMS-EEGを用いることで、ICU患者における不必要な延命治療の中止を回避し、神経学的機能回復の予測能を向上させられる可能性がある。",
+    "relevance_to_my_research": "点過程モデルや非線形ダイナミクスによる脳活動評価において、TMS誘発反応の複雑性解析や皮質反応ダイナミクスを摂動応答系としてモデル化する際の参考となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37029315</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s12028-023-01706-4</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Early reemergence of consciousness predicts long-term functional recovery for patients with severe brain injury. However, tools to reliably detect consciousness in the intensive care unit are lacking. Transcranial magnetic stimulation electroencephalography has the potential to detect consciousness in the intensive care unit, predict recovery, and prevent premature withdrawal of life-sustaining therapy.",
+            "ja": "意識の早期再出現は、重度脳損傷患者における長期的な機能回復を予測する。しかしながら、集中治療室（ICU）において意識を信頼性高く検出するためのツールは不足している。経頭蓋磁気刺激脳波検査（TMS-EEG）は、集中治療室で意識を検出し、回復を予測し、延命治療の早期中止を防ぐ可能性を有している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "reemergence": {
+      "ipa": "/ˌriːɪˈmɜːrdʒəns/",
+      "pos": "noun",
+      "ja": "再出現、再興",
+      "nuance": "消失していた意識や現象が再び現れる過程を指す。"
+    },
+    "functional recovery": {
+      "ipa": "/ˈfʌŋkʃənl rɪˈkʌvəri/",
+      "pos": "noun",
+      "ja": "機能的回復",
+      "nuance": "障害後の身体的・神経的機能の復旧を示す標準的医学用語。"
+    },
+    "premature withdrawal": {
+      "ipa": "/ˌpriːməˈtʃʊər wɪðˈdrɔːəl/",
+      "pos": "noun",
+      "ja": "時期尚早な中止・撤退",
+      "nuance": "十分な回復の機会を見極める前に治療を取りやめることを意味する表現。"
+    },
+    "life-sustaining therapy": {
+      "ipa": "/laɪf səˈsteɪnɪŋ ˈθɛrəpi/",
+      "pos": "noun",
+      "ja": "延命治療、生命維持療法",
+      "nuance": "人工呼吸器管理など生命を直接維持するための治療介入。"
+    },
+    "transcranial magnetic stimulation": {
+      "ipa": "/trænzˈkreɪniəl mæɡˈnɛtɪk ˌstɪmjuˈleɪʃn/",
+      "pos": "noun",
+      "ja": "経頭蓋磁気刺激（TMS）",
+      "nuance": "頭皮上から非侵襲的に大脳皮質を刺激する神経生理学的手法。"
+    }
+  }
+}
