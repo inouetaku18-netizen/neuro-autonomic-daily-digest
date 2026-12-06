@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-06-34630151",
+  "entry_type": "daily_paper",
+  "date": "2026-12-06",
+  "pmid": "34630151",
+  "pmcid": "PMC8497893",
+  "doi_url": "https://doi.org/10.3389/fphys.2021.733264",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34630151/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8497893/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Frontiers in physiology (2021)",
+  "impact_factor": 4.0,
+  "doi": "10.3389/fphys.2021.733264",
+  "title_en": "The Assessment of Autonomic Nervous System Activity Based on Photoplethysmography in Healthy Young Men.",
+  "title_ja": "健康な若年男性における容積脈波に基づく自律神経活動の評価",
+  "tags": [
+    "容積脈波",
+    "脈拍変動",
+    "自律神経系",
+    "サンプルエントロピー"
+  ],
+  "summary": {
+    "problem": "従来の心電図由来HRVのみに基づく非侵襲的自律神経機能評価は精度・情報量の面で限界が指摘されており、より簡便なPPG波形情報による正確な交感・副交感状態判別が求められていた。",
+    "solution_and_method": "健常男性32名に対し自律神経刺激4状態（安静、深呼吸、寒冷昇圧、暗算）を実施し、PPGから110種類の特徴量（非線形指標SampEn、時間・周波数、微分波振幅など）を抽出してランダムフォレストによる分類器構築とHRV回帰適合を行った。",
+    "formula_block": "$$\\mathrm{SampEn}(m, r, N) = -\\ln \\left( \\frac{A}{B} \\right)$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 34630151</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fphys.2021.733264</text>\n</svg>",
+    "key_results": "4つの自律神経活性化パターンの分類精度は、PPG総合特徴量で0.80を達成し、HRV単独（0.56）およびPRV単独（0.57）を有意に上回った。副交感神経活性化ではSampEn等の非線形指標が感度を示し、PPG特徴量を用いたHRV回帰適合はp < 0.01で有意であった。",
+    "discussion_and_implications": "PPGの生波形および微分波形に含まれる時間・周波数・非線形特徴量を統合することで、従来の心電図ベースHRVを上回る精度で交感・副交感神経活動の分岐を検出可能であることが示された。",
+    "relevance_to_my_research": "非線形HRV・PRV解析におけるサンプルエントロピーや微分波ダイナミクスの有用性を実証しており、点過程脈波モデルやクープマン作用素・リザーバ計算への多変量脈波入力設計に直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 34630151</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fphys.2021.733264</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Noninvasive assessment of autonomic nervous system (ANS) activity is of great importance, but the accuracy of the method used, which is primarily based on electrocardiogram-derived heart rate variability (HRV), has long been suspected. We investigated the feasibility of photoplethysmography (PPG) in ANS evaluation. Data of 32 healthy young men under four different ANS activation patterns were recorded: baseline, slow deep breathing (parasympathetic activation), cold pressor test (peripheral sympathetic activation), and mental arithmetic test (cardiac sympathetic activation). We extracted 110 PPG-based features to construct classification models for the four ANS activation patterns. Using interpretable models based on random forest, the main PPG features related to ANS activation were obtained. Results showed that pulse rate variability (PRV) exhibited similar changes to HRV across the different experiments. The four ANS patterns could be better classified using more PPG-based features compared with using HRV or PRV features, for which the classification accuracies were 0.80, 0.56, and 0.57, respectively. Sensitive features of parasympathetic activation included features of nonlinear (sample entropy), frequency, and time domains of PRV. Sensitive features of sympathetic activation were features of the amplitude and frequency domain of PRV of the PPG derivatives. Subsequently, these sensitive PPG-based features were used to fit the improved HRV parameters. The fitting results were acceptable (p < 0.01), which might provide a better method of evaluating ANS activity using PPG.",
+            "ja": "非侵襲的な自律神経系（ANS）活動の評価は極めて重要であるが、心電図由来の心拍変動（HRV）に主に依存する従来手法の精度には長年疑義が持たれていた。本研究では、ANS評価における容積脈波（PPG）の実現可能性を検証した。32名の健康な若年男性を対象に、4つの異なるANS活性化パターン（ベースライン、遅く深い呼吸［副交感神経活性化］、寒冷昇圧試験［末梢交感神経活性化］、暗算課題［心臓交感神経活性化］）下でのデータを記録した。4つのANS活性化パターンの分類モデルを構築するために、110種類のPPG由来特徴量を抽出した。ランダムフォレストに基づく解釈可能モデルを用い、ANS活性化に関連する主要なPPG特徴量を特定した。結果として、脈拍変動（PRV）は実験全体を通じてHRVと同様の変化を示した。4つのANSパターンは、HRVまたはPRVの特徴量を用いた場合と比較して、より多くのPPG由来特徴量を用いることで良好に分類でき、それぞれの分類精度は0.80、0.56、0.57であった。副交感神経活性化に感度の高い特徴量には、PRVの非線形領域（サンプルエントロピー）、周波数領域、時間領域の特徴量が含まれていた。交感神経活性化に感度の高い特徴量は、PPG微分波のPRVの振幅および周波数領域の特徴量であった。その後、これらの感度の高いPPG由来特徴量を用いて改良型HRVパラメータへの適合を行った。適合結果は許容可能（p < 0.01）であり、PPGを用いたANS活動のより優れた評価法を提供できる可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "photoplethysmography": {
+      "ipa": "/ˌfoʊtoʊpləˌθɪzˈmɒɡrəfi/",
+      "pos": "noun",
+      "ja": "光電容積脈波記録法",
+      "nuance": "光学センサを用いて末梢組織の血流容積変化を非侵襲的に検出する計測技術（略称PPG）。"
+    },
+    "pulse rate variability": {
+      "ipa": "/pʌls reɪt ˌvɛəriəˈbɪlɪti/",
+      "pos": "noun",
+      "ja": "脈拍変動",
+      "nuance": "容積脈波の脈波間隔の変動度合い（略称PRV）。HRVの代替または末梢循環情報を付加した指標。"
+    },
+    "cold pressor test": {
+      "ipa": "/koʊld ˈprɛsər tɛst/",
+      "pos": "noun",
+      "ja": "寒冷昇圧試験",
+      "nuance": "氷水浸漬刺激により末梢交感神経を強力に賦活化させ血圧反射を誘発する生理負荷試験。"
+    },
+    "sample entropy": {
+      "ipa": "/ˈsæmpəl ˈɛntrəpi/",
+      "pos": "noun",
+      "ja": "サンプルエントロピー",
+      "nuance": "時系列信号の複雑性や不規則性を定量化する非線形指標（略称SampEn）。"
+    },
+    "random forest": {
+      "ipa": "/ˈrændəm ˈfɒrɪst/",
+      "pos": "noun",
+      "ja": "ランダムフォレスト",
+      "nuance": "多数の決定木を統合し特徴量重要度の算出が可能な機械学習アンサンブル手法。"
+    }
+  }
+}

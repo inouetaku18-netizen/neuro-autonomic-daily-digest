@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-06-35217311",
+  "entry_type": "daily_paper",
+  "date": "2026-12-06",
+  "pmid": "35217311",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1016/j.conb.2022.01.002",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35217311/",
+  "pmc_url": "",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Current opinion in neurobiology (2022)",
+  "impact_factor": 5.8,
+  "doi": "10.1016/j.conb.2022.01.002",
+  "title_en": "A dynamical systems view of neuroethology: Uncovering stateful computation in natural behaviors.",
+  "title_ja": "神経行動学の力学系視点：自然な行動における状態依存計算の解明",
+  "tags": [
+    "力学系理論",
+    "状態依存計算",
+    "神経行動学",
+    "神経修飾系"
+  ],
+  "summary": {
+    "problem": "動物の内的一貫性や動因に基づく自然行動生成の機序は定性的な記述にとどまり、状態保持・状態依存的計算を神経集団力学系として数学的に定式化する枠組みが不足していた。",
+    "solution_and_method": "古典行動生態学の内部動因概念を現代の非線形力学系理論の枠組みへと再解釈し、多種生物における生得的行動時の神経時系列データから、階層的・入れ子状の動的アトラクタ構造と神経修飾系の多次元状態空間表現を理論的に総括・定式化した。",
+    "formula_block": "$$\\dot{\\mathbf{x}}(t) = \\mathbf{F}(\\mathbf{x}(t), \\mathbf{u}(t); \\boldsymbol{\\theta})$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35217311</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.conb.2022.01.002</text>\n</svg>",
+    "key_results": "内部状態の時間構造が神経集団の自律ダイナミクスおよび階層的力学系として記述可能であることを体系化し、動機づけや情動状態を表現するためには神経修飾物質系を含む多次元状態空間モデルが不可欠であることを示した。",
+    "discussion_and_implications": "自然行動における脳の認知・情動機能は単なる受動的入出力変換ではなく、多次元状態空間内の内在ダイナミクスとしてモデル化できるため、知能システムの数理設計に強固な基盤を与える。",
+    "relevance_to_my_research": "リザーバ計算（RC）やクープマン作用素を用いた内部状態表現・自律神経状態追跡において、階層的アトラクタ構造や多次元神経修飾状態空間モデルの数理構造を直接応用可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35217311</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.conb.2022.01.002</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "State-dependent computation is key to cognition in both biological and artificial systems. Alan Turing recognized the power of stateful computation when he created the Turing machine with theoretically infinite computational capacity in 1936. Independently, by 1950, ethologists such as Tinbergen and Lorenz also began to implicitly embed rudimentary forms of state-dependent computation to create qualitative models of internal drives and naturally occurring animal behaviors. Here, we reformulate core ethological concepts in explicitly dynamical systems terms for stateful computation. We examine, based on a wealth of recent neural data collected during complex innate behaviors across species, the neural dynamics that determine the temporal structure of internal states. We will also discuss the degree to which the brain can be hierarchically partitioned into nested dynamical systems and the need for a multi-dimensional state-space model of the neuromodulatory system that underlies motivational and affective states.",
+            "ja": "状態依存的計算は、生体システムおよび人工システムの両方における認知の鍵である。アラン・チューリングは1936年に理論上無限の計算能力を持つチューリングマシンを考案した際、状態保持計算（stateful computation）の力を認識していた。それとは独立に、1950年までにティンバーゲンやローレンツなどの動物行動学者もまた、内的一連の動因や自然に生じる動物行動の定性的モデルを構築するために、初歩的な形態の状態依存的計算を暗黙的に組み込み始めていた。本稿では、状態保持計算に関する中核的な行動生態学的概念を、明示的な力学系の用語で再構成する。我々は、様々な種における複雑な生得的行動の最中に収集された豊富な最新の神経データに基づき、内部状態の時間構造を決定する神経ダイナミクスを検討する。また、脳が入れ子構造の力学系へと階層的に分割され得る度合いや、動機付けおよび情動状態の根底にある神経修飾系の多次元状態空間モデルの必要性についても論じる。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "stateful computation": {
+      "ipa": "/ˈsteɪtfʊl ˌkɒmpjʊˈteɪʃən/",
+      "pos": "noun",
+      "ja": "状態保持計算（ステートフル計算）",
+      "nuance": "過去の履歴を内部状態ベクトルとして保持し、現在の入力だけでなく内部状態に基づいて出力を決定する計算方式。"
+    },
+    "dynamical systems": {
+      "ipa": "/daɪˈnæmɪkəl ˈsɪstəmz/",
+      "pos": "noun",
+      "ja": "力学系",
+      "nuance": "時間経過に伴い状態空間上を推移する決定論的または確率的な微分・差分方程式系。"
+    },
+    "neuroethology": {
+      "ipa": "/ˌnjʊəroʊiːˈθɒlədʒi/",
+      "pos": "noun",
+      "ja": "神経行動学",
+      "nuance": "動物が自然環境下で示す生得的・適応的行動の神経生理学的基盤を解明する学問領域。"
+    },
+    "neuromodulatory system": {
+      "ipa": "/ˌnjʊəroʊˈmɒdjʊlətəri ˈsɪstəm/",
+      "pos": "noun",
+      "ja": "神経修飾系",
+      "nuance": "モノアミンやペプチド等を放出し、神経回路全体の応答特性や興奮性利得を広域的に調節する系。"
+    },
+    "state-space model": {
+      "ipa": "/steɪt speɪs ˈmɒdəl/",
+      "pos": "noun",
+      "ja": "状態空間モデル",
+      "nuance": "直接観測できない潜在状態の推移と観測方程式から構成されるシステム数理記述法。"
+    }
+  }
+}

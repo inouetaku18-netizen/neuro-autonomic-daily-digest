@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-06-32982707",
+  "entry_type": "daily_paper",
+  "date": "2026-12-06",
+  "pmid": "32982707",
+  "pmcid": "PMC7492608",
+  "doi_url": "https://doi.org/10.3389/fnhum.2020.00354",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32982707/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7492608/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Frontiers in human neuroscience (2020)",
+  "impact_factor": 3.4,
+  "doi": "10.3389/fnhum.2020.00354",
+  "title_en": "Brain Activity Reveals Multiple Motor-Learning Mechanisms in a Real-World Task.",
+  "title_ja": "脳活動から明らかになる実世界課題における複数の運動学習メカニズム",
+  "tags": [
+    "運動後ベータリバウンド",
+    "運動学習",
+    "EEG",
+    "実世界課題"
+  ],
+  "summary": {
+    "problem": "従来の運動学習に関する神経ベータ振動研究は、特定の単一学習機序を誘導する制御された実験室課題に限られており、複雑な実世界課題で複数の学習機序がどのように関与するか不明であった。",
+    "solution_and_method": "移動型EEG装置を用いて被験者がビリヤード課題を行う際の脳波を記録し、試行に伴う運動後ベータリバウンド（PMBR: 13-30 Hz）振幅の経時的変化（増大または減衰）および行動データの群間比較を実施した。",
+    "formula_block": "$$\\mathrm{PMBR}(t) = \\int_{13\\,\\mathrm{Hz}}^{30\\,\\mathrm{Hz}} P(f, t)\\,df - P_{\\mathrm{baseline}}$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 32982707</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fnhum.2020.00354</text>\n</svg>",
+    "key_results": "同一のビリヤード課題遂行中において、被験者間でPMBR振幅が試行とともに増加する群と減少する群という相反する神経ダイナミクスが確認され、これらの神経ダイナミクスで分類された被験者群間に行動指標の差異が認められた。",
+    "discussion_and_implications": "複雑な実環境下では、同一課題であっても被験者ごとに誤差依存型や報酬依存型など異なる学習機序が優位に働いている可能性が示唆される。",
+    "relevance_to_my_research": "点過程モデルやリザーバ計算（RC）を用いた適応制御系において、個体間または試行ごとに切り替わる内部学習戦略（ベータ振動の増減）を潜在状態として同定・モデル化する設計指針となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 32982707</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fnhum.2020.00354</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Many recent studies found signatures of motor learning in neural beta oscillations (13-30 Hz), and specifically in the post-movement beta rebound (PMBR). All these studies were in controlled laboratory-tasks in which the task designed to induce the studied learning mechanism. Interestingly, these studies reported opposing dynamics of the PMBR magnitude over learning for the error-based and reward-based tasks (increase vs. decrease, respectively). Here, we explored the PMBR dynamics during real-world motor-skill-learning in a billiards task using mobile-brain-imaging. Our EEG recordings highlight the opposing dynamics of PMBR magnitudes (increase vs. decrease) between different subjects performing the same task. The groups of subjects, defined by their neural dynamics, also showed behavioral differences expected for different learning mechanisms. Our results suggest that when faced with the complexity of the real-world different subjects might use different learning mechanisms for the same complex task. We speculate that all subjects combine multi-modal mechanisms of learning, but different subjects have different predominant learning mechanisms.",
+            "ja": "近年の多くの研究において、神経ベータ振動（13-30 Hz）、特に運動後ベータリバウンド（PMBR）に運動学習の兆候が見出されている。これらすべての研究は、調査対象の学習メカニズムを誘発するように課題が設計された、制御された実験室課題において行われていた。興味深いことに、これらの研究は、誤差ベースの課題と報酬ベースの課題において、学習に伴うPMBR振幅の相反するダイナミクス（それぞれ増加対減少）を報告している。本研究では、移動型脳機能計測（モバイル脳機能イメージング）を用いて、ビリヤード課題における実世界での運動技能学習中のPMBRダイナミクスを探索した。我々の脳波（EEG）記録は、同一の課題を実行している異なる被験者間において、PMBR振幅の相反するダイナミクス（増加対減少）を浮き彫りにした。神経ダイナミクスによって定義された被験者群は、異なる学習メカニズムに期待される行動上の差異も示した。我々の結果は、実世界の複雑さに直面した際、異なる被験者は同一の複雑な課題に対して異なる学習メカニズムを用いる可能性を示唆している。我々は、すべての被験者がマルチモーダルな学習メカニズムを組み合わせているものの、被験者によって支配的な学習メカニズムが異なると推測している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "beta oscillations": {
+      "ipa": "/ˈbeɪtə ˌɒsɪˈleɪʃənz/",
+      "pos": "noun",
+      "ja": "ベータ帯域振動",
+      "nuance": "13-30 Hz帯の神経律動であり、運動野の抑制・脱抑制状態や運動計画・学習と密接に関連する。"
+    },
+    "post-movement beta rebound": {
+      "ipa": "/poʊst ˈmuːvmənt ˈbeɪtə rɪˈbaʊnd/",
+      "pos": "noun",
+      "ja": "運動後ベータリバウンド",
+      "nuance": "運動終了直後に大脳皮質運動野等で生じるベータ波パワーの一過性増大現象（略称PMBR）。"
+    },
+    "error-based": {
+      "ipa": "/ˈɛrər beɪst/",
+      "pos": "adj",
+      "ja": "誤差ベースの",
+      "nuance": "運動感覚フィードバック等の予測誤差量に基づいて運動指令を更新する学習機序を修飾する語。"
+    },
+    "reward-based": {
+      "ipa": "/rɪˈwɔːrd beɪst/",
+      "pos": "adj",
+      "ja": "報酬ベースの",
+      "nuance": "試行結果の成功・失敗などスカラー的な報酬評価をもとに探索と更新を行う学習機序を指す。"
+    },
+    "mobile-brain-imaging": {
+      "ipa": "/ˈmoʊbaɪl breɪn ˈɪmɪdʒɪŋ/",
+      "pos": "noun",
+      "ja": "移動型脳機能計測",
+      "nuance": "拘束を排し日常活動や実動作を行いながら脳活動を同時記録する神経計測手法。"
+    }
+  }
+}

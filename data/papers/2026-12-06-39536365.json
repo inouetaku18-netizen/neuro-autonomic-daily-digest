@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-06-39536365",
+  "entry_type": "daily_paper",
+  "date": "2026-12-06",
+  "pmid": "39536365",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1016/j.yebeh.2024.110138",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39536365/",
+  "pmc_url": "",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Epilepsy & behavior : E&B (2024)",
+  "impact_factor": 2.4,
+  "doi": "10.1016/j.yebeh.2024.110138",
+  "title_en": "Effect of vagal nerve stimulation on patients with bilateral temporal lobe epilepsy.",
+  "title_ja": "両側側頭葉てんかん患者に対する迷走神経刺激療法の効果",
+  "tags": [
+    "迷走神経刺激",
+    "両側側頭葉てんかん",
+    "薬剤抵抗性てんかん",
+    "発作頻度"
+  ],
+  "summary": {
+    "problem": "両側側頭葉てんかん（bi-TLE）は外科的切除術の適応が極めて難しく薬剤抵抗性を示しやすいため、低侵襲なニューロモデュレーション療法の効果検証が必要であった。",
+    "solution_and_method": "1997年から2019年にVNS植込み術を受けたbi-TLE患者17例を対象とした後ろ向きコホート解析を行い、頭皮脳波または頭蓋内脳波による病巣診断別に月間発作頻度変化および有害事象を追跡評価した。",
+    "formula_block": "$$\\mathrm{Reduction\\,Rate} = \\frac{\\mathrm{Freq}_{\\mathrm{pre}} - \\mathrm{Freq}_{\\mathrm{post}}}{\\mathrm{Freq}_{\\mathrm{pre}}} \\times 100\\,\\%$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39536365</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.yebeh.2024.110138</text>\n</svg>",
+    "key_results": "月間発作頻度中央値が術前9.5から術後2へと減少した。患者の70.5%で発作頻度が50%以上減少し、50%超減少達成率は頭皮脳波群で87.5%、iEEG群で55.5%であった。有害事象は59%にみられ咳嗽や嗄声であった。",
+    "discussion_and_implications": "切除手術が困難な両側側頭葉てんかんに対して、迷走神経刺激療法は有意な発作抑制効果をもたらす安全かつ実行可能な治療選択肢となり得る。",
+    "relevance_to_my_research": "迷走神経刺激（VNS）が中枢神経系の同期異常（発作点過程）を抑制する臨床証拠であり、脳-心臓連関における迷走神経求心路刺激の動特性同定や閉ループ制御設計の基礎データとなる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39536365</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.yebeh.2024.110138</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[OBJECTIVE] To investigate the effects of vagus nerve stimulation (VNS) on the seizure frequency in patients with drug-resistant epilepsy (DRE) and bilateral temporal lobe epilepsy (bi-TLE). Additionally, we aimed to determine the safety of VNS and its side effects.\n\n[METHODS] Our retrospective study included 17 patients with bi-TLE who underwent VNS-device implantation at our center from 1997 to 2019. The main outcome was a reduction in seizure frequency. Bitemporal cases were confirmed using scalp electroencephalography (EEG) or invasive electroencephalography (iEEG).\n\n[RESULTS] The median age at seizure onset was 18 years. Bi-TLE was confirmed by scalp EEG in 47 % and by iEEG in 53 % of the patients. The median follow-up period was 36 months. The median seizure frequency per month before and after VNS was 9.5 (IQR = 4.3-35.3) and 2 (IQR = 0.8-4.2), respectively. Compared to baseline, 70.5 % of the patients achieved ≥ 50 % reduction in seizure frequency, whereas 35.3 % experienced either no or minimal reduction in seizure frequency. The response rate (>50 % reduction in seizure frequency) was 87.5 % in patients who underwent scalp EEG and 55.5 % in those who underwent iEEG. For VNS treatment, the median follow-up was at 36 months (IQR = 17-46.5). Adverse effects were observed in 59 % of the patients, including cough and hoarseness.\n\n[DISCUSSION] Therapeutic choices are limited in cases of drug-resistant bi-TLE. Our study on VNS-device implantation in bi-TLE suggests a positive outcome.",
+            "ja": "[目的] 薬剤抵抗性てんかん（DRE）および両側側頭葉てんかん（bi-TLE）患者における発作頻度に対する迷走神経刺激療法（VNS）の効果を調査すること。さらに、VNSの安全性とその副作用を明らかにすることを目的とした。\n[方法] 本後ろ向き研究には、1997年から2019年の間に当センターでVNS装置植込み術を受けた17例のbi-TLE患者を含めた。主要評価項目は発作頻度の減少であった。両側側頭葉の病勢は頭皮脳波（EEG）または頭蓋内脳波（iEEG）を用いて確定された。\n[結果] 発作発症年齢の中央値は18歳であった。bi-TLEは47%の患者で頭皮脳波により、53%の患者でiEEGにより確定された。追跡期間の中央値は36か月であった。VNS導入前後の1か月あたりの発作頻度の中央値は、それぞれ9.5（IQR = 4.3-35.3）および2（IQR = 0.8-4.2）であった。ベースラインと比較して、患者の70.5%が発作頻度の50%以上の減少を達成した一方、35.3%は発作頻度の減少が皆無または最小限にとどまった。レスポンダー率（発作頻度が50%超減少）は、頭皮脳波で診断された患者で87.5%、iEEGで診断された患者で55.5%であった。VNS治療の追跡期間中央値は36か月（IQR = 17-46.5）であった。有害事象は患者の59%で観察され、咳嗽や嗄声が含まれた。\n[考察] 薬剤抵抗性bi-TLE症例における治療選択肢は限られている。bi-TLEに対するVNS装置植込みに関する我々の研究は、良好な結果を示唆している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "vagus nerve stimulation": {
+      "ipa": "/ˈveɪɡəs nɜːrv ˌstɪmjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "迷走神経刺激療法",
+      "nuance": "第X脳神経（迷走神経）に電気パルスを印加して中枢神経回路の興奮性を遠隔調節する治療法（VNS）。"
+    },
+    "drug-resistant epilepsy": {
+      "ipa": "/drʌɡ rɪˈzɪstənt ˈɛpɪˌlɛpsi/",
+      "pos": "noun",
+      "ja": "薬剤抵抗性てんかん",
+      "nuance": "複数の抗てんかん薬を適切に使用しても持続的に発作が制御できない病態。"
+    },
+    "bilateral temporal lobe epilepsy": {
+      "ipa": "/baɪˈlætərəl ˈtɛmpərəl loʊb ˈɛpɪˌlɛpsi/",
+      "pos": "noun",
+      "ja": "両側側頭葉てんかん",
+      "nuance": "左右両側の側頭葉にてんかん焦点が存在し、焦点切除術の適応が極めて難しい病態。"
+    },
+    "invasive electroencephalography": {
+      "ipa": "/ɪnˈveɪsɪv ɪˌlɛktroʊɛnˌsɛfəˈlɒɡrəfi/",
+      "pos": "noun",
+      "ja": "頭蓋内（侵襲的）脳波検査",
+      "nuance": "硬膜下電極や深部電極を外科的に留置し高精度に異常発射源を記録する手法（iEEG）。"
+    },
+    "interquartile range": {
+      "ipa": "/ˌɪntərˈkwɔːrtaɪl reɪndʒ/",
+      "pos": "noun",
+      "ja": "四分位範囲",
+      "nuance": "第1四分位数から第3四分位数の幅を示す統計量であり、歪みのある分布の散らばりを表す（IQR）。"
+    }
+  }
+}

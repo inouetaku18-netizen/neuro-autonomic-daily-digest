@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-06-39801712",
+  "entry_type": "daily_paper",
+  "date": "2026-12-06",
+  "pmid": "39801712",
+  "pmcid": "PMC11724426",
+  "doi_url": "https://doi.org/10.1093/braincomms/fcae457",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39801712/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11724426/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Brain communications (2025)",
+  "impact_factor": 3.7,
+  "doi": "10.1093/braincomms/fcae457",
+  "title_en": "Locus coeruleus signal intensity and emotion regulation in agitation in Alzheimer's disease.",
+  "title_ja": "アルツハイマー病のアジテーションにおける青斑核信号強度と情動調節",
+  "tags": [
+    "青斑核",
+    "アジテーション",
+    "アルツハイマー病",
+    "ノルアドレナリン"
+  ],
+  "summary": {
+    "problem": "アルツハイマー病初期における青斑核タウ蓄積とアジテーション症状発現の関連が示唆されているが、青斑核-ノルアドレナリン系の代償的過剰活動と情動調節ネットワーク破綻がアジテーション傾向に及ぼす影響は未解明であった。",
+    "solution_and_method": "DELCODEコホート（MCIおよび軽度AD患者309名）を対象に、情動実行調節ネットワークの潜在因子とアジテーションの横断解析を実施。さらにサブグループ37名で高解像度青斑核MRIコントラスト比およびrs-fMRIによる内側前頭前皮質-扁桃体間機能的結合性解析を行った。",
+    "formula_block": "$$\\mathrm{CR}_{\\mathrm{LC}} = \\frac{S_{\\mathrm{LC}} - S_{\\mathrm{ref}}}{S_{\\mathrm{ref}}}$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39801712</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1093/braincomms/fcae457</text>\n</svg>",
+    "key_results": "アジテーション有病率は感情調節ネットワーク機能潜在因子と正の相関を示した。青斑核MRIコントラスト比（吻側1/3部、N=13）はアジテーション重症度と正の相関を示し、機能的感情調節因子スコアとは負の相関を示した。青斑核コントラスト比は内側前頭前野-左扁桃体間の安静時機能結合性と関連していた。",
+    "discussion_and_implications": "青斑核の構造的完全性の変化と前頭-扁桃体情動回路の代償的変調がAD患者のアジテーション発現に寄与しており、発現脆弱性と重症度で神経機序の解離が存在することが示唆された。",
+    "relevance_to_my_research": "青斑核・ノルアドレナリン系は中枢自律神経制御網（CAN）の中核であり、論文末尾で提起されている「自律神経指標（HRV等）と非線形モデリング」の導入は、脳-心臓連関アプローチの直接的な標的となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39801712</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1093/braincomms/fcae457</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Hyperphosphorylated tau accumulation is seen in the noradrenergic locus coeruleus from the earliest stages of Alzheimer's disease onwards and has been associated with symptoms of agitation. It is hypothesized that compensatory locus coeruleus-noradrenaline system overactivity and impaired emotion regulation could underlie agitation propensity, but to our knowledge this has not previously been investigated. A better understanding of the neurobiological underpinnings of agitation would help the development of targeted prevention and treatment strategies. Using a sample of individuals with amnestic mild cognitive impairment and probable mild Alzheimer's disease dementia from the German Center for Neurodegenerative Diseases (DZNE)-Longitudinal Cognitive Impairment and Dementia (DELCODE) study cohort (N = 309, aged 67-96 years, 51% female), we assessed cross-sectional relationships between a latent factor representing the functional integrity of an affect-related executive regulation network and agitation point prevalence and severity scores. In a subsample of individuals with locus coeruleus MRI imaging data (N = 37, aged 68-93 years, 49% female), we also investigated preliminary associations between locus coeruleus MRI contrast ratios (a measure of structural integrity, whole or divided into rostral, middle, and caudal thirds) and individual affect-related regulation network factor scores and agitation measures. Regression models controlled for effects of age and clinical disease severity and, for models including resting-state functional MRI connectivity variables, grey matter volume and education years. Agitation point prevalence showed a positive relationship with a latent factor representing the functional integrity (and a negative relationship with a corresponding structural measure) of the affect-related executive regulation network. Locus coeruleus MRI contrast ratios were positively associated with agitation severity (but only for the rostral third, in N = 13) and negatively associated with the functional affect-related executive regulation latent factor scores. Resting-state functional connectivity between a medial prefrontal cortex region and the left amygdala was related to locus coeruleus MRI contrast ratios. These findings implicate the involvement of locus coeruleus integrity and emotion dysregulation in agitation in Alzheimer's disease and support the presence of potential compensatory processes. At the neural level, there may be a dissociation between mechanisms underlying agitation risk per se and symptom severity. Further studies are needed to replicate and extend these findings, incorporating longitudinal designs, measures of autonomic function and non-linear modelling approaches to explore potential causal and context-dependent relationships across Alzheimer's disease stages.",
+            "ja": "過剰リン酸化タウの蓄積は、アルツハイマー病の最初期段階以降からノルアドレナリン作動性青斑核に認められ、アジテーション（焦燥感・興奮）症状と関連づけられてきた。青斑核-ノルアドレナリン系の代償性過剰活動と情動調節障害がアジテーション傾向の基盤にあると仮説が立てられているが、我々の知る限り、これはこれまで調査されていなかった。アジテーションの神経生物学的基盤をより深く理解することは、標的を絞った予防および治療戦略の開発に役立つと考えられる。ドイツ神経変性疾患センター（DZNE）-認知機能障害および認知症縦断（DELCODE）研究コホートの健忘型軽度認知障害および疑い例の軽度アルツハイマー病認知症のサンプル（N = 309、67-96歳、女性51%）を用い、感情関連実行調節ネットワークの機能的一貫性を表す潜在因子と、アジテーションの時点有病率および重症度スコアとの横断的関係を評価した。青斑核MRI画像データが存在する被験者のサブサンプル（N = 37、68-93歳、女性49%）において、青斑核MRIコントラスト比（構造的完全性の尺度であり、全体または吻側・中間・尾側の3等分）と個々の感情関連調節ネットワーク因子スコアおよびアジテーション指標との間の予備的関連も調査した。回帰モデルでは年齢と臨床的重症度の影響を統制し、安静時機能的MRI結合性変数を含むモデルでは灰白質体積と教育年数を統制した。アジテーション時点有病率は、感情関連実行調節ネットワークの機能的一貫性を表す潜在因子と正の相関を示した（対応する構造指標とは負の相関）。青斑核MRIコントラスト比は、アジテーション重症度と正の関連を示し（ただしN = 13の吻側3分の1のみ）、機能的感情関連実行調節潜在因子スコアとは負の関連を示した。内側前頭前皮質領域と左扁桃体間の安静時機能的結合性は、青斑核MRIコントラスト比と関連していた。これらの知見は、アルツハイマー病のアジテーションにおける青斑核の完全性と情動調節不全の関与を示唆し、潜在的な代償プロセスの存在を支持する。神経レベルでは、アジテーションリスクそのものの根底にあるメカニズムと症状の重症度との間に解離が存在する可能性がある。アルツハイマー病の病期全体にわたる潜在的な因果関係や文脈依存的関係を探索するために、縦断的デザイン、自律神経機能の測定、非線形モデリングアプローチを組み込んで、これらの知見を再現・拡張するさらなる研究が必要である。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "locus coeruleus": {
+      "ipa": "/ˈloʊkəs sɪˈruːliəs/",
+      "pos": "noun",
+      "ja": "青斑核",
+      "nuance": "脳幹橋背側に位置し、全脳にノルアドレナリンを投射して覚醒・注意・自律神経機能を調節する神経核。"
+    },
+    "agitation": {
+      "ipa": "/ˌædʒɪˈteɪʃən/",
+      "pos": "noun",
+      "ja": "焦燥感／興奮／アジテーション",
+      "nuance": "認知症や神経変性疾患に伴い出現する情動不安、不適切な運動・発話の亢進状態。"
+    },
+    "resting-state functional connectivity": {
+      "ipa": "/ˈrɛstɪŋ steɪt ˈfʌŋkʃənl ˌkɒnɛkˈtɪvɪti/",
+      "pos": "noun",
+      "ja": "安静時機能的結合性",
+      "nuance": "課題非負荷時の自発的なBOLD信号ゆらぎの相関関係から解剖学的遠隔領域間の協調活動を評価する手法。"
+    },
+    "contrast ratio": {
+      "ipa": "/ˈkɒntræst ˈreɪʃioʊ/",
+      "pos": "noun",
+      "ja": "コントラスト比",
+      "nuance": "MRI特殊シーケンスにおいて周辺参照領域（橋被蓋など）に対する青斑核信号強度の比率。"
+    },
+    "non-linear modelling": {
+      "ipa": "/nɒn ˈlɪniər ˈmɒdəlɪŋ/",
+      "pos": "noun",
+      "ja": "非線形モデリング",
+      "nuance": "変数間の飽和・閾値・分岐・ヒステリシスなど非線形なダイナミクスを同定・数式化する手法。"
+    }
+  }
+}
