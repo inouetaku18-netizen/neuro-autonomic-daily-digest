@@ -1,0 +1,87 @@
+{
+  "id": "paper-2026-12-07-40733978",
+  "entry_type": "daily_paper",
+  "date": "2026-12-07",
+  "pmid": "40733978",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1364/OE.566266",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40733978/",
+  "pmc_url": "",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Optics express (2025)",
+  "impact_factor": 3.2,
+  "doi": "10.1364/OE.566266",
+  "title_en": "Prediction and symbolification of optical chaos based on Kolmogorov-Arnold network.",
+  "title_ja": "コルモゴロフ・アーノルド・ネットワークに基づく光カオスの予測と記号化",
+  "tags": [
+    "Optical Chaos",
+    "Kolmogorov-Arnold Network",
+    "Reservoir Computing",
+    "Symbolic Regression"
+  ],
+  "summary": {
+    "problem": "半導体レーザーにおける光カオスの高精度な時系列予測と、従来のリザーバコンピューティング（RC）等ブラックボックス型モデルにおける解釈可能性（数式表現の獲得）および計算負荷の課題。",
+    "solution_and_method": "コルモゴロフ・アーノルド表現定理に基づくニューラルネットワーク（KAN）を導入。エッジ上の学習可能活性化関数によりカオス動態を学習させ、活性化関数のスパース化およびプルーニングを実行して陽な記号表現（数式）を抽出するパイプラインを構築・検証した。",
+    "formula_block": "$$f(x) = \\sum_{q=1}^{2n+1} \\Phi_q \\left( \\sum_{p=1}^n \\phi_{q,p}(x_p) \\right), \\quad \\mathrm{NMSE} = \\frac{\\sum_{t=1}^T (y_t - \\hat{y}_t)^2}{\\sum_{t=1}^T (y_t - \\bar{y})^2}$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40733978</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1364/OE.566266</text>\n</svg>",
+    "key_results": "提案されたKANモデルおよびプルーニング後に抽出された記号表現の両者においてNMSE < 0.0022の極めて高い予測精度を達成。レーザーパラメータ変動試験下でも全条件でNMSE < 0.01を維持し頑健な汎化能力を示した。",
+    "discussion_and_implications": "KANを用いることで、RCモデルを凌駕する低訓練コストでカオス動態を学習でき、さらに物理モデルや非線形ダイナミクスの微分方程式抽出・記号化（シンボリフィケーション）による解釈性の高い予測器が実現された。",
+    "relevance_to_my_research": "リザーバコンピューティング（RC）とKoopman作用素解析による神経・自律神経系ダイナミクスのモデリングにおいて、KANによるスパース記号化を統合することで、生体制御則の陽な解析的数式同定への応用が期待される。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40733978</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1364/OE.566266</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "In this paper, we investigate the issue of optical chaos prediction in semiconductor lasers (SLs). We propose a neural network based on the Kolmogorov-Arnold representation theorem (KAN) for optical chaos forecasting. Compared with traditional reservoir computing (RC) models, the proposed network can learn the chaotic dynamics through learnable activation functions. The activation functions can be further sparsified and pruned, which greatly reduces the training overhead. Most importantly, the KAN after pruning can obtain symbolic expressions for the prediction of optical chaos, which significantly enhances the model's interpretability. Simulation results demonstrate that both the proposed KAN and the symbolified expression can predict optical chaos effectively, achieving a normalized mean square error (NMSE) less than 0.0022. Additionally, by varying the laser parameters, we validate the model's generalization capabilities under various conditions, with all NMSE values remaining below 0.01.",
+            "ja": "本論文では、半導体レーザー（SL）における光カオス予測の課題を調査する。我々は、光カオス予測のためにコルモゴロフ・アーノルド表現定理に基づくニューラルネットワーク（KAN）を提案する。従来のリザーバコンピューティング（RC）モデルと比較して、提案されたネットワークは学習可能な活性化関数を通じてカオスダイナミクスを学習できる。活性化関数はさらにスパース化およびプルーニング（枝刈り）が可能であり、これにより訓練オーバーヘッドが大幅に削減される。最も重要な点として、プルーニング後のKANは光カオスの予測に対する記号表現（数式表現）を取得することができ、これによりモデルの解釈可能性が大幅に向上する。シミュレーション結果は、提案されたKANと記号化された表現の双方が光カオスを効果的に予測可能であることを示しており、正規化平均二乗誤差（NMSE）は0.0022未満を達成した。さらに、レーザーパラメータを変化させることにより、様々な条件下でのモデルの汎化能力を検証し、すべてのNMSE値が0.01未満にとどまった。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "kolmogorov-arnold representation theorem": {
+      "ipa": "/kɒlməˈɡɒrɒf ˈɑːrnəld ˌrɛprɪzɛnˈteɪʃən ˈθɪərəm/",
+      "pos": "noun",
+      "ja": "コルモゴロフ・アーノルド表現定理",
+      "nuance": "多変数連続関数が1変数関数の有限回の加算および合成で表現可能であることを示す数学定理。"
+    },
+    "optical chaos": {
+      "ipa": "/ˈɒptɪkəl ˈkeɪɒs/",
+      "pos": "noun",
+      "ja": "光カオス",
+      "nuance": "半導体レーザー等において遅延帰還や光注入により生じる極めて広帯域・決定論的カオス現象。"
+    },
+    "reservoir computing": {
+      "ipa": "/ˈrɛzəvwɑːr kəmˈpjuːtɪŋ/",
+      "pos": "noun",
+      "ja": "リザーバコンピューティング（RC）",
+      "nuance": "固定された再帰的結合ダイナミクスを利用し出力重みのみを線形学習する時系列機械学習手法。"
+    },
+    "pruning": {
+      "ipa": "/ˈpruːnɪŋ/",
+      "pos": "noun",
+      "ja": "プルーニング、枝刈り",
+      "nuance": "モデルの不要な結合や活性化関数成分を除去して疎性化・効率化を図る最適化操作。"
+    },
+    "symbolification": {
+      "ipa": "/ˌsɪmbəlɪfɪˈkeɪʃən/",
+      "pos": "noun",
+      "ja": "記号化、数式表現化",
+      "nuance": "ニューラルネットワークなどの数値的重みから解析的な陽の数式（記号式）へと変換・抽出するプロセス。"
+    },
+    "interpretability": {
+      "ipa": "/ɪnˌtɜːprɪtəˈbɪlɪti/",
+      "pos": "noun",
+      "ja": "解釈可能性",
+      "nuance": "モデルの推論根拠や内部ダイナミクスを人間が数式や因果関係として理解・説明できる性質。"
+    }
+  }
+}

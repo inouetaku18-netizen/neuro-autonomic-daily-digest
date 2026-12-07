@@ -1,0 +1,87 @@
+{
+  "id": "paper-2026-12-07-38406203",
+  "entry_type": "daily_paper",
+  "date": "2026-12-07",
+  "pmid": "38406203",
+  "pmcid": "PMC10881913",
+  "doi_url": "https://doi.org/10.1007/s11571-023-09929-z",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38406203/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881913/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Cognitive neurodynamics (2024)",
+  "impact_factor": 3.1,
+  "doi": "10.1007/s11571-023-09929-z",
+  "title_en": "Exploring recurrence quantification analysis and fractal dimension algorithms for diagnosis of encephalopathy.",
+  "title_ja": "脳症診断のための再帰定量化解析およびフラクタル次元アルゴリズムの探索",
+  "tags": [
+    "Electroencephalography",
+    "Encephalopathy",
+    "Recurrence Quantification Analysis",
+    "Fractal Dimension"
+  ],
+  "summary": {
+    "problem": "脳症における脳波パターンは特定の病因に固有のものではなく、目視検査や従来の線形解析法では各種神経病理の微細な情報を捉えきれないため、動的・複雑・カオス的な信号特性を解析する強力な非線形アルゴリズムが求められていた。",
+    "solution_and_method": "脳症および健常者の脳波に対し、6種類のRQA特徴量（再帰率、決定性、層流性、対角線長、対角線エントロピー、トラッピング時間）と2種類のフラクタル次元（樋口およびKatz）を算出して比較。その後、主成分分析（PCA）で次元削減を行い、SVM、ランダムフォレスト、多層パーセプトロン（MLP）の3種類の分類器に適用した。",
+    "formula_block": "$$\\mathrm{RR} = \\frac{1}{N^2} \\sum_{i,j=1}^{N} R_{i,j}, \\quad \\mathrm{DET} = \\frac{\\sum_{l=l_{\\min}}^{N} l \\, P(l)}{\\sum_{i,j=1}^{N} R_{i,j}}$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38406203</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s11571-023-09929-z</text>\n</svg>",
+    "key_results": "脳症群では健常対照群と比較してフラクタル次元が低く複雑性の低下が認められた。対照的に、RQA特徴量は脳症群で高値を示し、脳波信号の再帰性の増大および周期的パターンの増加が示された。",
+    "discussion_and_implications": "RQAおよびフラクタル次元を用いた非線形動態解析と機械学習分類器を組み合わせることで、脳症による脳機能障害パターンを識別・診断可能な、実用的に実現性の高いパイプラインが確立された。",
+    "relevance_to_my_research": "脳心臓点過程および自律神経機能の非線形解析において、心拍変動（HRV）や神経スパイク列の複雑性低下・規則性増大の定量指標としてRQAやフラクタル次元を導入し、病態判別の特徴量抽出に直結できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38406203</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s11571-023-09929-z</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Electroencephalography (EEG) is a crucial non-invasive medical tool for diagnosing neurological disorder called encephalopathy. There is a requirement for powerful signal processing algorithms as EEG patterns in encephalopathies are not specific to a particular etiology. As visual examination and linear methods of EEG analysis are not sufficient to get the subtle information regarding various neuro pathologies, non-linear analysis methods can be employed for exploring the dynamic, complex and chaotic nature of EEG signals. This work aims identifying and differentiating the patterns specific to cerebral dysfunctions associated with Encephalopathy using Recurrence Quantification Analysis and Fractal Dimension algorithms. This study analysed six RQA features, namely, recurrence rate, determinism, laminarity, diagonal length, diagonal entropy and trapping time and comparing them with fractal dimensions, namely, Higuchi's and Katz's fractal dimension. Fractal dimensions were found to be lower for encephalopathy cases showing decreased complexity when compared to that of normal healthy subjects. On the other hand, RQA features were found to be higher for encephalopathy cases indicating higher recurrence and more periodic patterns in EEGs of encephalopathy compared to that of normal healthy controls. The feature reduction was then performed using Principal Component Analysis and fed to three promising classifiers: SVM, Random Forest and Multi-layer Perceptron. The resultant system provides a practically realizable pipeline for the diagnosis of encephalopathy.",
+            "ja": "脳波（EEG）は、脳症と呼ばれる神経疾患を診断するための極めて重要な非侵襲的医療ツールである。脳症における脳波パターンは特定の病因に特異的ではないため、強力な信号処理アルゴリズムが求められている。目視検査や脳波解析の線形手法は、多様な神経病理に関する微細な情報を捉えるには不十分であるため、脳波信号の動的、複雑かつカオス的な性質を探求する非線形解析手法が採用され得る。本研究は、再帰定量化解析（RQA）およびフラクタル次元アルゴリズムを用いて、脳症に伴う脳機能障害に特異的なパターンを同定・識別することを目的としている。本研究では、6つのRQA特徴量（再帰率、決定性、層流性、対角線長、対角線エントロピー、トラッピング時間）を解析し、これらをフラクタル次元（樋口のフラクタル次元およびKatzのフラクタル次元）と比較した。脳症の症例では、健常被験者と比較してフラクタル次元が低く、複雑性の低下が示された。一方で、脳症の症例ではRQA特徴量が高く、正常な健常対照群と比較して脳症の脳波において高い再帰性とより周期的なパターンが示された。その後、主成分分析を用いて特徴量削減が行われ、有望な3つの分類器（SVM、ランダムフォレスト、多層パーセプトロン）に入力された。得られたシステムは、脳症診断のための実用的に実現可能なパイプラインを提供する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "encephalopathy": {
+      "ipa": "/ɛnˌsɛfəˈlɒpəθi/",
+      "pos": "noun",
+      "ja": "脳症",
+      "nuance": "脳の機能や構造に広範な障害が生じる病態を指し、病因の特定が難しい神経疾患として言及される。"
+    },
+    "etiology": {
+      "ipa": "/ˌiːtiˈɒlədʒi/",
+      "pos": "noun",
+      "ja": "病因、原因",
+      "nuance": "医学・生物学研究で疾患の発生原因やメカニズムを論じる際に用いられる。"
+    },
+    "recurrence quantification analysis": {
+      "ipa": "/rɪˈkʌrəns ˌkwɒntɪfɪˈkeɪʃən əˈnæləsɪs/",
+      "pos": "noun",
+      "ja": "再帰定量化解析（RQA）",
+      "nuance": "非線形時系列データの再帰プロットから動的特性（決定性、周期性など）を定量評価する手法。"
+    },
+    "fractal dimension": {
+      "ipa": "/ˈfræktəl dɪˈmɛnʃən/",
+      "pos": "noun",
+      "ja": "フラクタル次元",
+      "nuance": "時系列や幾何構造の複雑さ・自己相似性の度合いを定量化する指標。"
+    },
+    "laminarity": {
+      "ipa": "/ˌlæmɪˈnærɪti/",
+      "pos": "noun",
+      "ja": "層流性",
+      "nuance": "RQAにおいて、システムが同一状態近傍に留まる時間（垂直線の割合）を表す指標。"
+    },
+    "trapping time": {
+      "ipa": "/ˈtræpɪŋ taɪm/",
+      "pos": "noun",
+      "ja": "トラッピング時間",
+      "nuance": "RQAにおいてシステムが局所的な状態に捉えられている平均時間を表す尺度。"
+    }
+  }
+}

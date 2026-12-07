@@ -1,0 +1,87 @@
+{
+  "id": "paper-2026-12-07-38047314",
+  "entry_type": "daily_paper",
+  "date": "2026-12-07",
+  "pmid": "38047314",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1152/ajpregu.00199.2023",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38047314/",
+  "pmc_url": "",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "American journal of physiology. Regulatory, integrative and comparative physiology (2024)",
+  "impact_factor": 3.1,
+  "doi": "10.1152/ajpregu.00199.2023",
+  "title_en": "Input-size dependence of the baroreflex neural arc transfer characteristics during Gaussian white noise inputs.",
+  "title_ja": "ガウス白色雑音入力時における圧受容器反射神経弓伝達特性の入力サイズ依存性",
+  "tags": [
+    "Baroreflex",
+    "Sympathetic Nerve Activity",
+    "Wiener Model",
+    "Gaussian White Noise"
+  ],
+  "summary": {
+    "problem": "ガウス白色雑音入力は高次非線形同定の理論的枠組みを提供するものの、頸動脈洞圧反射神経弓の実データ適用では、既知のシグモイド非線形性を十分に予測できていなかった。",
+    "solution_and_method": "神経弓系を線形動的（LD）部と非線形静的（NS）部のカスケード（Wiener型モデル）としてモデル化。麻酔ラット（n=7）に対し、平均120 mmHg、SD 10, 20, 30 mmHgのGWN入力を15分間負荷し、頸動脈洞圧からSNAへの線形伝達関数とSNA予測値-実測値間の非線形曲線をビン分割法により解析・評価した。",
+    "formula_block": "$$y(t) = f\\left( \\int_{0}^{\\infty} h(\\tau) u(t-\\tau) d\\tau \\right), \\quad f(x) = \\frac{P_1}{1 + \\exp\\left( \\frac{x - x_{1/2}}{k} \\right)} + P_2$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38047314</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1152/ajpregu.00199.2023</text>\n</svg>",
+    "key_results": "LD-NSモデルによる中間点圧力はSD 30 mmHgで104.1 ± 4.4 mmHgであり、従来のステップ入力での推定値（135.8 ± 3.9 mmHg, P < 0.001）より有意に低値であった。また、テストデータにおいてLD-NSモデルは線形モデルおよび2次ウリソンモデルより高いR2値を達成した。",
+    "discussion_and_implications": "NS成分は圧受容器への生理的拍動入力時の非線形特性を反映していることが示唆された。交感神経応答決定において非線形ダイナミクスは不可欠であり、これを無視した線形解析では生理学的解釈が著しく制限される。",
+    "relevance_to_my_research": "血圧-心拍-交感神経の閉ループ圧反射伝達系同定において、ブロック構造非線形モデル（Wiener系）とKoopman作用素アプローチを組み合わせることで、生理的ノイズ下での血行動態非線形制御系の設計に応用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38047314</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1152/ajpregu.00199.2023</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Although Gaussian white noise (GWN) inputs offer a theoretical framework for identifying higher-order nonlinearity, an actual application to the data of the neural arc of the carotid sinus baroreflex did not succeed in fully predicting the well-known sigmoidal nonlinearity. In the present study, we assumed that the neural arc can be approximated by a cascade of a linear dynamic (LD) component and a nonlinear static (NS) component. We analyzed the data obtained using GWN inputs with a mean of 120 mmHg and standard deviations (SDs) of 10, 20, and 30 mmHg for 15 min each in anesthetized rats (n = 7). We first estimated the linear transfer function from carotid sinus pressure to sympathetic nerve activity (SNA) and then plotted the measured SNA against the linearly predicted SNA. The predicted and measured data pairs exhibited an inverse sigmoidal distribution when grouped into 10 bins based on the size of the linearly predicted SNA. The sigmoidal nonlinearity estimated via the LD-NS model showed a midpoint pressure (104.1 ± 4.4 mmHg for SD of 30 mmHg) lower than that estimated by a conventional stepwise input (135.8 ± 3.9 mmHg, P < 0.001). This suggests that the NS component is more likely to reflect the nonlinearity observed during pulsatile inputs that are physiological to baroreceptors. Furthermore, the LD-NS model yielded higher R2 values compared with the linear model and the previously suggested second-order Uryson model in the testing dataset.NEW & NOTEWORTHY We examined the input-size dependence of the baroreflex neural arc transfer characteristics during Gaussian white noise inputs. A linear dynamic-static nonlinear model yielded higher R2 values compared with a linear model and captured the well-known sigmoidal nonlinearity of the neural arc, indicating that the nonlinear dynamics contributed to determining sympathetic nerve activity. Ignoring such nonlinear dynamics might reduce our ability to explain underlying physiology and significantly limit the interpretation of experimental data.",
+            "ja": "ガウス白色雑音（GWN）入力は高次非線形性を同定するための理論的枠組みを提供するが、頸動脈洞圧受容器反射の神経弓データへの実際の適用では、よく知られたシグモイド状の非線形性を完全に予測することに成功しなかった。本研究において我々は、神経弓が線形動的（LD）コンポーネントと非線形静的（NS）コンポーネントのカスケードによって近似できると仮定した。麻酔ラット（n = 7）において、平均120 mmHg、標準偏差（SD）が10、20、および30 mmHgのGWN入力をそれぞれ15分間用いて得られたデータを解析した。まず頸動脈洞圧から交感神経活動（SNA）への線形伝達関数を推定し、次に測定されたSNAを線形予測されたSNAに対してプロットした。予測データと測定データのペアは、線形予測されたSNAの大きさに基づいて10個のビンにグループ化した際、逆シグモイド分布を示した。LD-NSモデルを介して推定されたシグモイド非線形性は、従来の段階的入力によって推定されたもの（135.8 ± 3.9 mmHg, P < 0.001）よりも低い中間点圧力（SD 30 mmHgにおいて104.1 ± 4.4 mmHg）を示した。これは、NSコンポーネントが圧受容器にとって生理的である拍動性入力の間に観察される非線形性を反映している可能性が高いことを示唆している。さらに、LD-NSモデルは、テストデータセットにおいて、線形モデルや以前に提案された2次ウリソンモデルと比較して高いR2値をもたらした。［新規性および注目点］我々は、ガウス白色雑音入力時における圧受容器反射神経弓伝達特性の入力サイズ依存性を検証した。線形動的-静的非線形モデルは、線形モデルと比較して高いR2値をもたらし、神経弓の周知のシグモイド非線形性を捉え、非線形ダイナミクスが交感神経活動の決定に寄与していることを示した。このような非線形ダイナミクスを無視することは、根底にある生理学を説明する能力を低下させ、実験データの解釈を大幅に制限する可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "baroreflex": {
+      "ipa": "/ˌbærəʊˈriːflɛks/",
+      "pos": "noun",
+      "ja": "圧受容器反射（圧反射）",
+      "nuance": "血圧変化を感知し自律神経系を介して心拍数や血管抵抗を自律調節する負帰還制御機構。"
+    },
+    "neural arc": {
+      "ipa": "/ˈnjʊərəl ɑːrk/",
+      "pos": "noun",
+      "ja": "神経弓",
+      "nuance": "圧反射系において頸動脈洞圧受容器から中枢を経て交感神経活動（SNA）出力に至る神経伝達経路。"
+    },
+    "sympathetic nerve activity": {
+      "ipa": "/ˌsɪmpəˈθɛtɪk nɜːv ækˈtɪvɪti/",
+      "pos": "noun",
+      "ja": "交感神経活動（SNA）",
+      "nuance": "血管収縮や心収縮力増大を司る遠心性交感神経の発火・バースト活性。"
+    },
+    "gaussian white noise": {
+      "ipa": "/ˈɡaʊsiən waɪt nɔɪz/",
+      "pos": "noun",
+      "ja": "ガウス白色雑音（GWN）",
+      "nuance": "各時刻の値が正規分布に従い相関を持たない広帯域の同定用テスト入力信号。"
+    },
+    "sigmoidal": {
+      "ipa": "/sɪɡˈmɔɪdəl/",
+      "pos": "adj",
+      "ja": "シグモイド状の、S字状の",
+      "nuance": "飽和特性と不感帯を持つ非線形入出力関係の形状を記述する形容詞。"
+    },
+    "cascade": {
+      "ipa": "/kæˈskeɪd/",
+      "pos": "noun",
+      "ja": "直列接続、カスケード",
+      "nuance": "動的線形要素と静的非線形要素が直列に結合したブロック構造（Wienerモデル等）を指す。"
+    }
+  }
+}
