@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-08-33759763",
+  "entry_type": "daily_paper",
+  "date": "2026-12-08",
+  "pmid": "33759763",
+  "pmcid": "PMC8057817",
+  "doi_url": "https://doi.org/10.7554/eLife.53151",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33759763/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8057817/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "eLife (2021)",
+  "impact_factor": 6.4,
+  "doi": "10.7554/eLife.53151",
+  "title_en": "Network dynamics underlying OFF responses in the auditory cortex.",
+  "title_ja": "聴覚皮質におけるOFF応答の根底にあるネットワークダイナミクス",
+  "tags": [
+    "聴覚皮質",
+    "OFF応答",
+    "神経集団ダイナミクス",
+    "状態空間解析"
+  ],
+  "summary": {
+    "problem": "刺激開始時のON応答に比べて、皮質領域において刺激終了時に生じるOFF応答を生成するメカニズムは十分に解明されていなかった。",
+    "solution_and_method": "覚醒マウス聴覚皮質で刺激聴取中の2光子カルシウムイメージングを実施し、集団レベルの神経応答を線形単一細胞モデルおよび再帰的相互作用を含むネットワークモデルと比較・検証した。",
+    "formula_block": "$$\\tau \\frac{d\\mathbf{x}}{dt} = -\\mathbf{x} + \\mathbf{W} \\mathbf{x} + \\mathbf{I}(t)$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33759763</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.7554/eLife.53151</text>\n</svg>",
+    "key_results": "線形単一細胞モデルでは刺激間・試行間の構造を再現できなかったのに対し、ネットワークモデルは集団応答の低次元構成および刺激間で直交する状態空間次元の活性化という大域的構造を再現した。",
+    "discussion_and_implications": "皮質のOFF応答は単一細胞の局所的性質ではなく、ネットワークレベルの再帰的ダイナミクスにより低次元直交状態空間として形成されることが示唆された。",
+    "relevance_to_my_research": "皮質集団活動の低次元構造および刺激誘発ダイナミクスの直交性は、リザーバコンピューティング（RC）やクープマン作用素を用いた潜在状態モデリングと共通する数理構造を持つ。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33759763</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.7554/eLife.53151</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Across sensory systems, complex spatio-temporal patterns of neural activity arise following the onset (ON) and offset (OFF) of stimuli. While ON responses have been widely studied, the mechanisms generating OFF responses in cortical areas have so far not been fully elucidated. We examine here the hypothesis that OFF responses are single-cell signatures of recurrent interactions at the network level. To test this hypothesis, we performed population analyses of two-photon calcium recordings in the auditory cortex of awake mice listening to auditory stimuli, and compared them to linear single-cell and network models. While the single-cell model explained some prominent features of the data, it could not capture the structure across stimuli and trials. In contrast, the network model accounted for the low-dimensional organization of population responses and their global structure across stimuli, where distinct stimuli activated mostly orthogonal dimensions in the neural state-space.",
+            "ja": "感覚系全体において、刺激の開始（ON）および終了（OFF）に伴い、神経活動の複雑な時空間パターンが生じる。ON応答は広く研究されてきたが、皮質領域でOFF応答を生成するメカニズムはこれまで完全には解明されていなかった。本研究では、OFF応答がネットワークレベルでの反復相互作用（再帰的相互作用）の単一細胞シグネチャであるという仮説を検証する。この仮説を検証するため、音刺激を聴取している覚醒マウスの聴覚皮質において2光子カルシウム記録の集団解析を行い、線形単一細胞モデルおよびネットワークモデルと比較した。単一細胞モデルはデータのいくつかの顕著な特徴を説明できたものの、刺激間および試行間を通じた構造を捉えることはできなかった。対照的に、ネットワークモデルは集団応答の低次元構造と、刺激間を通じた大域的構造を説明することができ、そこでは異なる刺激が神経状態空間において主に直交する次元を活性化していた。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "recurrent interactions": {
+      "ipa": "/rɪˈkɜːrənt ˌɪntərˈækʃənz/",
+      "pos": "noun",
+      "ja": "再帰的相互作用（リカレント相互作用）",
+      "nuance": "神経回路網内で出力が自身や同層の他の神経細胞へとフィードバックされる結合動態。"
+    },
+    "two-photon calcium recordings": {
+      "ipa": "/tuː ˈfoʊtɒn ˈkælsiəm rɪˈkɔːrdɪŋz/",
+      "pos": "noun",
+      "ja": "2光子カルシウム記録",
+      "nuance": "生体深部における個々の細胞のカルシウム濃度変化（神経活動）を高解像度で光学計測する手法。"
+    },
+    "low-dimensional organization": {
+      "ipa": "/loʊ dɪˈmɛnʃənl ˌɔːrɡənəˈzeɪʃən/",
+      "pos": "noun",
+      "ja": "低次元構造",
+      "nuance": "多数の神経細胞の活動が少数の支配的なモードやマニホールド上に集約されて動作する様式。"
+    },
+    "state-space": {
+      "ipa": "/steɪt speɪs/",
+      "pos": "noun",
+      "ja": "状態空間",
+      "nuance": "システムの全変数の値を座標軸としてその動的遷移を幾何学的に表現する空間。"
+    },
+    "orthogonal": {
+      "ipa": "/ɔːrˈθɒɡənl/",
+      "pos": "adj",
+      "ja": "直交する",
+      "nuance": "数学的・幾何学的に互いに独立で干渉しない次元や軸を指す。"
+    }
+  }
+}

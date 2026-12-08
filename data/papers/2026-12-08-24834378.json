@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-08-24834378",
+  "entry_type": "daily_paper",
+  "date": "2026-12-08",
+  "pmid": "24834378",
+  "pmcid": "PMC4017164",
+  "doi_url": "https://doi.org/10.1007/s40473-014-0010-5",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24834378/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4017164/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Current behavioral neuroscience reports (2014)",
+  "impact_factor": 3.5,
+  "doi": "10.1007/s40473-014-0010-5",
+  "title_en": "Vagus Nerve Stimulation.",
+  "title_ja": "迷走神経刺激",
+  "tags": [
+    "迷走神経刺激",
+    "自律神経系",
+    "神経内分泌免疫軸",
+    "バイオマーカー"
+  ],
+  "summary": {
+    "problem": "うつ病、炎症、代謝障害、心疾患の病態連関における迷走神経の介在と、非侵襲的VNSなどの新規治療応用の科学的エビデンスの確立が課題とされている。",
+    "solution_and_method": "左頸部VNS（てんかん・難治性うつ病承認済）、右頸部VNS（心不全に対する第II相試験）、および経皮的非侵襲的VNSの知見を整理し、恒常性維持や各種生理学的バイオマーカーへの影響を概説した。",
+    "formula_block": "$$\\mathbf{u}(t) = \\sum_{k=1}^K A \\cdot \\Pi\\left(\\frac{t - k/f}{w}\\right)$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 24834378</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s40473-014-0010-5</text>\n</svg>",
+    "key_results": "左頸部VNSは難治性てんかんと治療抵抗性うつ病に承認され、右頸部VNSは心不全の第II相試験で有効性が示されている。一方、非侵襲的経皮VNSの検討は小規模パイロット研究にとどまる。",
+    "discussion_and_implications": "迷走神経は神経内分泌免疫軸と代謝・心血管制御の中心であり、VNSはうつ病や心血管疾患に関連する生理学的バイオマーカーを改善する有力な介入法として更なる研究が必要である。",
+    "relevance_to_my_research": "迷走神経求心路・遠心路の変調機構は、閉ループ迷走神経電気刺激を用いた非線形自律神経制御や脳心相互作用モデルの入力設計に直接直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 24834378</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s40473-014-0010-5</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The vagus nerve is a major component of the autonomic nervous system, has an important role in the regulation of metabolic homeostasis, and plays a key role in the neuroendocrine-immune axis to maintain homeostasis through its afferent and efferent pathways. Vagus nerve stimulation (VNS) refers to any technique that stimulates the vagus nerve, including manual or electrical stimulation. Left cervical VNS is an approved therapy for refractory epilepsy and for treatment resistant depression. Right cervical VNS is effective for treating heart failure in preclinical studies and a phase II clinical trial. The effectiveness of various forms of non-invasive transcutaneous VNS for epilepsy, depression, primary headaches, and other conditions has not been investigated beyond small pilot studies. The relationship between depression, inflammation, metabolic syndrome, and heart disease might be mediated by the vagus nerve. VNS deserves further study for its potentially favorable effects on cardiovascular, cerebrovascular, metabolic, and other physiological biomarkers associated with depression morbidity and mortality.",
+            "ja": "迷走神経は自律神経系の主要な構成要素であり、代謝の恒常性維持において重要な役割を果たし、遠心路および求心路を通じて恒常性を維持する神経内分泌免疫軸において中心的な役割を担っている。迷走神経刺激（VNS）は、手技的または電気的刺激を含む、迷走神経を刺激するあらゆる技術を指す。左頸部VNSは難治性てんかんおよび治療抵抗性うつ病に対する承認治療法である。右頸部VNSは前臨床研究および第II相臨床試験において心不全治療に有効である。てんかん、うつ病、一次性頭痛、その他の病態に対する様々な形態の非侵襲的経皮VNSの有効性は、小規模なパイロット研究を超えて十分に検討されていない。うつ病、炎症、メタボリックシンドローム、および心疾患の関連は、迷走神経を介して媒介されている可能性がある。VNSは、うつ病の罹患率および死亡率に関連する心血管系、脳血管系、代謝系、その他の生理学的バイオマーカーに対して有益な影響を及ぼす可能性があり、さらなる研究に値する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "metabolic homeostasis": {
+      "ipa": "/ˌmɛtəˈbɒlɪk ˌhoʊmioʊˈsteɪsɪs/",
+      "pos": "noun",
+      "ja": "代謝恒常性",
+      "nuance": "生体内のエネルギー代謝や生化学的バランスが一定に維持される状態。"
+    },
+    "neuroendocrine-immune axis": {
+      "ipa": "/ˌnjʊəroʊˈɛndəkraɪn ɪˈmjuːn ˈæksɪs/",
+      "pos": "noun",
+      "ja": "神経内分泌免疫軸",
+      "nuance": "神経系、内分泌系、免疫系が相互にシグナル伝達物質を介して協調制御を行う連関系。"
+    },
+    "afferent": {
+      "ipa": "/ˈæfərənt/",
+      "pos": "adj",
+      "ja": "求心性の",
+      "nuance": "末梢の感覚器や臓器から中枢神経系（脳・脊髄）へ向かう神経経路。"
+    },
+    "efferent": {
+      "ipa": "/ˈɛfərənt/",
+      "pos": "adj",
+      "ja": "遠心性の",
+      "nuance": "中枢神経系から末梢の標的臓器・筋へ向けて指令を伝達する神経経路。"
+    },
+    "transcutaneous": {
+      "ipa": "/ˌtrænz kjuːˈteɪniəs/",
+      "pos": "adj",
+      "ja": "経皮的な",
+      "nuance": "皮膚切開を伴わず皮膚表面を通して刺激や測定を行う非侵襲的様式。"
+    }
+  }
+}

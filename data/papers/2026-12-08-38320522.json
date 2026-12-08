@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-08-38320522",
+  "entry_type": "daily_paper",
+  "date": "2026-12-08",
+  "pmid": "38320522",
+  "pmcid": "PMC11300706",
+  "doi_url": "https://doi.org/10.1159/000536513",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38320522/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11300706/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Developmental neuroscience (2024)",
+  "impact_factor": 2.5,
+  "doi": "10.1159/000536513",
+  "title_en": "Central Autonomic Network and Heart Rate Variability in Premature Neonates.",
+  "title_ja": "早産児における中枢自律神経ネットワークと心拍変動",
+  "tags": [
+    "中枢自律神経ネットワーク",
+    "早産児",
+    "安静時機能的MRI",
+    "脳心臓相互作用"
+  ],
+  "summary": {
+    "problem": "脳心臓相互作用を司る中枢自律神経ネットワーク（CAN）の発達および心拍変動（HRV）との連関は、これまで早産児において未解明であった。",
+    "solution_and_method": "満期（月経後37週以上）に達した早産児47名を対象に、連続心電図から算出したHRVと、rsfMRIのシードベース解析により特定したCAN関連領域間の機能的結合性（CANconn）との相関解析および性別・合併症サブグループ解析を実施した。",
+    "formula_block": "$$\\text{FC}(x, y) = \\frac{\\sum_{t=1}^T (x_t - \\bar{x})(y_t - \\bar{y})}{\\sqrt{\\sum_{t=1}^T (x_t - \\bar{x})^2 \\sum_{t=1}^T (y_t - \\bar{y})^2}}$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38320522</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1159/000536513</text>\n</svg>",
+    "key_results": "全CAN結合の約1/5でHRVとの有意相関が認められた。辺縁系CAN結合の強化はHRV増加と相関する一方、楔前部の結合強化はHRV成熟障害と関連していた。これらのパターンは特に男児で顕著であった。",
+    "discussion_and_implications": "早産児においてCANと自律神経出力の連関が存在することが初証明され、特に男児で顕著であったことから脳心臓軸の脆弱性が示唆された。心拍指標が神経発達障害リスク同定の非侵襲的マーカーとなり得る。",
+    "relevance_to_my_research": "脳機能的結合性（CAN）と心拍変動（末梢出力）の対応関係は、脳心臓点過程モデルにおける脳領域シグナルと心血管自律神経ダイナミクスの統合モデリングの直接的な根拠となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38320522</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1159/000536513</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[INTRODUCTION] The Central Autonomic Network (CAN) is a hierarchy of brain structures that collectively influence cardiac autonomic input, mediating the majority of brain-heart interactions, but has never been studied in premature neonates. In this study, we use heart rate variability (HRV), which has been described as the \"primary output\" of the CAN, and resting-state functional MRI (rsfMRI) to characterize brain-heart relationships in premature neonates.\n\n[METHODS] We studied premature neonates who underwent rsfMRI at term (37-week postmenstrual age or above) and had HRV data recorded during the same week of their MRI. HRV was derived from continuous electrocardiogram data during the week of the rsfMRI scan. For rsfMRI, a seed-based approach was used to define regions of interest (ROIs) pertinent to the CAN, and blood oxygen level-dependent signal was correlated between each ROI as a measure of functional connectivity. HRV was correlated with CAN connectivity (CANconn) for each region, and subgroup analysis was performed based on sex and clinical comorbidities.\n\n[RESULTS] Forty-seven premature neonates were included in this study, with a mean gestational age at birth of 28.1 +/- 2.6 weeks. Term CANconn was found to be significantly correlated with HRV in approximately one-fifth of CAN connections. Two distinct patterns emerged among these HRV-CANconn relationships. In the first, increased HRV was associated with stronger CANconn of limbic regions. In the second pattern, stronger CANconn at the precuneus was associated with impaired HRV maturation. These patterns were especially pronounced in male premature neonates.\n\n[CONCLUSION] We report for the first time evidence of brain-heart relationships in premature neonates and an emerging CAN, most striking in male neonates, suggesting that the brain-heart axis may be more vulnerable in male premature neonates. Signatures in the heart rate may eventually become an important noninvasive tool to identify premature males at highest risk for neurodevelopmental impairment.",
+            "ja": "【導入】中枢自律神経ネットワーク（CAN）は、心臓自律神経入力を集合的に左右し、脳心臓相互作用の大部分を仲介する脳構造の階層構造であるが、早産児においてはこれまで研究されていなかった。本研究では、CANの「主要な出力」とされる心拍変動（HRV）と、安静時機能的MRI（rsfMRI）を用いて、早産児における脳と心臓の関係を特徴づける。【方法】満期（月経後週数37週以上）でrsfMRIを受け、同週にHRVデータが記録された早産児を対象とした。HRVはrsfMRI撮像週の連続心電図データから算出した。rsfMRIについては、シードベースのアプローチによりCANに関連する関心領域（ROI）を定義し、機能的結合性の指標としてROI間の血中酸素濃度依存（BOLD）信号の相関を算出した。各領域についてHRVとCAN結合性（CANconn）との相関を求め、性別および臨床的併存疾患に基づくサブグループ解析を行った。【結果】本研究には47名の早産児（出生時平均在胎週数28.1±2.6週）が含まれた。満期時のCANconnは、CAN結合全体の約5分の1においてHRVと有意に相関することが示された。これらのHRV-CANconn関係には2つの異なるパターンが観察された。第1のパターンではHRVの増加が大脳辺縁系領域の強いCANconnと関連していた。第2のパターンでは、楔前部におけるより強いCANconnがHRV成熟の障害と関連していた。これらのパターンは特に男児の早産児で顕著であった。【結論】本研究は、早産児における脳心臓関係および新興のCANの証拠を初めて報告するものであり、男児で最も顕著であることから、早産男児において脳心臓軸がより脆弱である可能性が示唆された。心拍の特徴は、神経発達障害のリスクが最も高い早産男児を特定するための非侵襲的な重要ツールとなる可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "hierarchy": {
+      "ipa": "/ˈhaɪərɑːrki/",
+      "pos": "noun",
+      "ja": "階層構造",
+      "nuance": "中枢神経系における多層的・階層的な制御構造を表す。"
+    },
+    "functional connectivity": {
+      "ipa": "/ˈfʌŋkʃənl kəˌnɛkˈtɪvɪti/",
+      "pos": "noun",
+      "ja": "機能的結合性",
+      "nuance": "空間的に離れた脳領域間の神経活動時系列（BOLD信号）の統計的依存性。"
+    },
+    "limbic": {
+      "ipa": "/ˈlɪmbɪk/",
+      "pos": "adj",
+      "ja": "大脳辺縁系の",
+      "nuance": "情動や自律神経調節に関与する脳の辺縁系構造を修飾する形容詞。"
+    },
+    "precuneus": {
+      "ipa": "/prɪˈkjuːniəs/",
+      "pos": "noun",
+      "ja": "楔前部",
+      "nuance": "頭頂葉内側面に位置し、デフォルトモードネットワークの重要結節点となる領域。"
+    },
+    "postmenstrual age": {
+      "ipa": "/ˌpoʊstˈmɛnstruəl eɪdʒ/",
+      "pos": "noun",
+      "ja": "月経後週数",
+      "nuance": "新生児領域において最終月経初日からの経過時間を表す発育評価基準。"
+    }
+  }
+}

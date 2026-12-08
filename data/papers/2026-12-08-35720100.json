@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-08-35720100",
+  "entry_type": "daily_paper",
+  "date": "2026-12-08",
+  "pmid": "35720100",
+  "pmcid": "PMC9201283",
+  "doi_url": "https://doi.org/10.3389/fneur.2022.874155",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35720100/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9201283/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Frontiers in neurology (2022)",
+  "impact_factor": 3.4,
+  "doi": "10.3389/fneur.2022.874155",
+  "title_en": "Age and Gender Differences in Cardiovascular Autonomic Failure in the Transgenic PLP-syn Mouse, a Model of Multiple System Atrophy.",
+  "title_ja": "多系統萎縮症モデルである遺伝子組換えPLP-α-シヌクレインマウスにおける心血管自律神経不全の加齢および性差",
+  "tags": [
+    "多系統萎縮症",
+    "心血管自律神経障害",
+    "心拍変動解析",
+    "圧受容器反射感受性"
+  ],
+  "summary": {
+    "problem": "多系統萎縮症（MSA）において自律神経不全（AF）は主要な臨床的特徴であるが、その性別や年齢による差異についてはほとんど解明されていない。",
+    "solution_and_method": "6および12か月齢のPLP-α-synトランスジェニックマウスと野生型マウス（雌雄）を用い、時間・周波数・非線形領域での心拍変動（HRV）、シーケンス法による圧受容器反射感受性（BRS）、心電図からのQT/QTc間隔を測定し、3元配置分散分析（遺伝子型×性別×年齢）で解析した。",
+    "formula_block": "$$\\text{BRS} = \\frac{\\Delta \\text{RR}}{\\Delta \\text{SBP}} \\quad [\\text{ms/mmHg}]$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35720100</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fneur.2022.874155</text>\n</svg>",
+    "key_results": "PLP-α-synマウスにおいてBRSは有意に変化し加齢依存性を示した。QTおよびQTc間隔には有意な変化はなかった。12か月齢のPLP-α-syn雌マウスにおいてのみHRVの障害が認められ、雄マウスでは認められなかった。",
+    "discussion_and_implications": "12か月齢の雌PLP-α-synマウスにおけるHRV障害は心血管自律神経不全を反映しており、MSAの病態進行において性差および加齢が関与していることが示唆される。",
+    "relevance_to_my_research": "非線形HRV解析および圧受容器反射の加齢・性別依存的変化の定量的把握は、点過程自律神経機能モデルや循環ダイナミクスの同定において重要な知見となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35720100</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fneur.2022.874155</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Multiple system atrophy (MSA) is a rare and progressive neurodegenerative disorder. Autonomic failure (AF) is one main clinical feature which has a significant impact on health-related quality of life. The neuropathological hallmark of MSA is the abnormal accumulation of α-synuclein in oligodendrocytes forming glial cytoplasmic inclusions. Only little is known about gender and age differences in AF in MSA. This study was carried out in 6 and 12 months old transgenic PLP-α-syn and WT male and female mice. Heart rate variability (HRV) was assessed both in time, frequential and non-linear domains. Baroreflex sensitivity (BRS) was estimated by the sequence method. Duration of ventricular depolarization and repolarization (QT/QTc intervals) were evaluated from the ECG signals. Three-way ANOVA (genotype x gender x age) with Sidak's method post-hoc was used to analyze data. BRS was significantly changed in PLP-α-syn mice and was age-dependent. QT and QTc intervals were not significantly modified in PLP-α-syn mice. An impaired HRV was observed at 12 months of age in PLP-α-syn female but not in male mice, indicative of cardiovascular AF.",
+            "ja": "多系統萎縮症（MSA）は、希少で進行性の神経変性疾患である。自律神経不全（AF）は主要な臨床的特徴の1つであり、健康関連の生活の質に重大な影響を及ぼす。MSAの神経病理学的特徴は、オリゴデンドロサイトにおけるα-シヌクレインの異常蓄積によるグリア細胞質内封入体の形成である。MSAにおけるAFの性別および年齢差については、ほとんど知られていない。本研究は、6か月齢および12か月齢のトランスジェニックPLP-α-synマウスならびに野生型（WT）の雌雄マウスを用いて実施された。心拍変動（HRV）は時間領域、周波数領域、および非線形領域で評価された。圧受容器反射感受性（BRS）はシーケンス法により推定された。心室の脱分極および再分極時間（QT/QTc間隔）はECG信号から評価された。データの解析には、Sidak法による事後検定を伴う3元配置分散分析（遺伝子型×性別×年齢）が用いられた。PLP-α-synマウスにおいてBRSは有意に変化しており、それは加齢依存的であった。QTおよびQTc間隔はPLP-α-synマウスで有意な変化を示さなかった。PLP-α-syn雌マウスでは12か月齢でHRVの障害が観察されたが雄マウスでは観察されず、心血管自律神経不全が示唆された。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "autonomic failure": {
+      "ipa": "/ˌɔːtəˈnɒmɪk ˈfeɪljər/",
+      "pos": "noun",
+      "ja": "自律神経不全",
+      "nuance": "自律神経系の機能が全体的または部分的に破綻した病態を指す。"
+    },
+    "baroreflex sensitivity": {
+      "ipa": "/ˌbærəʊrɪˈfleks ˌsɛnsɪˈtɪvɪti/",
+      "pos": "noun",
+      "ja": "圧受容器反射感受性",
+      "nuance": "血圧変化に対する心拍間隔（RR間隔）の応答性を示す自律神経調節指標。"
+    },
+    "glial cytoplasmic inclusions": {
+      "ipa": "/ˈɡliːəl ˌsaɪtəʊˈplæzmɪk ɪnˈkluːʒənz/",
+      "pos": "noun",
+      "ja": "グリア細胞質内封入体",
+      "nuance": "MSAの病理組織学的特徴である、グリア細胞内に蓄積するタンパク質凝集体。"
+    },
+    "depolarization": {
+      "ipa": "/diːˌpoʊlərəˈzeɪʃən/",
+      "pos": "noun",
+      "ja": "脱分極",
+      "nuance": "細胞膜電位が正の方向へ変化する電気生理学的過程（心室脱分極はQRS群に対応）。"
+    },
+    "repolarization": {
+      "ipa": "/riːˌpoʊlərəˈzeɪʃən/",
+      "pos": "noun",
+      "ja": "再分極",
+      "nuance": "脱分極した膜電位が再び静止電位へと戻る過程（心室再分極はT波に対応）。"
+    }
+  }
+}
