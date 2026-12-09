@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-09-33384606",
+  "entry_type": "daily_paper",
+  "date": "2026-12-09",
+  "pmid": "33384606",
+  "pmcid": "PMC7769808",
+  "doi_url": "https://doi.org/10.3389/fphys.2020.550578",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33384606/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7769808/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Frontiers in physiology (2020)",
+  "impact_factor": 4.0,
+  "doi": "10.3389/fphys.2020.550578",
+  "title_en": "Non-invasive Autonomic Neuromodulation Is Opening New Landscapes for Cardiovascular Diseases.",
+  "title_ja": "非侵襲的自律神経変調法は心血管疾患の新たな展望を切り開きつつある",
+  "tags": [
+    "迷走神経刺激",
+    "自律神経調節",
+    "非侵襲的神経変調",
+    "心血管疾患"
+  ],
+  "summary": {
+    "problem": "心疾患における自律神経不均衡を是正する従来の侵襲的デバイス植込みや神経切除術は、外科的リスクや自律神経損傷などの合併症を伴うという重大な制限があった。",
+    "solution_and_method": "侵襲的手段の代替として、経皮的耳介迷走神経刺激（taVNS）、電磁場刺激、超音波刺激、光遺伝学的変調、LED照射、経皮的頸部迷走神経刺激（tcVNS/gammaCore）などの最新の非侵襲的アプローチの機序と心保護効果について文献レビューを行った。",
+    "formula_block": "$$\\mathrm{LF}/\\mathrm{HF} = \\frac{\\mathcal{P}_{\\text{Low Frequency}}}{\\mathcal{P}_{\\text{High Frequency}}}$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33384606</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fphys.2020.550578</text>\n</svg>",
+    "key_results": "非侵襲的神経変調法が外科的侵襲や神経損傷を回避しつつ自律神経バランス（交感・迷走神経系）を調整し、心疾患に対する保護的役割を果たすことが示された。",
+    "discussion_and_implications": "非侵襲的自律神経刺激技術は、従来の植込み型デバイスに伴う合併症リスクを回避し、心血管疾患の予防および治療において安全かつ拡張性の高い新たな治療戦略を提供する。",
+    "relevance_to_my_research": "経皮的迷走神経刺激（taVNS/tcVNS）による自律神経入力と心拍応答のモデリングは、非線形HRVモニタリング下でのリアルタイム閉ループ自律神経制御系の実現に直結する知見である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33384606</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fphys.2020.550578</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Autonomic imbalance plays a crucial role in the genesis and maintenance of cardiac disorders. Approaches to maintain sympatho-vagal balance in heart diseases have gained great interest in recent years. Emerging therapies However, certain types of emerging therapies including direct electrical stimulation and nerve denervation require invasive implantation of a generator and a bipolar electrode subcutaneously or result in autonomic nervous system (ANS) damage, inevitably increasing the risk of complications. More recently, non-invasive neuromodulation approaches have received great interest in ANS modulation. Non-invasive approaches have opened new fields in the treatment of cardiovascular diseases. Herein, we will review the protective roles of non-invasive neuromodulation techniques in heart diseases, including transcutaneous auricular vagus nerve stimulation, electromagnetic field stimulation, ultrasound stimulation, autonomic modulation in optogenetics, and light-emitting diode and transcutaneous cervical vagus nerve stimulation (gammaCore).",
+            "ja": "自律神経の不均衡は心疾患の発生と維持において極めて重要な役割を果たす。心疾患において交感神経と副交感神経のバランスを維持するアプローチは、近年大きな関心を集めている。しかし、直接的な電気刺激や神経除神経を含む特定の種類の新たな治療法は、ジェネレーターおよびバイポーラ電極の皮下への侵襲的植込みを必要とするか、あるいは自律神経系（ANS）の損傷をもたらし、必然的に合併症のリスクを高める。より最近では、非侵襲的神経変調アプローチがANS変調において大きな関心を集めている。非侵襲的アプローチは、心血管疾患の治療において新たな領域を切り開いた。本稿では、経皮的耳介迷走神経刺激、電磁場刺激、超音波刺激、光遺伝学における自律神経変調、発光ダイオード、および経皮的頸部迷走神経刺激（gammaCore）を含む、心疾患における非侵襲的神経変調技術の保護的役割を概説する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "neuromodulation": {
+      "ipa": "/ˌnjʊərəʊˌmɒdjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "神経変調、神経調節",
+      "nuance": "電気的、化学的、光学的刺激によって神経回路の活動やシナプス伝達を調節する介入技術。"
+    },
+    "denervation": {
+      "ipa": "/ˌdiːnɜːˈveɪʃən/",
+      "pos": "noun",
+      "ja": "除神経、神経遮断",
+      "nuance": "外科的または熱エネルギー等により特定の器官への神経支配を切断・除去すること。"
+    },
+    "transcutaneous": {
+      "ipa": "/ˌtrænz-kjuːˈteɪniəs/",
+      "pos": "adjective",
+      "ja": "経皮的な",
+      "nuance": "皮膚を切開することなく、皮膚表面を介して刺激や薬物を適用する手法。"
+    },
+    "optogenetics": {
+      "ipa": "/ˌɒptəʊdʒɪˈnɛtɪks/",
+      "pos": "noun",
+      "ja": "光遺伝学",
+      "nuance": "遺伝子導入した光感受性タンパク質を用いて、特定の神経細胞群を光刺激により時間・空間特異的に制御する技術。"
+    },
+    "auricular": {
+      "ipa": "/ɔːˈrɪkjʊlə/",
+      "pos": "adjective",
+      "ja": "耳介の、耳の",
+      "nuance": "外耳の耳介部分を指し、迷走神経の求心性線維（耳介枝）が分布する解剖学的位置を示す。"
+    }
+  }
+}

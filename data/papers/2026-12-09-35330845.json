@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-09-35330845",
+  "entry_type": "daily_paper",
+  "date": "2026-12-09",
+  "pmid": "35330845",
+  "pmcid": "PMC8940294",
+  "doi_url": "https://doi.org/10.3389/fnbeh.2022.801825",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35330845/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8940294/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Frontiers in behavioral neuroscience (2022)",
+  "impact_factor": 2.9,
+  "doi": "10.3389/fnbeh.2022.801825",
+  "title_en": "Involvement of the Dorsal Vagal Complex in Alcohol-Related Behaviors.",
+  "title_ja": "アルコール関連行動における迷走神経背側複合体の関与",
+  "tags": [
+    "迷走神経背側複合体",
+    "アルコール使用障害",
+    "脳腸相関",
+    "自律神経制御"
+  ],
+  "summary": {
+    "problem": "アルコール使用障害（AUD）に対する従来の報酬・離脱神経回路に基づく創薬ターゲットが十分な臨床的有効性を示しておらず、新たな標的回路の解明が急務であった。",
+    "solution_and_method": "迷走神経背側複合体（DVC）の神経ペプチド（GLP-1、ニューロテンシン、CCK、TRH等）および神経伝達物質系（ノルエピネフリン等）の投射経路と、自律神経系・内受容感覚伝達およびアルコール関連行動への関与について、ヒトおよびげっ歯類モデルの知見を総説として体系的に整理した。",
+    "formula_block": "$$\\Delta V_{\\mathrm{membrane}} = f(\\mathrm{Peptides}_{\\mathrm{gut-brain}}, \\mathrm{NT}_{\\mathrm{DVC}})$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35330845</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fnbeh.2022.801825</text>\n</svg>",
+    "key_results": "DVCが腸脳ペプチドを介した内受容感覚の中継核として機能し、中脳辺縁系ドーパミン経路や拡張扁桃体へ投射することで、アルコール報酬・探索・摂取・離脱の各局面を修飾していることがまとめられた。",
+    "discussion_and_implications": "DVCは末梢の自律神経・内受容シグナルと情動・報酬系を結ぶハブであり、この回路機構の解明がAUDの新規治療薬開発のターゲット同定に貢献する。",
+    "relevance_to_my_research": "迷走神経背側複合体（DVC）による自律神経制御と内受容感覚中継の仕組みは、脳-心臓連関の数理モデル構築や迷走神経刺激（VNS）を介した中枢介入アルゴリズムの基盤知識となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35330845</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fnbeh.2022.801825</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The neurobiological mechanisms that regulate the development and maintenance of alcohol use disorder (AUD) are complex and involve a wide variety of within and between systems neuroadaptations. While classic reward, preoccupation, and withdrawal neurocircuits have been heavily studied in terms of AUD, viable treatment targets from this established literature have not proven clinically effective as of yet. Therefore, examination of additional neurocircuitries not classically studied in the context of AUD may provide novel therapeutic targets. Recent studies demonstrate that various neuropeptides systems are important modulators of alcohol reward, seeking, and intake behaviors. This includes neurocircuitry within the dorsal vagal complex (DVC), which is involved in the control of the autonomic nervous system, control of intake of natural rewards like food, and acts as a relay of interoceptive sensory information via interactions of numerous gut-brain peptides and neurotransmitter systems with DVC projections to central and peripheral targets. DVC neuron subtypes produce a variety of neuropeptides and transmitters and project to target brain regions critical for reward such as the mesolimbic dopamine system as well as other limbic areas important for the negative reinforcing and aversive properties of alcohol withdrawal such as the extended amygdala. This suggests the DVC may play a role in the modulation of various aspects of AUD. This review summarizes the current literature on neurotransmitters and neuropeptides systems in the DVC (e.g., norepinephrine, glucagon-like peptide 1, neurotensin, cholecystokinin, thyrotropin-releasing hormone), and their potential relevance to alcohol-related behaviors in humans and rodent models for AUD research. A better understanding of the role of the DVC in modulating alcohol related behaviors may lead to the elucidation of novel therapeutic targets for drug development in AUD.",
+            "ja": "アルコール使用障害（AUD）の発症と維持を調節する神経生物学的機構は複雑であり、多岐にわたるシステム内およびシステム間の神経適応を伴う。古典的な報酬、強迫的執着、および離脱の神経回路はAUDに関して重点的に研究されてきたが、この確立された文献からの実行可能な治療標的は、これまでのところ臨床的に有効であると証明されていない。したがって、AUDの文脈で古典的に研究されてこなかった追加の神経回路を検証することが、新規の治療標的を提供する可能性がある。最近の研究は、多様な神経ペプチドシステムがアルコール報酬、探索、および摂取行動の重要な調節因子であることを示している。これには、自律神経系の制御や食物などの自然報酬の摂取制御に関与し、多数の腸脳ペプチドや神経伝達物質システムと中枢および末梢標的へのDVC投射との相互作用を介して内受容感覚情報の中継器として機能する、迷走神経背側複合体（DVC）内の神経回路が含まれる。DVC神経細胞サブタイプは多様な神経ペプチドと伝達物質を産生し、中脳辺縁系ドーパミンシステムなどの報酬に極めて重要な標的脳領域や、拡張扁桃体などのアルコール離脱の負の強化および嫌悪特性に重要な他の辺縁領域へと投射する。これは、DVCがAUDの様々な側面の調節において役割を果たしている可能性を示唆している。本総説は、DVCにおける神経伝達物質および神経ペプチドシステム（例：ノルエピネフリン、グルカゴン様ペプチド-1、ニューロテンシン、コレシストキニン、甲状腺刺激ホルモン放出ホルモン）に関する最新の文献、およびAUD研究のためのヒトやげっ歯類モデルにおけるアルコール関連行動へのそれらの潜在的関連性をまとめている。アルコール関連行動の調節におけるDVCの役割をより深く理解することは、AUDにおける創薬のための新規治療標的の解明につながる可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "neuroadaptation": {
+      "ipa": "/ˌnjʊərəʊˌædæpˈteɪʃən/",
+      "pos": "noun",
+      "ja": "神経適応",
+      "nuance": "反復的な薬物曝露や刺激に対して神経系がシナプスや回路レベルで起こす慢性的適応変化。"
+    },
+    "interoceptive": {
+      "ipa": "/ˌɪntərəʊˈsɛptɪv/",
+      "pos": "adjective",
+      "ja": "内受容性の、身体内部感覚の",
+      "nuance": "内臓や循環器など身体内部の生理状態を中枢神経系が感知・統合するプロセスに関する表現。"
+    },
+    "aversive": {
+      "ipa": "/əˈvɜːsɪv/",
+      "pos": "adjective",
+      "ja": "嫌悪的な、回避を促す",
+      "nuance": "不快感や苦痛を伴い、生体にそれを避ける行動を引き起こさせる刺激特性。"
+    },
+    "preoccupation": {
+      "ipa": "/priːˌɒkjʊˈpeɪʃən/",
+      "pos": "noun",
+      "ja": "強迫的執着、没頭",
+      "nuance": "依存症サイクルにおいて薬物の探求や使用に思考が占有されている状態。"
+    },
+    "reinforcing": {
+      "ipa": "/ˌriːɪnˈfɔːsɪŋ/",
+      "pos": "adjective",
+      "ja": "強化性の、報酬効果のある",
+      "nuance": "行動の生起頻度を増加させるオペラント条件づけの作用を指す。"
+    }
+  }
+}

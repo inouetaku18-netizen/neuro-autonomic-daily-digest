@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-09-31554856",
+  "entry_type": "daily_paper",
+  "date": "2026-12-09",
+  "pmid": "31554856",
+  "pmcid": "PMC6761171",
+  "doi_url": "https://doi.org/10.1038/s41598-019-50358-y",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31554856/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6761171/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Scientific reports (2019)",
+  "impact_factor": 4.6,
+  "doi": "10.1038/s41598-019-50358-y",
+  "title_en": "Nonlinear heart rate variability biomarkers for gastric cancer severity: A pilot study.",
+  "title_ja": "胃癌重症度に対する非線形心拍変動バイオマーカー：パイロット研究",
+  "tags": [
+    "心拍変動",
+    "非線形解析",
+    "胃癌バイオマーカー",
+    "自律神経機能"
+  ],
+  "summary": {
+    "problem": "胃癌の治療方針や早期介入時期を決定するための低コストかつ簡便な予後予測バイオマーカーの確立が求められていた。",
+    "solution_and_method": "新規診断された胃癌患者61名を対象に術前5分間の安静時心電図を記録し、不規則性・複雑性・非対称性・時間相関を網羅する12種類の非線形HRV指標を算出、腫瘍マーカー（FIB, CEA, CA199）および交絡因子との関連を統計解析した。",
+    "formula_block": "$$\\alpha_1 = \\frac{d \\log F(n)}{d \\log n}$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 31554856</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41598-019-50358-y</text>\n</svg>",
+    "key_results": "心拍変動の短期相関増加、非対称性減少、不規則性増加が血清FIB高値と有意に関連し、不規則性増加と複雑性減少がCEA高値と有意に関連していた。これらの関係は年齢、性別、BMI、飲酒、糖尿病歴、LVEF、貧血と独立していた。",
+    "discussion_and_implications": "心拍変動の非線形動態パターンの変調が胃癌の重症度増大を反映することが示され、簡便な非線形HRV指標が腫瘍悪性度を非侵襲的にモニタリングする臨床指標となる可能性が示された。",
+    "relevance_to_my_research": "5分間短時間心電図データからの非線形動態指標（脱相関、エントロピー、非対称性）抽出法は、非線形HRV解析および自律神経系状態推定のフレームワークにそのまま直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 31554856</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41598-019-50358-y</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Identifying prognostic factors by affordable tools is crucial for guiding gastric cancer (GC) treatments especially at earlier stages for timing interventions. The autonomic function that is clinically assessed by heart rate variability (HRV) is involved in tumorigenesis. This pilot study was aimed to examine whether nonlinear indices of HRV can be biomarkers of GC severity. Sixty-one newly-diagnosed GC patients were enrolled. Presurgical serum fibrinogen (FIB), carcinoembryonic antigen (CEA), and carbohydrate antigen 19-9 (CA199) were examined. Resting electrocardiogram (ECG) of 5-min was collected prior to surgical treatments to enable the HRV analysis. Twelve nonlinear HRV indices covering the irregularity, complexity, asymmetry, and temporal correlation of heartbeat fluctuations were obtained. Increased short-range temporal correlations, decreased asymmetry, and increased irregularity of heartbeat fluctuations were associated with higher FIB level. Increased irregularity and decreased complexity were also associated with higher CEA level. These associations were independent of age, sex, BMI, alcohol consumption, history of diabetes, left ventricular ejection fraction, and anemia. The results support the hypothesis that perturbations in nonlinear dynamical patterns of HRV predict increased GC severity. Replication in larger samples as well as the examination of longitudinal associations of HRV nonlinear features with cancer prognosis/survival are warranted.",
+            "ja": "胃癌（GC）治療を導くために、特に介入時期を決定する早期段階において手頃なツールによる予後因子の特定が不可欠である。心拍変動（HRV）により臨床評価される自律神経機能は腫瘍形成に関与している。本パイロット研究は、HRVの非線形指標がGC重症度のバイオマーカーになり得るかを検証することを目的とした。新たに診断された61名のGC患者が登録された。術前の血清フィブリノゲン（FIB）、がん胎児性抗原（CEA）、および糖鎖抗原19-9（CA199）が検査された。HRV解析を可能にするため、外科的治療の前に5分間の安静時心電図（ECG）が収集された。心拍変動の不規則性、複雑性、非対称性、および時間的相関を網羅する12種類の非線形HRV指標が取得された。心拍変動の短期的時間相関の増加、非対称性の減少、および不規則性の増加は、より高いFIB値と関連していた。不規則性の増加と複雑性の減少は、より高いCEA値とも関連していた。これらの関連は、年齢、性別、BMI、飲酒習慣、糖尿病歴、左室駆出率、および貧血とは独立していた。本結果は、HRVの非線形動的パターンの撹乱がGC重症度の増加を予測するという仮説を支持している。より大規模なサンプルでの再現や、がんの予後/生存率とHRV非線形特徴との縦断的な関連の検証が求められる。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "prognostic": {
+      "ipa": "/prɒɡˈnɒstɪk/",
+      "pos": "adjective",
+      "ja": "予後の、予後を予測する",
+      "nuance": "疾患の経過や転帰を予測する性質を持つ因子・指標を指す。"
+    },
+    "tumorigenesis": {
+      "ipa": "/ˌtjuːmərɪˈdʒɛnɪsɪs/",
+      "pos": "noun",
+      "ja": "腫瘍形成、発がん",
+      "nuance": "正常細胞が悪性腫瘍へと形質転換し増殖する生物学的プロセス。"
+    },
+    "asymmetry": {
+      "ipa": "/eɪˈsɪmɪtri/",
+      "pos": "noun",
+      "ja": "非対称性",
+      "nuance": "心拍の加速時と減速時における時間的・幾何学的動態の不均等性を表す。"
+    },
+    "perturbation": {
+      "ipa": "/ˌpɜːtəˈbeɪʃən/",
+      "pos": "noun",
+      "ja": "撹乱、摂動",
+      "nuance": "定常または均衡状態にあるシステム動態を乱す変化や揺らぎを意味する。"
+    },
+    "longitudinal": {
+      "ipa": "/ˌlɒŋɡɪˈtjuːdɪnl/",
+      "pos": "adjective",
+      "ja": "縦断的な、長期観察の",
+      "nuance": "同一対象を経時的に追跡測定・観察する研究デザインを示す。"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-09-38844437",
+  "entry_type": "daily_paper",
+  "date": "2026-12-09",
+  "pmid": "38844437",
+  "pmcid": "PMC11156990",
+  "doi_url": "https://doi.org/10.1038/s41467-024-49190-4",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38844437/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11156990/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Nature communications (2024)",
+  "impact_factor": 16.6,
+  "doi": "10.1038/s41467-024-49190-4",
+  "title_en": "Reservoir-computing based associative memory and itinerancy for complex dynamical attractors.",
+  "title_ja": "複雑な動的アトラクタのためのリザーバコンピューティングに基づく連想記憶と巡回性",
+  "tags": [
+    "リザーバコンピューティング",
+    "カオスアトラクタ",
+    "連想記憶",
+    "非線形制御"
+  ],
+  "summary": {
+    "problem": "従来の連想記憶ニューラルネットワークモデルは静的パターンの想起に留まっており、カオスを含む複雑な動的アトラクタの記憶・想起およびそれらの間の遷移制御手法が確立されていなかった。",
+    "solution_and_method": "リザーバコンピューティングを用いて、インデックス信号を用いる位置アドレス指定型と、キュー信号を用いた高次元位相空間内のマルチスタビリティに基づくコンテンツアドレス指定型の2種類の想起メカニズムを構築し、アトラクタ間スイッチング制御およびネットワークサイズとのスケーリング則を解析した。",
+    "formula_block": "$$\\mathbf{r}(t+\\Delta t) = (1-\\alpha)\\mathbf{r}(t) + \\alpha \\tanh(\\mathbf{W}_{in}\\mathbf{u}(t) + \\mathbf{W}\\mathbf{r}(t))$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38844437</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41467-024-49190-4</text>\n</svg>",
+    "key_results": "単一のリザーバで多数の周期的およびカオス的アトラクタを保持・想起することに成功した。位置アドレス指定型では切り替え失敗の機構とネットワーク規模のスケーリングを解明し、コンテンツアドレス指定型ではキュー長が臨界値を超えることで高い想起成功率が達成された。",
+    "discussion_and_implications": "本研究は、非線形力学系における高次元動的パターンの長期保存およびアトラクタ間巡回（イティネラント動態）を人工知能システムで実現するための基盤理論を提供する。",
+    "relevance_to_my_research": "リザーバコンピューティングによるカオス・周期的アトラクタの同定と切り替え制御手法は、RC+Koopman制御を用いた心臓・脳ダイナミクスの安定化やアトラクタ制御に極めて直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38844437</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41467-024-49190-4</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Traditional neural network models of associative memories were used to store and retrieve static patterns. We develop reservoir-computing based memories for complex dynamical attractors, under two common recalling scenarios in neuropsychology: location-addressable with an index channel and content-addressable without such a channel. We demonstrate that, for location-addressable retrieval, a single reservoir computing machine can memorize a large number of periodic and chaotic attractors, each retrievable with a specific index value. We articulate control strategies to achieve successful switching among the attractors, unveil the mechanism behind failed switching, and uncover various scaling behaviors between the number of stored attractors and the reservoir network size. For content-addressable retrieval, we exploit multistability with cue signals, where the stored attractors coexist in the high-dimensional phase space of the reservoir network. As the length of the cue signal increases through a critical value, a high success rate can be achieved. The work provides foundational insights into developing long-term memories and itinerancy for complex dynamical patterns.",
+            "ja": "連想記憶の伝統的なニューラルネットワークモデルは、静的なパターンを保存および想起するために使用されていた。我々は、神経心理学における2つの一般的な想起シナリオ、すなわちインデックスチャネルを備えた位置アドレス指定型と、そのようなチャネルを持たないコンテンツアドレス指定型のもとで、複雑な動的アトラクタのためのリザーバコンピューティングに基づく記憶を開発する。位置アドレス指定型の想起について、単一のリザーバコンピューティングマシンが多数の周期的およびカオス的アトラクタを記憶でき、各アトラクタは特定のインデックス値によって想起可能であることを実証する。我々はアトラクタ間の切り替えを成功させるための制御戦略を明示し、切り替え失敗の背後にある機構を解明し、保存されたアトラクタの数とリザーバネットワークサイズとの間の様々なスケーリング挙動を明らかにする。コンテンツアドレス指定型の想起について、我々はキュー信号を伴うマルチスタビリティを活用し、そこでは保存されたアトラクタがリザーバネットワークの高次元位相空間内に共存する。キュー信号の長さが臨界値を超えて増加するにつれて、高い成功率を達成することができる。本研究は、複雑な動的パターンのための長期記憶および巡回性を開発するための基礎的な知見を提供する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "itinerancy": {
+      "ipa": "/aɪˈtɪnərənsi/",
+      "pos": "noun",
+      "ja": "巡回性、遍歴性",
+      "nuance": "システムが複数の準安定状態やアトラクタ間を自発的または摂動によって遷移・巡回する性質。"
+    },
+    "attractor": {
+      "ipa": "/əˈtræktə/",
+      "pos": "noun",
+      "ja": "アトラクタ、引き込み子",
+      "nuance": "動的システムの位相空間において、十分な時間が経過した後に状態軌道が収束する集合。"
+    },
+    "content-addressable": {
+      "ipa": "/ˈkɒntɛnt əˈdrɛsəbl/",
+      "pos": "adjective",
+      "ja": "連想型の、内容指定（アドレス）可能な",
+      "nuance": "物理的番地ではなく、データの内容やその一部（キュー）を手がかりに全体を検索・想起する方式。"
+    },
+    "multistability": {
+      "ipa": "/ˌmʌlti-stəˈbɪlɪti/",
+      "pos": "noun",
+      "ja": "マルチスタビリティ、多重安定性",
+      "nuance": "同一のシステムパラメータ条件下で、複数の定常状態やアトラクタが同時に共存する現象。"
+    },
+    "scaling": {
+      "ipa": "/ˈskeɪlɪŋ/",
+      "pos": "noun",
+      "ja": "スケーリング、尺度基準化",
+      "nuance": "システム規模の拡大に伴い特性値が一定の数理的規則（べき乗則等）に従って変化する振る舞い。"
+    }
+  }
+}
