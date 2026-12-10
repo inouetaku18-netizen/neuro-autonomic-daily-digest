@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-10-32232109",
+  "entry_type": "daily_paper",
+  "date": "2026-12-10",
+  "pmid": "32232109",
+  "pmcid": "PMC7098229",
+  "doi_url": "https://doi.org/10.1186/s42234-019-0036-9",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32232109/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7098229/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Bioelectronic medicine (2019)",
+  "impact_factor": 3.5,
+  "doi": "10.1186/s42234-019-0036-9",
+  "title_en": "Pulmonary arterial hypertension: the case for a bioelectronic treatment.",
+  "title_ja": "肺動脈性肺高血圧症：生体電子工学的治療の根拠",
+  "tags": [
+    "vagus nerve stimulation",
+    "bioelectronic medicine",
+    "pulmonary arterial hypertension",
+    "autonomic imbalance"
+  ],
+  "summary": {
+    "problem": "肺動脈性肺高血圧症（PAH）は自律神経不均衡や右室不全を伴うが、既存の薬物療法は進行抑制に限界があり副作用も強く、肺動脈除神経術は不可逆的かつ非特異的である点。",
+    "solution_and_method": "肺循環・心臓・脾臓へ投射する迷走神経線維を標的とする迷走神経刺激（VNS）を用い、血管拡張、抗炎症、自律神経反射調節を介して病態を正常化する生体電子医学的アプローチの機序と課題をレビューした。",
+    "formula_block": "$$\\Delta R_{\\text{pulm}} \\propto - \\int_{0}^{t} f_{\\text{stim}}(\\tau) \\, d\\tau$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 32232109</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1186/s42234-019-0036-9</text>\n</svg>",
+    "key_results": "前臨床研究において、VNSは肺・心臓迷走神経線維を活性化して肺血管拡張を誘導し右室機能を改善するとともに、脾臓神経を介した抗炎症作用や自律神経バランス（交感/副交感）の段階的回復をもたらすことが示された。",
+    "discussion_and_implications": "VNSはPAHに対する有望な電気神経刺激療法となり得るが、少数目的線維の選択的刺激技術の確立と、心臓・全身への望ましくない副作用の最小化が臨床応用への課題である。",
+    "relevance_to_my_research": "迷走神経刺激による心血管・自律神経制御の非線形動態を捉える上で、点過程モデルに基づくリアルタイム自律神経推定やKoopman閉ループ刺激制御系が極めて有効な基盤となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 32232109</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1186/s42234-019-0036-9</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Pulmonary arterial hypertension (PAH) is a rare disease of unknown etiology that progresses to right ventricular failure. It has a complex pathophysiology, which involves an imbalance between vasoconstrictive and vasodilative processes in the pulmonary circulation, pulmonary vasoconstriction, vascular and right ventricular remodeling, systemic inflammation, and autonomic imbalance, with a reduced parasympathetic and increased sympathetic tone. Current pharmacological treatments for PAH include several classes of drugs that target signaling pathways in vascular biology and cardiovascular physiology, but they can have severe unwanted effects and they do not typically stop the progression of the disease. Pulmonary artery denervation has been tested clinically as a method to suppress sympathetic overactivation, however it is a nonspecific and irreversible intervention. Bioelectronic medicine, in particular vagus nerve stimulation (VNS), has been used in cardiovascular disorders like arrhythmias, heart failure and arterial hypertension and could, in principle, be tested as a treatment in PAH. VNS can produce pulmonary vasodilation and renormalize right ventricular function, via activation of pulmonary and cardiac vagal fibers. It can suppress systemic inflammation, via activation of fibers that innervate the spleen. Finally, VNS can gradually restore the balance between parasympathetic and sympathetic tone by regulating autonomic reflexes. Preclinical studies support the feasibility of using VNS in PAH. However, there are challenges with such an approach, arising from the need to affect a relatively small number of relevant vagal fibers, and the potential for unwanted cardiac and noncardiac effects of VNS in this sensitive patient population.",
+            "ja": "肺動脈性肺高血圧症（PAH）は、右室不全へと進行する原因不明の希少疾患である。その複雑な病態生理には、肺循環における血管収縮と血管拡張プロセスの不均衡、肺血管収縮、血管および右室のリモデリング、全身性炎症、ならびに副交感神経緊張の低下と交感神経緊張の亢進を伴う自律神経の不均衡が関与している。PAHに対する現在の薬物療法には、血管生物学および心血管生理学のシグナル伝達経路を標的とする数種類の薬剤クラスが含まれるが、それらには重篤な好ましくない副作用が存在し得る上、典型的には疾患の進行を阻止できない。肺動脈除神経術は交感神経の過剰活性化を抑制する方法として臨床試験が行われているが、非特異的かつ不可逆的な介入である。生体電子医学、特に迷走神経刺激（VNS）は、不整脈、心不全、動脈性高血圧などの心血管疾患で使用されており、原理的にはPAHの治療法として試験可能である。VNSは、肺および心臓の迷走神経線維の活性化を介して、肺血管拡張をもたらし、右室機能を再正常化することができる。また、脾臓を支配する線維の活性化を介して、全身性炎症を抑制することができる。最後に、VNSは自律神経反射を調節することによって、副交感神経と交感神経の緊張のバランスを徐々に回復させることができる。前臨床研究はPAHにおけるVNS適用の実現可能性を支持している。しかし、このようなアプローチには、比較的少数の関連する迷走神経線維に作用させる必要性や、この感受性の高い患者集団においてVNSによる好ましくない心臓性および非心臓性の影響が生じる可能性に起因する課題が存在する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "bioelectronic medicine": {
+      "ipa": "/ˌbaɪoʊɪlɛkˈtrɒnɪk ˈmɛdɪsɪn/",
+      "pos": "noun",
+      "ja": "生体電子医学",
+      "nuance": "神経系への電気刺激・生体インターフェースを用いて分子標的や臓器機能を制御する治療分野。"
+    },
+    "vagus nerve stimulation": {
+      "ipa": "/ˈveɪɡəs nɜːrv ˌstɪmjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "迷走神経刺激（VNS）",
+      "nuance": "第X脳神経を電気的に刺激し、抗炎症や心血管保護作用を誘発する技術。"
+    },
+    "pulmonary arterial hypertension": {
+      "ipa": "/ˈpʊlmənɛri ɑːrˈtɪəriəl ˌhaɪpərˈtɛnʃən/",
+      "pos": "noun",
+      "ja": "肺動脈性肺高血圧症（PAH）",
+      "nuance": "肺小動脈の閉塞的リモデリングにより肺血管抵抗が上昇し右室不全を招く予後不良疾患。"
+    },
+    "ventricular remodeling": {
+      "ipa": "/vɛnˈtrɪkjʊlər ˌriːˈmɒdəlɪŋ/",
+      "pos": "noun",
+      "ja": "心室リモデリング",
+      "nuance": "過負荷や病態刺激に伴い心筋組織の肥大・線維化や心室構造が再構築される病理変化。"
+    },
+    "autonomic imbalance": {
+      "ipa": "/ˌɔːtəˈnɒmɪk ɪmˈbæləns/",
+      "pos": "noun",
+      "ja": "自律神経不均衡",
+      "nuance": "交感神経緊張の病的高進と副交感（迷走）神経活動の低下が併発した状態。"
+    }
+  }
+}

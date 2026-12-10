@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-10-40360927",
+  "entry_type": "daily_paper",
+  "date": "2026-12-10",
+  "pmid": "40360927",
+  "pmcid": "PMC13470628",
+  "doi_url": "https://doi.org/10.1007/7854_2025_588",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40360927/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470628/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Current topics in behavioral neurosciences (2025)",
+  "impact_factor": 3.2,
+  "doi": "10.1007/7854_2025_588",
+  "title_en": "The Intersection of Interoception and Anticipation Related to Pain.",
+  "title_ja": "疼痛に関連する内受容感覚と予測の交差点",
+  "tags": [
+    "interoception",
+    "pain anticipation",
+    "state space model",
+    "affective modulation"
+  ],
+  "summary": {
+    "problem": "主観的疼痛経験が、内受容感覚、情動、時間的予測といった中枢-末梢相互作用によってどのように形成され変調不全を起こすのか、統合的な理論的枠組みが必要とされている点。",
+    "solution_and_method": "A.D. Craigの内受容理論を基盤とし、予測要因と現行（同期的）要因の統合プロセスを状態空間モデル（State Space Model）として定式化して概念的に議論・整理した。",
+    "formula_block": "$$x_{k} = A x_{k-1} + B u_k + w_k, \\quad y_k = C x_k + v_k$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40360927</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/7854_2025_588</text>\n</svg>",
+    "key_results": "疼痛は固定的な感覚入力ではなく、生理学的反応性や文脈的手がかりに基づく予期（予測）と同期的感覚入力が結合した潜在構成概念（latent construct）としてモデル化できることが示された。",
+    "discussion_and_implications": "状態空間表現に基づく内受容・予測連関の理解は、情動障害や慢性疼痛における変調不全機構の解明および個別化臨床介入設計の理論的基盤となる。",
+    "relevance_to_my_research": "内受容感覚と心血管反応を潜在状態空間として定式化するアプローチは、点過程フィルタリングやKoopmanモデル予測制御における内部状態推定・目標追従設計に直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40360927</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/7854_2025_588</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "This chapter focuses on the interconnectedness of bodily awareness, emotion, and time perception, focusing on the roles of interoception and anticipation, pioneered by A.D. (Bud) Craig and advanced by contemporary research. Pain, a pivotal aspect of human experience, serves as a conduit for understanding our relationship with the world. Anticipation of pain, vital for survival, influences subjective pain experiences and is modulated by factors such as physiological reactivity and contextual cues. Emotional states significantly shape pain perception, with chronic pain conditions and affective disorders characterized by dysregulated pain modulation mechanisms. We discuss a state space model for pain, wherein pain functions as a latent construct shaped by both anticipatory and contemporaneous factors. Understanding these mechanisms is critical for informing clinical interventions aimed at pain management and highlights the intersection of interoception, emotion, and pain.",
+            "ja": "本章は、A.D. (Bud) Craigによって先駆的に提唱され現代の研究によって発展した内受容感覚と予測の役割に焦点を当て、身体意識、情動、および時間知覚の相互連関に注目する。人間経験の極めて重要な側面である疼痛は、我々と世界との関係性を理解するための導管として機能する。生存に極めて重要である疼痛の予期は、主観的な疼痛経験に影響を及ぼし、生理学的反応性や文脈的手がかりなどの要因によって調整される。情動状態は疼痛知覚を顕著に形成し、慢性疼痛病態や感情障害は調節不全に陥った疼痛変調機構によって特徴づけられる。我々は、疼痛が予測的要因と同期的要因の双方によって形成される潜在的構成概念（latent construct）として機能する疼痛の状態空間モデルについて論じる。これらのメカニズムを理解することは、疼痛管理を目的とした臨床的介入に知見を与えるために極めて重要であり、内受容感覚、情動、および疼痛の交差点を浮き彫りにする。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "interoception": {
+      "ipa": "/ˌɪntərəʊˈsɛpʃən/",
+      "pos": "noun",
+      "ja": "内受容感覚",
+      "nuance": "心拍、呼吸、消化管活動など体内環境の生理状態を中枢が感知・表象するプロセス。"
+    },
+    "state space model": {
+      "ipa": "/steɪt speɪs ˈmɒdəl/",
+      "pos": "noun",
+      "ja": "状態空間モデル",
+      "nuance": "観測値と潜在的な内部状態変数の遷移関係を分離して記述する数理システム論のモデル。"
+    },
+    "anticipation": {
+      "ipa": "/ænˌtɪsɪˈpeɪʃən/",
+      "pos": "noun",
+      "ja": "予期・先回りの予測",
+      "nuance": "将来の感覚刺激や脅威に備えて事前に知覚・生理状態を変調させる能動的予測作用。"
+    },
+    "latent construct": {
+      "ipa": "/ˈleɪtənt ˈkɒnstrʌkt/",
+      "pos": "noun",
+      "ja": "潜在的構成概念",
+      "nuance": "直接観測はできないが、複数の観測指標の背後に共通して想定される内部変数。"
+    },
+    "affective disorders": {
+      "ipa": "/əˈfɛktɪv dɪsˈɔːrdərz/",
+      "pos": "noun",
+      "ja": "感情障害",
+      "nuance": "うつ病や双極性障害など、気分や情動調節が持続的に破綻する精神医学的疾患群。"
+    }
+  }
+}

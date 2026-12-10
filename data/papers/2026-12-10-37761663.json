@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-10-37761663",
+  "entry_type": "daily_paper",
+  "date": "2026-12-10",
+  "pmid": "37761663",
+  "pmcid": "PMC10527959",
+  "doi_url": "https://doi.org/10.3390/e25091364",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37761663/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10527959/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Entropy (Basel, Switzerland) (2023)",
+  "impact_factor": 2.1,
+  "doi": "10.3390/e25091364",
+  "title_en": "Entropy-Based Multifractal Testing of Heart Rate Variability during Cognitive-Autonomic Interplay.",
+  "title_ja": "認知-自律神経相互作用時における心拍変動のエントロピーに基づくマルチフラクタル検定",
+  "tags": [
+    "multifractal analysis",
+    "Shannon entropy",
+    "heart rate variability",
+    "cognitive-autonomic interplay"
+  ],
+  "summary": {
+    "problem": "従来のDFAベースのマルチフラクタル検定に対し、ビン確率のシャノンエントロピーに基づく直接的アプローチを用いて、認知負荷時の心拍変動複雑性を精緻に特徴づけられるかが不明であった点。",
+    "solution_and_method": "Chhabra-Jensen法（1989）を適用し、健常学生28名の安静時および3種の認知課題（Stroop、Stop-signal、Go/No-go）中のRR間隔増分系列から特異性スペクトル $f(\\alpha)$ を算出、全幅（MF）、大変動幅（MFlarge）、小変動幅（MFsmall）を抽出して解析した。",
+    "formula_block": "$$\\Delta \\alpha = \\alpha_{\\max} - \\alpha_{\\min}, \\quad MF_{\\text{large}} = \\alpha_0 - \\alpha_{q+}, \\quad MF_{\\text{small}} = \\alpha_{q-} - \\alpha_0$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37761663</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/e25091364</text>\n</svg>",
+    "key_results": "ストループ課題実行時には全体スペクトル幅（MF）に固有のシグネチャが観察され、ゴー/ノーゴー課題時には大変動成分を反映するMFlargeが特異的な変化を示した。",
+    "discussion_and_implications": "エントロピーに基づくマルチフラクタル指標は、認知制御の種類に応じた自律神経-心血管ダイナミクスの異なるスケール応答を分離可能であり、分布エントロピー等と相補的な動的バイオマーカーとなる。",
+    "relevance_to_my_research": "点過程モデルにおける局所増分フラクタル次元の追跡や、リザーバ状態空間のマルチフラクタル性評価、自律神経反射を考慮した非線形制御の入力特徴量として活用可能。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37761663</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/e25091364</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Entropy-based and fractal-based metrics derived from heart rate variability (HRV) have enriched the way cardiovascular dynamics can be described in terms of complexity. The most commonly used multifractal testing, a method using q moments to explore a range of fractal scaling in small-sized and large-sized fluctuations, is based on detrended fluctuation analysis, which examines the power-law relationship of standard deviation with the timescale in the measured signal. A more direct testing of a multifractal structure exists based on the Shannon entropy of bin (signal subparts) proportion. This work aims to reanalyze HRV during cognitive tasks to obtain new markers of HRV complexity provided by entropy-based multifractal spectra using the method proposed by Chhabra and Jensen in 1989. Inter-beat interval durations (RR) time series were obtained in 28 students comparatively in baseline (viewing a video) and during three cognitive tasks: Stroop color and word task, stop-signal, and go/no-go. The new HRV estimators were extracted from the f/α singularity spectrum of the RR magnitude increment series, established from q-weighted stable (log-log linear) power laws, namely: (i) the whole spectrum width (MF) calculated as αmax - αmin; the specific width representing large-sized fluctuations (MFlarge) calculated as α0 - αq+; and small-sized fluctuations (MFsmall) calculated as αq- - α0. As the main results, cardiovascular dynamics during Stroop had a specific MF signature while MFlarge was rather specific to go/no-go. The way these new HRV markers could represent different aspects of a complete picture of the cognitive-autonomic interplay is discussed, based on previously used entropy- and fractal-based markers, and the introduction of distribution entropy (DistEn), as a marker recently associated specifically with complexity in the cardiovascular control.",
+            "ja": "心拍変動（HRV）から得られるエントロピー指標およびフラクタル指標は、心血管ダイナミクスを複雑性の観点から記述する方法を豊かにしてきた。小規模および大規模な変動におけるフラクタルスケーリングの範囲を探索するためにq次モーメントを用いる最も一般的に使用されるマルチフラクタル検定は、トレンド除去変動解析（DFA）に基づいており、測定信号の時間スケールと標準偏差のべき乗則関係を調べる。ビン（信号の小区間）比率のシャノンエントロピーに基づく、マルチフラクタル構造のより直接的な検定が存在する。本研究は、ChhabraとJensenによって1989年に提唱された手法を用いたエントロピーに基づくマルチフラクタルスペクトルによって得られるHRV複雑性の新規マーカーを取得するために、認知課題中のHRVを再解析することを目的とする。学生28名を対象に、ベースライン（動画視聴）時と3つの認知課題（ストループ色・単語課題、ストップシグナル、ゴー/ノーゴー）時において心拍間隔（RR）時系列を比較取得した。新規HRV推定器は、q重み付けされた安定な（両対数線形）べき乗則から確立されたRRマグニチュード増分系列のf/α特異性スペクトルから抽出された。具体的には、(i) αmax - αmin として計算される全スペクトル幅（MF）、(ii) α0 - αq+ として計算される大規模変動を表す比幅（MFlarge）、および (iii) αq- - α0 として計算される小規模変動（MFsmall）である。主な結果として、ストループ課題中の心血管ダイナミクスは特異的なMFシグネチャを示し、一方でMFlargeはゴー/ノーゴー課題に対して比較的多層的に特異的であった。これらの新しいHRVマーカーが認知-自律神経相互作用の全体像の異なる側面をどのように表現し得るかについて、従来使用されてきたエントロピーおよびフラクタルベースのマーカーや、心血管制御における複雑性に特異的に関連するマーカーとして最近導入された分布エントロピー（DistEn）に基づき議論する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "multifractal testing": {
+      "ipa": "/ˌmʌltiˈfræktəl ˈtɛstɪŋ/",
+      "pos": "noun",
+      "ja": "マルチフラクタル検定",
+      "nuance": "単一のフラクタル次元ではなく、局所特異性の広がり（スペクトル）を評価する手法。"
+    },
+    "singularity spectrum": {
+      "ipa": "/ˌsɪŋɡjʊˈlærɪti ˈspɛktrəm/",
+      "pos": "noun",
+      "ja": "特異性スペクトル（f(α)スペクトル）",
+      "nuance": "時系列の特異点強度αとそのフラクタル次元f(α)の関係を表す曲線。"
+    },
+    "cognitive-autonomic interplay": {
+      "ipa": "/ˈkɒɡnɪtɪv-ˌɔːtəˈnɒmɪk ˈɪntərpleɪ/",
+      "pos": "noun",
+      "ja": "認知-自律神経相互作用",
+      "nuance": "認知負荷や中枢の意思決定タスクが末梢自律神経調節に及ぼす動的相互干渉。"
+    },
+    "distribution entropy": {
+      "ipa": "/ˌdɪstrɪˈbjuːʃən ˈɛntrəpi/",
+      "pos": "noun",
+      "ja": "分布エントロピー（DistEn）",
+      "nuance": "状態空間ベクトルの距離分布の全情報を利用して複雑性を評価する非線形指標。"
+    },
+    "magnitude increment series": {
+      "ipa": "/ˈmæɡnɪtjuːd ˈɪŋkrɪmənt ˈsɪəriːz/",
+      "pos": "noun",
+      "ja": "振幅増分時系列",
+      "nuance": "連続するサンプルの差分（変動量）の絶対値や強度で構成される時系列。"
+    }
+  }
+}

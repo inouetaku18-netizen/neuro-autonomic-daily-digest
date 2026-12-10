@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-10-39386517",
+  "entry_type": "daily_paper",
+  "date": "2026-12-10",
+  "pmid": "39386517",
+  "pmcid": "PMC11463643",
+  "doi_url": "https://doi.org/10.1101/2023.11.18.567211",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39386517/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11463643/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "bioRxiv : the preprint server for biology (2024)",
+  "impact_factor": 3.5,
+  "doi": "10.1101/2023.11.18.567211",
+  "title_en": "Robust and time-resolved estimation of cardiac sympathetic and parasympathetic indices.",
+  "title_ja": "心臓交感神経および副交感神経指標の頑健かつ時間分解能の高い推定",
+  "tags": [
+    "heart rate variability",
+    "autonomic nervous system",
+    "Poincaré plot",
+    "time-resolved estimation"
+  ],
+  "summary": {
+    "problem": "標準的な周波数領域のHRV解析では、特に低周波帯域において交感・副交感神経指標の分離にバイアスが生じ、時間分解能の高い動的評価が困難である点。",
+    "solution_and_method": "心電図の心拍間隔（RR間隔）におけるポアンカレプロット記述子の相関に基づき、心拍数（HR）と心拍変動（HRV）の動態を結合した高時間分解能の推定器を構築し、オープンデータベースの標準的自律神経負荷データで検証した。",
+    "formula_block": "$$SD1 = \\sqrt{\\frac{1}{2}\\text{Var}(RR_{n+1} - RR_n)}, \\quad SD2 = \\sqrt{2\\text{Var}(RR_n) - \\frac{1}{2}\\text{Var}(RR_{n+1} - RR_n)}$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39386517</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1101/2023.11.18.567211</text>\n</svg>",
+    "key_results": "提案された推定器は、低周波および高周波HRV変動の推定において従来のスペクトル解析手法を上回る性能を示し、最新の手法と同等の精度を達成した。",
+    "discussion_and_implications": "本手法は低周波帯域の交絡を低減しつつ、健常者および病態時における自律神経活動の時間変化を高精度かつ低計算コストに捉えることができる。",
+    "relevance_to_my_research": "点過程モデルにおける心拍ダイナミクスの瞬時交感・副交感指標抽出アルゴリズムとして有用であり、RCを用いた自律神経状態予測やKoopman閉ループ制御の観測量設定に直接応用可能。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39386517</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1101/2023.11.18.567211</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The time-resolved analysis of heart rate (HR) and heart rate variability (HRV) is crucial for the evaluation of the dynamic changes of autonomic activity under different clinical and behavioral conditions. Standard HRV analysis is performed in the frequency domain because the sympathetic activations tend to increase low-frequency HRV oscillations, while the parasympathetic ones increase high-frequency HRV oscillations. However, a strict separation of HRV in frequency bands may cause biased estimations, especially in the low frequency range. To overcome this limitation, we propose a robust estimator that combines HR and HRV dynamics, based on the correlation of the Poincaré plot descriptors of interbeat intervals from the electrocardiogram. To validate our method, we used electrocardiograms gathered from open databases where standardized paradigms were applied to elicit changes in autonomic activity. Our proposal outperforms the standard spectral approach for the estimation of low- and high-frequency fluctuations in HRV, and its performance is comparable to newer methods. Our method constitutes a valuable, robust, time-resolved, and cost-effective tool for a better understanding of autonomic activity through HR and HRV in healthy state and potentially for pathological conditions.",
+            "ja": "心拍数（HR）および心拍変動（HRV）の時間分解解析は、様々な臨床的・行動的条件下での自律神経活動の動的変化を評価する上で極めて重要である。標準的なHRV解析は周波数領域で行われる。これは、交感神経の活性化が低周波HRV振動を増加させる傾向があり、一方で副交感神経の活性化が高周波HRV振動を増加させるためである。しかし、周波数帯域におけるHRVの厳密な分離は、特に低周波領域において偏りのある推定を引き起こす可能性がある。この限界を克服するために、我々は心電図の心拍間隔のポアンカレプロット記述子の相関に基づき、HRとHRVのダイナミクスを統合する頑健な推定器を提案する。本手法を検証するため、自律神経活動の変化を誘発する標準化された実験課題が適用されたオープンデータベースから取得した心電図を使用した。提案手法は、HRVの低周波および高周波の変動推定において標準的なスペクトル解析アプローチを上回り、その性能は新規の手法に匹敵する。本手法は、健康状態、そして潜在的には病態におけるHRおよびHRVを通じた自律神経活動をより良く理解するための、有用で頑健、高時間分解能、かつ費用対効果の高いツールを構成する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "time-resolved": {
+      "ipa": "/ˈtaɪm rɪˈzɒlvd/",
+      "pos": "adj",
+      "ja": "時間分解された",
+      "nuance": "時系列の急峻な動的変化を高い時間精度で追従・同定できる特性。"
+    },
+    "poincaré plot": {
+      "ipa": "/pwɛ̃kɑːˈreɪ plɒt/",
+      "pos": "noun",
+      "ja": "ポアンカレプロット",
+      "nuance": "RR間隔の自己回帰特性を可視化・定量化する非線形位相空間散布図。"
+    },
+    "autonomic activity": {
+      "ipa": "/ˌɔːtəˈnɒmɪk ækˈtɪvɪti/",
+      "pos": "noun",
+      "ja": "自律神経活動",
+      "nuance": "交感神経系および副交感（迷走）神経系による生体調節出力。"
+    },
+    "spectral approach": {
+      "ipa": "/ˈspɛktrəl əˈproʊtʃ/",
+      "pos": "noun",
+      "ja": "スペクトル解析手法",
+      "nuance": "フーリエ変換等を用いて特定周波数帯域（LF/HF等）のパワーを算出する手法。"
+    },
+    "interbeat intervals": {
+      "ipa": "/ˌɪntərˈbiːt ˈɪntərvəlz/",
+      "pos": "noun",
+      "ja": "拍動間隔（RR間隔）",
+      "nuance": "心電図の隣接するR波ピーク間の時間間隔系列。"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-10-35533963",
+  "entry_type": "daily_paper",
+  "date": "2026-12-10",
+  "pmid": "35533963",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1016/j.neuroscience.2022.04.025",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35533963/",
+  "pmc_url": "",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Neuroscience (2022)",
+  "impact_factor": 3.0,
+  "doi": "10.1016/j.neuroscience.2022.04.025",
+  "title_en": "Low frequency oscillations drive EEG's complexity changes during wakefulness and sleep.",
+  "title_ja": "低周波振動が覚醒および睡眠中における脳波の複雑性変化を駆動する",
+  "tags": [
+    "EEG complexity",
+    "sleep-wake cycle",
+    "low-frequency oscillations",
+    "cortical scales"
+  ],
+  "summary": {
+    "problem": "徐波睡眠中に脳波の複雑性が低下することは知られているが、皮質の神経振動がこれらの複雑性変動をどのように形成しているのかが未解明であった点。",
+    "solution_and_method": "自由行動下のラットを対象に、微視的、中間的、巨視的スケールの神経記録を用い、デルタ・シータ・シグマ帯域などの周波数成分が複雑性推定値に与える影響をマルチスケールで解析した。",
+    "formula_block": "$$L = -\\sum_{i} p_i \\log p_i$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35533963</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.neuroscience.2022.04.025</text>\n</svg>",
+    "key_results": "デルタ、シータ、シグマ帯域を含む低周波スペクトルが睡眠・覚醒状態の複雑性変化を駆動しており、微小・メソ・マクロ記録の全スケールで複雑性変動が再現された。また、レム睡眠中における感覚運動領域間のデカップリングなど、新皮質全体の同期パターンが低周波帯域により明らかになった。",
+    "discussion_and_implications": "脳波の低周波振動は神経細胞集団パターンから発生し、異なる皮質スケールを横断して睡眠・覚醒状態の動的複雑性を決定づける決定的な要因である。",
+    "relevance_to_my_research": "点過程モデルやリザーバ計算（RC）において、神経スパイクから皮質局所・マクロ脳波の複雑性（低周波ダイナミクス）へのマッピングをモデル化し、Koopman作用素による低周波モードの同定に応用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35533963</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.neuroscience.2022.04.025</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Recently, the sleep-wake states have been analysed using novel complexity measures, complementing the classical analysis of EEGs by frequency bands. This new approach consistently shows a decrease in EEG's complexity during slow-wave sleep, yet it is unclear how cortical oscillations shape these complexity variations. In this work, we analyse how the frequency content of brain signals affects the complexity estimates in freely moving rats. We find that the low-frequency spectrum - including the Delta, Theta, and Sigma frequency bands - drives the complexity changes during the sleep-wake states. This happens because low-frequency oscillations emerge from neuronal population patterns, as we show by recovering the complexity variations during the sleep-wake cycle from micro, meso, and macroscopic recordings. Moreover, we find that the lower frequencies reveal synchronisation patterns across the neocortex, such as a sensory-motor decoupling that happens during REM sleep. Overall, our works shows that EEG's low frequencies are critical in shaping the sleep-wake states' complexity across cortical scales.",
+            "ja": "近年、従来の周波数帯域による脳波解析を補完するものとして、新規な複雑性指標を用いて睡眠・覚醒状態が解析されている。この新しいアプローチは、徐波睡眠中に脳波の複雑性が低下することを一貫して示しているが、皮質振動がこれらの複雑性変動をどのように形成しているのかは不明である。本研究では、自由行動下のラットにおいて、脳信号の周波数成分が複雑性の推定値にどのように影響を与えるかを解析する。デルタ、シータ、シグマ周波数帯を含む低周波スペクトルが、睡眠・覚醒状態における複雑性の変化を駆動していることが見出された。これは、微小（micro）、中間（meso）、およびマクロ（macro）スケールの記録から睡眠・覚醒サイクル中の複雑性変動を再現して示したように、低周波振動が神経細胞集団の活動パターンから生じるために起こる。さらに、より低い周波数は、レム睡眠中に生じる感覚運動デカップリング（脱結合）など、新皮質全体にわたる同期パターンを明らかにすることが分かった。全体として本研究は、脳波の低周波成分が、皮質の各スケールを横断して睡眠・覚醒状態の複雑性を形成する上で極めて重要であることを示している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "complexity measures": {
+      "ipa": "/kəmˈplɛksɪti ˈmɛʒərz/",
+      "pos": "noun",
+      "ja": "複雑性指標",
+      "nuance": "脳波などの生体信号の乱雑さや非線形自由度を定量化する情報統計尺度。"
+    },
+    "slow-wave sleep": {
+      "ipa": "/sloʊ-weɪv sliːp/",
+      "pos": "noun",
+      "ja": "徐波睡眠",
+      "nuance": "高振幅デルタ波を特徴とし、情報複雑性が低下する深睡眠段階。"
+    },
+    "neuronal population": {
+      "ipa": "/ˈnjʊərɒnəl ˌpɒpjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "神経細胞集団",
+      "nuance": "多数のニューロンが集団として協調・同期発火する単位。"
+    },
+    "sensory-motor decoupling": {
+      "ipa": "/ˈsɛnsəri-ˈmoʊtər diːˈkʌplɪŋ/",
+      "pos": "noun",
+      "ja": "感覚運動デカップリング（脱結合）",
+      "nuance": "感覚野と運動野の機能的同期・情報伝達が切断・低下する現象。"
+    },
+    "macroscopic recordings": {
+      "ipa": "/ˌmækrəˈskɒpɪk rɪˈkɔːrdɪŋz/",
+      "pos": "noun",
+      "ja": "巨視的記録",
+      "nuance": "頭皮脳波や広範皮質電位など、大規模な神経回路活動を捉える計測。"
+    }
+  }
+}
