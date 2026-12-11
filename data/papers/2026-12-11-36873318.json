@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-11-36873318",
+  "entry_type": "daily_paper",
+  "date": "2026-12-11",
+  "pmid": "36873318",
+  "pmcid": "PMC9975011",
+  "doi_url": "https://doi.org/10.1016/j.hroo.2022.12.001",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36873318/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9975011/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Heart rhythm O2 (2023)",
+  "impact_factor": 3.5,
+  "doi": "10.1016/j.hroo.2022.12.001",
+  "title_en": "Low-level tragus stimulation improves autoantibody-induced hyperadrenergic postural tachycardia syndrome in rabbits.",
+  "title_ja": "低強度耳珠刺激はウサギにおける自己抗体誘発性高アドレナリン作動性体位性頻脈症候群を改善する",
+  "tags": [
+    "体位性頻脈症候群",
+    "耳珠刺激",
+    "迷走神経刺激",
+    "心拍変動周波数解析"
+  ],
+  "summary": {
+    "problem": "抗アドレナリン受容体自己抗体による交感神経過緊張と炎症を伴う体位性起立性頻脈症候群（POTS）に対する低侵襲な神経調節治療の有効性が検証されていなかった。",
+    "solution_and_method": "α1およびβ1アドレナリン受容体ペプチドで共免疫したウサギモデルに対し、4週間の連日経皮的低強度耳珠刺激（LLTS）を実施し、チルト試験による自律神経機能（HRVパワースペクトル解析）および炎症性サイトカインを評価した。",
+    "formula_block": "$$\\text{LF/HF Ratio} = \\frac{P_{\\text{LF}} (0.04 - 0.15\\,\\text{Hz})}{P_{\\text{HF}} (0.15 - 0.40\\,\\text{Hz})}$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36873318</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.hroo.2022.12.001</text>\n</svg>",
+    "key_results": "免疫後ウサギでは血圧変化なしに起立時心拍数が著増し、LFパワーおよびLF/HF比の増加、HFパワーの低下、炎症性サイトカインの増加が認められた。4週間のLLTSにより起立性頻脈が抑制され、アセチルコリン分泌亢進とLF/HF比低下による交感・迷走神経バランスの改善、炎症性サイトカインの低下が得られた（抗体価自体は不変）。",
+    "discussion_and_implications": "LLTSは自己抗体そのものを直ちに減衰させずとも、迷走神経刺激を介してアセチルコリン放出を促し、心臓自律神経アンバランスと炎症反応を抑制するPOTSの有望な非侵襲的ニューロモデュレーション治療となり得る。",
+    "relevance_to_my_research": "末梢の経皮迷走神経刺激による心拍変動スペクトル（LF/HF）制御および閉ループ自律神経フィードバック制御系の構築において直接的なパラメータ根拠となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 36873318</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.hroo.2022.12.001</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[BACKGROUND] Recent studies have demonstrated that antiadrenergic autoantibodies are involved in the pathophysiology of postural orthostatic tachycardia syndrome (POTS).\n\n[OBJECTIVE] The purpose of this study was to test the hypothesis that transcutaneous low-level tragus stimulation (LLTS) ameliorates autoantibody-induced autonomic dysfunction and inflammation in a rabbit model of autoimmune POTS.\n\n[METHODS] Six New Zealand white rabbits were co-immunized with peptides from the α1-adrenergic and β1-adrenergic receptors to produce sympathomimetic antibodies. The tilt test was performed on conscious rabbits before immunization, 6 weeks after immunization, and 10 weeks after immunization with 4-week daily LLTS treatment. Each rabbit served as its own control.\n\n[RESULTS] An enhanced postural heart rate increase in the absence of significant change in blood pressure was observed in immunized rabbits, confirming our previous report. Power spectral analysis of heart rate variability during the tilt test showed a predominance of sympathetic over parasympathetic activity in immunized rabbits as reflected by markedly increased low-frequency power, decreased high-frequency power, and increased low-to-high-frequency ratio. Serum inflammatory cytokines were also significantly increased in immunized rabbits. LLTS suppressed the postural tachycardia, improved the sympathovagal balance with increased acetylcholine secretion, and attenuated the inflammatory cytokine expression. Antibody production and activity were confirmed with in vitro assays, and no antibody suppression by LLTS was found in this short-term study.\n\n[CONCLUSION] LLTS improves cardiac autonomic imbalance and inflammation in a rabbit model of autoantibody-induced hyperadrenergic POTS, suggesting that LLTS may be used as a novel neuromodulation therapy for POTS.",
+            "ja": "【背景】最近の研究により、抗アドレナリン自己抗体が体位性起立性頻脈症候群（POTS）の病態生理に関与していることが示されている。【目的】本研究の目的は、経皮的低強度耳珠刺激（LLTS）が自己免疫性POTSウサギモデルにおける自己抗体誘発性の自律神経機能障害および炎症を改善するという仮説を検証することであった。【方法】6羽のニュージーランド白ウサギにα1アドレナリン受容体およびβ1アドレナリン受容体由来のペプチドを共免疫し、交感神経作動性抗体を産生させた。免疫前、免疫後6週、および4週間の連日LLTS治療を施した免疫後10週において、覚醒下のウサギに対してチルト試験を実施した。各ウサギは自己対照として機能した。【結果】血圧の有意な変化を伴わない体位変換時の心拍数上昇の増強が免疫ウサギにおいて観察され、過去の報告が確認された。チルト試験中の心拍変動のパワースペクトル解析では、顕著に増加した低周波パワー、減少した高周波パワー、および増加した低周波/高周波比に反映されるように、免疫ウサギにおいて副交感神経活性に対する交感神経活性の優位性が示された。血清炎症性サイトカインも免疫ウサギにおいて有意に増加した。LLTSは体位性頻脈を抑制し、アセチルコリン分泌の増加とともに交感神経・迷走神経バランスを改善し、炎症性サイトカインの発現を減弱させた。抗体産生および活性はin vitroアッセイで確認され、この短期研究ではLLTSによる抗体産生の抑制は認められなかった。【結論】LLTSは自己抗体誘発性高アドレナリン作動性POTSウサギモデルにおいて心臓自律神経の不均衡と炎症を改善し、LLTSがPOTSの新規神経調節療法として利用できる可能性を示唆している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "postural orthostatic tachycardia syndrome": {
+      "ipa": "ˈpɒstʃərəl ˌɔːθəʊˈstætɪk ˌtækiˈkɑːdiə ˈsɪndrəʊm",
+      "pos": "noun",
+      "ja": "体位性起立性頻脈症候群",
+      "nuance": "起立時に血圧低下を伴わずに過剰な心拍数増加を呈する自律神経障害"
+    },
+    "tragus stimulation": {
+      "ipa": "ˈtreɪɡəs ˌstɪmjuˈleɪʃn",
+      "pos": "noun",
+      "ja": "耳珠刺激",
+      "nuance": "耳介の耳珠部に分布する迷走神経耳介枝を経皮的に電気刺激する手技"
+    },
+    "hyperadrenergic": {
+      "ipa": "ˌhaɪpərəˌdrinəˈdʒɪk",
+      "pos": "adj",
+      "ja": "高アドレナリン作動性の",
+      "nuance": "交感神経活動や血中カテコールアミンが異常に高進している状態"
+    },
+    "sympathovagal balance": {
+      "ipa": "ˌsɪmpəθoʊˈveɪɡəl ˈbæləns",
+      "pos": "noun",
+      "ja": "交感神経・迷走神経バランス",
+      "nuance": "自律神経系における交感神経活動と副交感神経（迷走神経）活動の拮抗的均衡状態"
+    },
+    "acetylcholine": {
+      "ipa": "əˌsiːtəlˈkoʊliːn",
+      "pos": "noun",
+      "ja": "アセチルコリン",
+      "nuance": "副交感神経末端から放出される代表的な神経伝達物質"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-11-37445389",
+  "entry_type": "daily_paper",
+  "date": "2026-12-11",
+  "pmid": "37445389",
+  "pmcid": "PMC10342619",
+  "doi_url": "https://doi.org/10.3390/jcm12134355",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37445389/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10342619/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Journal of clinical medicine (2023)",
+  "impact_factor": 3.0,
+  "doi": "10.3390/jcm12134355",
+  "title_en": "Heart Rate Variability for Outcome Prediction in Intracerebral and Subarachnoid Hemorrhage: A Systematic Review.",
+  "title_ja": "脳内出血およびクモ膜下出血における転帰予測のための心拍変動解析：系統的レビュー",
+  "tags": [
+    "心拍変動解析",
+    "脳内出血",
+    "クモ膜下出血",
+    "非線形エントロピー"
+  ],
+  "summary": {
+    "problem": "脳内出血およびクモ膜下出血において、心拍変動解析が機能的予後、死亡率、心血管合併症、二次性脳損傷の予測バイオマーカーとしてどの程度臨床的エビデンスを有しているかが体系的に整理されていなかった。",
+    "solution_and_method": "文献検索により19件の重要研究を抽出し、線形時間領域指標、周波数領域指標、および非線形エントロピーアプローチに基づく心拍記録・解析手法と各種臨床転帰との関連性を体系的にレビューした。",
+    "formula_block": "$$SampEn(m, r, N) = -\\ln\\left(\\frac{A^{m+1}(r)}{B^m(r)}\\right)$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37445389</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/jcm12134355</text>\n</svg>",
+    "key_results": "文献検索から19件の重要研究が同定された。心拍変動の低下は不良な機能的予後および死亡率と一貫して関連していたが、心血管合併症および二次性脳損傷との関連に関しては結果にばらつきがあり一定の結論に至らなかった。",
+    "discussion_and_implications": "心拍変動は頭蓋内出血性病態における死亡率や長期機能予後の有用な予測指標となるが、合併症発症の予測にはさらなる標準化や詳細な検討が必要である。",
+    "relevance_to_my_research": "脳卒中急性期における自律神経破綻を点過程や非線形エントロピーを用いてモデル化する際、死亡・予後予測に資する特徴量設計の臨床的根拠となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37445389</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3390/jcm12134355</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "This systematic review presents clinical evidence on the association of heart rate variability with outcome prediction in intracerebral and subarachnoid hemorrhages. The literature search led to the retrieval of 19 significant studies. Outcome prediction included functional outcome, cardiovascular complications, secondary brain injury, and mortality. Various aspects of heart rate recording and analysis, based on linear time and frequency domains and a non-linear entropy approach, are reviewed. Heart rate variability was consistently associated with poor functional outcome and mortality, while controversial results were found regarding the association between heart rate variability and secondary brain injury and cardiovascular complications.",
+            "ja": "本系統的レビューは、脳内出血およびクモ膜下出血における転帰予測と心拍変動との関連に関する臨床的エビデンスを提示する。文献検索により19件の重要研究が抽出された。転帰予測には機能的予後、心血管合併症、二次性脳損傷、死亡率が含まれていた。線形時間領域および周波数領域、ならびに非線形エントロピーアプローチに基づく心拍記録および解析の多様な側面が概説されている。心拍変動は不良な機能的予後および死亡率と一貫して関連していた一方、二次性脳損傷および心血管合併症との関連については議論の分かれる結果が見出された。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "systematic review": {
+      "ipa": "ˌsɪstəˈmætɪk rɪˈvjuː",
+      "pos": "noun",
+      "ja": "系統的レビュー",
+      "nuance": "網羅的かつ構造化された手法で既存研究を収集・評価する総説形式"
+    },
+    "intracerebral hemorrhage": {
+      "ipa": "ˌɪntrəsəˈriːbrəl ˈhemərɪdʒ",
+      "pos": "noun",
+      "ja": "脳内出血",
+      "nuance": "脳実質内への出血を伴う急性脳卒中病態"
+    },
+    "subarachnoid hemorrhage": {
+      "ipa": "ˌsʌbəˈræknɔɪd ˈhemərɪdʒ",
+      "pos": "noun",
+      "ja": "クモ膜下出血",
+      "nuance": "脳表のクモ膜下腔に出血が生じる重篤な疾患"
+    },
+    "entropy": {
+      "ipa": "ˈentrəpi",
+      "pos": "noun",
+      "ja": "エントロピー",
+      "nuance": "時系列データの複雑性や不規則性を定量化する非線形指標"
+    },
+    "functional outcome": {
+      "ipa": "ˈfʌŋkʃənl ˈaʊtkʌm",
+      "pos": "noun",
+      "ja": "機能的予後",
+      "nuance": "発症後の身体機能や日常生活自立度の回復度合い"
+    }
+  }
+}
