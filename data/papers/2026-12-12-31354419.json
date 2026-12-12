@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-12-31354419",
+  "entry_type": "daily_paper",
+  "date": "2026-12-12",
+  "pmid": "31354419",
+  "pmcid": "PMC6637318",
+  "doi_url": "https://doi.org/10.3389/fnins.2019.00710",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31354419/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6637318/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Frontiers in neuroscience (2019)",
+  "impact_factor": 4.3,
+  "doi": "10.3389/fnins.2019.00710",
+  "title_en": "Heart Rate Variability and Cognitive Function: A Systematic Review.",
+  "title_ja": "心拍変動と認知機能：系統的レビュー",
+  "tags": [
+    "Heart rate variability",
+    "Cognitive function",
+    "Autonomic nervous system",
+    "Systematic review"
+  ],
+  "summary": {
+    "problem": "自律神経機能不全が認知障害に先行して出現する可能性が示唆されているが、HRV指標と各種認知機能領域との詳細な関連性は不明確であった。",
+    "solution_and_method": "PRISMA声明に準拠し、重大な身体・精神疾患や認知症、脳卒中等を有しない被験者を対象とした20件の研究（計19,431名）を抽出・選定し、事前定義した7つの認知領域とHRVとの関連を系統的にレビューした。",
+    "formula_block": "$$\\text{RMSSD} = \\sqrt{\\frac{1}{N-1} \\sum_{i=1}^{N-1} (RR_{i+1} - RR_i)^2}$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 31354419</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fnins.2019.00710</text>\n</svg>",
+    "key_results": "交感神経活動の亢進および副交感神経活動の低下（迷走神経緊張の低下）は、検討された複数の認知領域における成績低下と関連していた。既存研究は特に実行機能領域に集中していた。",
+    "discussion_and_implications": "HRVは認知症や脳卒中のない集団における認知機能障害の有望な早期バイオマーカーであり、発症リスクを低減するための予防的アプローチとしての評価が推奨される。",
+    "relevance_to_my_research": "迷走神経・心臓自律神経活動の変容が高次脳認知機能の低下に先行するというエビデンスは、HRVを入力信号とする脳状態フィードバック制御システムの臨床的妥当性を直接支持する知見である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 31354419</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3389/fnins.2019.00710</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Background: Autonomic dysfunctions may precede the development of cognitive impairment, but the connection between these dimensions is unclear. This systematic review aims to analyze the relationship between heart rate variability (HRV) and cognitive functions. Methods: The review process was conducted according to the PRISMA-Statement. Restrictions were made, selecting the studies in English and published in peer-review journals, including at least one cognitive measure and presenting the measurement of HRV. Studies that included participants with medical conditions, dementia, psychiatric disorders, strokes, and traumatic brain injury were excluded. Twenty studies were selected, with a total of 19,431 participants. The results were divided into different cognitive domains determined a priori: global cognitive functioning, attention, processing speed, executive functions, memory, language and visuospatial skills. Results: Both increased sympathetic activity and decreased parasympathetic activity seem to be associated with a worse performance in the cognitive domains considered, in the absence of dementia and severe cardiovascular diseases or other medical and psychiatric diseases. Conclusion: The results highlight the influence of the autonomic nervous system (ANS) in cognitive functioning. However, the marked interest facing toward a specific domain, i.e., the executive functions, and the relatively small number of the studies on this topic do not allow understanding better this relationship. Despite these limits, HRV could be considered a promising early biomarker of cognitive impairment in populations without dementia or stroke. This index should be evaluated within a preventative perspective to minimize the risk of developing cognitive impairment.",
+            "ja": "背景：自律神経機能不全は認知機能障害の発症に先行する可能性があるが、これらの次元間の関係は不明である。本系統的レビューは、心拍変動（HRV）と認知機能の関係を解析することを目的とする。方法：レビュー手順はPRISMA声明に従って実施された。英語で査読付き学術誌に掲載され、少なくとも1つの認知指標を含みHRVの測定値を提示している研究を選択する制限を設けた。医学的疾患、認知症、精神疾患、脳卒中、および外傷性脳損傷を有する参加者を含めた研究は除外した。合計19,431人の参加者を伴う20件の研究が選択された。結果は事前に決定された異なる認知領域（全般的認知機能、注意、処理速度、実行機能、記憶、言語、視空間認知）に分類された。結果：認知症や重度の心血管疾患、その他の医学的・精神的疾患がない状態において、交感神経活動の亢進と副交感神経活動の低下の双方が、検討された認知領域におけるより悪いパフォーマンスと関連しているようである。結論：結果は、認知機能における自律神経系（ANS）の影響を強調している。しかし、特定の領域（すなわち実行機能）に向けられた顕著な関心と、このテーマに関する比較的少ない研究数は、この関係をより深く理解することを妨げている。これらの限界にもかかわらず、HRVは認知症や脳卒中のない集団における認知機能障害の有望な早期バイオマーカーとみなされうる。この指標は、認知障害発症のリスクを最小限に抑えるための予防的観点から評価されるべきである。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "cognitive impairment": {
+      "ipa": "/ˈkɒɡnɪtɪv ɪmˈpeərmənt/",
+      "pos": "noun",
+      "ja": "認知機能障害",
+      "nuance": "記憶、実行機能、注意などの認知領域が正常範囲を超えて低下した状態。"
+    },
+    "systematic review": {
+      "ipa": "/ˌsɪstəˈmætɪk rɪˈvjuː/",
+      "pos": "noun",
+      "ja": "系統的レビュー / システマティックレビュー",
+      "nuance": "明確に定義された基準に基づき、網羅的文献検索と厳格な評価を行う総説手法。"
+    },
+    "executive functions": {
+      "ipa": "/ɪɡˈzɛkjətɪv ˈfʌŋkʃənz/",
+      "pos": "noun",
+      "ja": "実行機能 / 遂行機能",
+      "nuance": "目標達成のために思考や行動を計画・制御・柔軟に切り替える高次認知機能。"
+    },
+    "parasympathetic activity": {
+      "ipa": "/ˌpærəsɪmpəˈθɛtɪk ækˈtɪvɪti/",
+      "pos": "noun",
+      "ja": "副交感神経活動",
+      "nuance": "迷走神経を介して心拍数を減少させ心身を鎮静化する自律神経活動成分。"
+    },
+    "processing speed": {
+      "ipa": "/ˈprəʊsɛsɪŋ spiːd/",
+      "pos": "noun",
+      "ja": "処理速度",
+      "nuance": "認知課題を迅速かつ正確に遂行する能力を示す認知的指標。"
+    }
+  }
+}

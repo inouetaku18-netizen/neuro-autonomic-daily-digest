@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-12-37580342",
+  "entry_type": "daily_paper",
+  "date": "2026-12-12",
+  "pmid": "37580342",
+  "pmcid": "PMC10425345",
+  "doi_url": "https://doi.org/10.1038/s41598-023-40385-1",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37580342/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10425345/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Scientific reports (2023)",
+  "impact_factor": 3.8,
+  "doi": "10.1038/s41598-023-40385-1",
+  "title_en": "Revisiting nonlinearity of heart rate variability in healthy aging.",
+  "title_ja": "健康な加齢における心拍変動の非線形性の再考",
+  "tags": [
+    "Heart rate variability",
+    "Aging",
+    "Nonlinear dynamics",
+    "Surrogate data testing"
+  ],
+  "summary": {
+    "problem": "加齢に伴い生体信号の複雑性が低下するとされるが、高齢者のHRVにおいて非線形構造が残存するか、また年齢・性別・BMI・平均心拍数が非線形性にどう影響するかは検証が必要であった。",
+    "solution_and_method": "18歳から92歳までの健康な被験者1121名の公開HRV時系列データベースに対し、サロゲートデータ検定を適用して非線形情報の有無を判別し、臨床的因子（年齢、性別、BMI、平均心拍数）との関連を解析した。",
+    "formula_block": "$$H_0: x(t) = s(t) \\quad \\text{vs} \\quad H_1: x(t) = f(x(t-1), \\dots) + \\xi(t)$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37580342</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41598-023-40385-1</text>\n</svg>",
+    "key_results": "30歳以降において非線形時系列と判定される割合が有意に低下した（p < 0.01）。高BMIおよび高平均心拍数はより強い線形構造と関連し、女性は非線形情報の検出と関連していた。",
+    "discussion_and_implications": "HRVの非線形成分は加齢に伴って実際に減少することを示し、非線形解析結果を解釈する際に年齢だけでなく性別やBMI、平均心拍数などの共変量を考慮する必要性を提示している。",
+    "relevance_to_my_research": "心拍変動をクープマン作用素や非線形点過程で同定・制御する際、被験者の年齢やBMIによって線形近似の妥当性が大きく変化することを示唆しており、モデル構造選択の基準として重要。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37580342</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41598-023-40385-1</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Aging is commonly regarded as a physiological process in which the dynamic complexity of physiological time series and organ systems is gradually lost. This notion is derived from the identification of a decline of nonlinear measures with the advance of aging. However, additional research on cardiovascular control studied through heart rate variability (HRV), i.e., the instantaneous changes in heart rate, shows that despite the constriction of its statistical distribution, the nonlinear organization remains present in advanced age. Here, we used surrogate data testing to investigate the presence of nonlinear information in HRV time series from a publicly available database of 1121 healthy human subjects from 18 to 92 years old. We also studied the influence of basic clinical features, such as sex, body mass index (BMI), and mean heart rate (HR), on such nonlinear information. We found that the percentage of nonlinear time series after 30 years of age diminishes significantly (p < 0.01). Furthermore, larger BMI and HR are associated with the presence of more linear information in HRV, while the female sex is associated with the manifestation of nonlinear information. This work provides a common background for the contextualized interpretation of nonlinear testing and shows that the nonlinear content of HRV time series diminishes through aging.",
+            "ja": "加齢は一般に、生理学的時系列および器官系の動的複雑性が徐々に失われる生理学的プロセスとみなされている。この概念は、加齢の進行に伴う非線形指標の低下の特定に由来している。しかし、心拍変動（HRV）、すなわち心拍数の瞬間的な変化を通じて研究される心血管制御に関する追加の研究は、統計的分布の縮小にもかかわらず、高齢になっても非線形構造が存在し続けることを示している。ここでは、18歳から92歳までの1121人の健康な被験者の公開データベースからのHRV時系列における非線形情報の存在を調査するために、サロゲートデータ検定を使用した。また、性別、体格指数（BMI）、平均心拍数（HR）などの基本的な臨床的特徴がそのような非線形情報に及ぼす影響も研究した。30歳以降の非線形時系列の割合は有意に減少することを見出した（p < 0.01）。さらに、より大きなBMIとHRはHRVにおけるより多くの線形情報の存在と関連している一方、女性の性別は非線形情報の現れと関連している。本研究は、非線形検定の文脈に応じた解釈のための共通の基盤を提供し、HRV時系列の非線形成分が加齢を通じて減少することを示している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "heart rate variability": {
+      "ipa": "/hɑːrt reɪt ˌvɛəriəˈbɪlɪti/",
+      "pos": "noun",
+      "ja": "心拍変動（HRV）",
+      "nuance": "心拍周期（RR間隔）の経時的なゆらぎであり、自律神経機能の指標。"
+    },
+    "surrogate data testing": {
+      "ipa": "/ˈsʌrəɡɪt ˈdeɪtə ˈtɛstɪŋ/",
+      "pos": "noun",
+      "ja": "サロゲートデータ検定",
+      "nuance": "時系列の線形確率過程の帰無仮説を棄却し、決定論的非線形構造を証明する統計手法。"
+    },
+    "constriction": {
+      "ipa": "/kənˈstrɪkʃən/",
+      "pos": "noun",
+      "ja": "収縮 / 狭小化",
+      "nuance": "時系列の分散や確率分布の広がりが狭まる生理学的変化を指す。"
+    },
+    "nonlinear information": {
+      "ipa": "/ˌnɒnˈlɪniər ˌɪnfərˈmeɪʃən/",
+      "pos": "noun",
+      "ja": "非線形情報",
+      "nuance": "線形自己相関やパワースペクトルでは説明できない高次相関・決定論的ダイナミクス成分。"
+    },
+    "body mass index": {
+      "ipa": "/ˈbɒdi mæs ˈɪndɛks/",
+      "pos": "noun",
+      "ja": "体格指数（BMI）",
+      "nuance": "体重と身長から算出される肥満度指標であり、自律神経・心血管特性に影響を与える因子。"
+    }
+  }
+}

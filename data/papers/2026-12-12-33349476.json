@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-12-33349476",
+  "entry_type": "daily_paper",
+  "date": "2026-12-12",
+  "pmid": "33349476",
+  "pmcid": "PMC9744184",
+  "doi_url": "https://doi.org/10.1016/j.tins.2020.11.007",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33349476/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9744184/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Trends in neurosciences (2021)",
+  "impact_factor": 12.3,
+  "doi": "10.1016/j.tins.2020.11.007",
+  "title_en": "A Network Perspective on Sensorimotor Learning.",
+  "title_ja": "感覚運動学習におけるネットワークの視点",
+  "tags": [
+    "Sensorimotor learning",
+    "Neural networks",
+    "Synaptic plasticity",
+    "Multiscale dynamics"
+  ],
+  "summary": {
+    "problem": "シナプス単体の可塑性メカニズムは解明されてきたが、ニューロン集団およびシナプス集団の複雑な相互作用から行動に至るマクロな学習メカニズムを統合的に捉える枠組みが不足していた。",
+    "solution_and_method": "シナプス、ニューロン集団、行動という異なる空間・機能スケール間のギャップを架橋する概念的枠組み（ネットワーク的視点）を構築・提案した。",
+    "formula_block": "$$\\Delta W = f(\\mathbf{r}(t), \\mathbf{u}(t), \\mathbf{e}(t))$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33349476</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.tins.2020.11.007</text>\n</svg>",
+    "key_results": "単一シナプスの変化にとどまらず、集団ダイナミクスと行動スケールを橋渡しする感覚運動学習の指導原理が概念的枠組みとして体系化された。",
+    "discussion_and_implications": "本概念フレームワークは、マクロレベルでの学習原理を解明するための新たな理論的・実験的研究の基盤を提供する。",
+    "relevance_to_my_research": "シナプス・ニューロン集団から行動へのマルチスケール結合は、リザーバ計算（RC）やクープマン演算子による高次元神経動態から低次元行動制御の抽出フレームワークと理論的親和性が極めて高い。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33349476</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.tins.2020.11.007</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "What happens in the brain when we learn? Ever since the foundational work of Cajal, the field has made numerous discoveries as to how experience could change the structure and function of individual synapses. However, more recent advances have highlighted the need for understanding learning in terms of complex interactions between populations of neurons and synapses. How should one think about learning at such a macroscopic level? Here, we develop a conceptual framework to bridge the gap between the different scales at which learning operates, from synapses to neurons to behavior. Using this framework, we explore the principles that guide sensorimotor learning across these scales, and set the stage for future experimental and theoretical work in the field.",
+            "ja": "学習するとき、脳内では何が起きているのだろうか。カハールの先駆的な研究以来、この分野では経験が個々のシナプスの構造と機能をどのように変えうるかについて数多くの発見がなされてきた。しかし、より最近の進展は、ニューロンとシナプスの集団間の複雑な相互作用という観点から学習を理解する必要性を浮き彫りにしている。このような巨視的なレベルでの学習をどのように考えるべきであろうか。ここでは、シナプスからニューロン、行動に至るまで、学習が作用する異なるスケール間のギャップを埋めるための概念的枠組みを開発する。この枠組みを用いて、我々はこれらのスケールを横断して感覚運動学習を導く原理を探求し、この分野における将来の実験的および理論的研究のための舞台を整える。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "sensorimotor learning": {
+      "ipa": "/ˌsɛnsəriˈmoʊtər ˈlɜːrnɪŋ/",
+      "pos": "noun",
+      "ja": "感覚運動学習",
+      "nuance": "感覚入力情報と運動出力指令の対応関係を試行錯誤や経験により最適化する過程。"
+    },
+    "macroscopic": {
+      "ipa": "/ˌmækrəˈskɒpɪk/",
+      "pos": "adj",
+      "ja": "巨視的な / マクロな",
+      "nuance": "個々の要素ではなく、集団全体やシステム全体の振る舞いを指すスケール。"
+    },
+    "conceptual framework": {
+      "ipa": "/kənˈsɛptʃuəl ˈfreɪmwɜːrk/",
+      "pos": "noun",
+      "ja": "概念的枠組み",
+      "nuance": "実験観察や数理モデルを統合的に解釈・整理するための論理的体系。"
+    },
+    "bridge the gap": {
+      "ipa": "/brɪdʒ ðə ɡæp/",
+      "pos": "verb",
+      "ja": "隔たりを埋める / 橋渡しする",
+      "nuance": "ミクロとマクロなど異なるスケールや理論間の乖離を解消することを示す慣用表現。"
+    },
+    "plasticity": {
+      "ipa": "/plæˈstɪsɪti/",
+      "pos": "noun",
+      "ja": "可塑性",
+      "nuance": "シナプス伝達効率や神経回路結合強度が活動履歴に応じて持続的に変化する性質。"
+    }
+  }
+}

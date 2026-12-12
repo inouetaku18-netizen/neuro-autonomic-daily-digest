@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-12-37751054",
+  "entry_type": "daily_paper",
+  "date": "2026-12-12",
+  "pmid": "37751054",
+  "pmcid": "PMC10884068",
+  "doi_url": "https://doi.org/10.1007/s10548-023-01006-2",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37751054/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10884068/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Brain topography (2024)",
+  "impact_factor": 2.3,
+  "doi": "10.1007/s10548-023-01006-2",
+  "title_en": "Complexity Measures for EEG Microstate Sequences: Concepts and Algorithms.",
+  "title_ja": "脳波マイクロステート系列に対する複雑性指標：概念とアルゴリズム",
+  "tags": [
+    "EEG microstates",
+    "Lempel-Ziv complexity",
+    "Excess entropy",
+    "Sleep dynamics"
+  ],
+  "summary": {
+    "problem": "進行中の脳電気活動は多数の時間スケールで複雑なダイナミクスを示すが、マイクロステート系列の複雑性を定量化するアプローチの概念的分類や、統計的複雑性を表す余剰エントロピーの適用は未開拓であった。",
+    "solution_and_method": "温度制御された相転移をもつPottsモデルデータおよび覚醒時・ノンレム睡眠段階の脳波マイクロステート系列に対し、エントロピーレート、余剰エントロピー、Lempel-Ziv複雑性（LZC）、Hurst指数を算出し、1次マルコフサロゲートデータを用いて寄与する時間スケールを評価した。",
+    "formula_block": "$$E = \\lim_{L \\to \\infty} (H(L) - h \\cdot L)$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37751054</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s10548-023-01006-2</text>\n</svg>",
+    "key_results": "エントロピーレートとLZC（LZ-76アルゴリズム）はコルモゴロフ複雑性（短範囲相関）を測定し等価性を示した。余剰エントロピーとHurst指数は中間的なランダム性で最大となる統計的複雑性を記述した。深い睡眠段階ではコルモゴロフ複雑性が減少し統計的複雑性が増加した。重複を除去したジャンプ系列ではランダム性が増加し、長期相関は消失した。",
+    "discussion_and_implications": "LZCは結合エントロピーの算出を避けられる効率的なエントロピーレート推定器として有用であり、結合エントロピー推定は余剰エントロピーの同時取得が可能である。統計的複雑性指標は既存のマイクロステート解析を補完する有用なツールとなる。",
+    "relevance_to_my_research": "脳波マイクロステートのような離散状態系列の複雑性解析フレームワークは、心拍点過程のシンボル解析や、リザーバコンピューティングにおけるマクロ状態表現の複雑性・エントロピーレート評価に直接転用可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37751054</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s10548-023-01006-2</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "EEG microstate sequence analysis quantifies properties of ongoing brain electrical activity which is known to exhibit complex dynamics across many time scales. In this report we review recent developments in quantifying microstate sequence complexity, we classify these approaches with regard to different complexity concepts, and we evaluate excess entropy as a yet unexplored quantity in microstate research. We determined the quantities entropy rate, excess entropy, Lempel-Ziv complexity (LZC), and Hurst exponents on Potts model data, a discrete statistical mechanics model with a temperature-controlled phase transition. We then applied the same techniques to EEG microstate sequences from wakefulness and non-REM sleep stages and used first-order Markov surrogate data to determine which time scales contributed to the different complexity measures. We demonstrate that entropy rate and LZC measure the Kolmogorov complexity (randomness) of microstate sequences, whereas excess entropy and Hurst exponents describe statistical complexity which attains its maximum at intermediate levels of randomness. We confirmed the equivalence of entropy rate and LZC when the LZ-76 algorithm is used, a result previously reported for neural spike train analysis (Amigó et al., Neural Comput 16:717-736, https://doi.org/10.1162/089976604322860677 , 2004). Surrogate data analyses prove that entropy-based quantities and LZC focus on short-range temporal correlations, whereas Hurst exponents include short and long time scales. Sleep data analysis reveals that deeper sleep stages are accompanied by a decrease in Kolmogorov complexity and an increase in statistical complexity. Microstate jump sequences, where duplicate states have been removed, show higher randomness, lower statistical complexity, and no long-range correlations. Regarding the practical use of these methods, we suggest that LZC can be used as an efficient entropy rate estimator that avoids the estimation of joint entropies, whereas entropy rate estimation via joint entropies has the advantage of providing excess entropy as the second parameter of the same linear fit. We conclude that metrics of statistical complexity are a useful addition to microstate analysis and address a complexity concept that is not yet covered by existing microstate algorithms while being actively explored in other areas of brain research.",
+            "ja": "脳波（EEG）マイクロステート系列解析は、多くの時間スケールにわたって複雑なダイナミクスを示すことが知られている進行中の脳電気活動の特性を定量化する。本報告では、マイクロステート系列の複雑性の定量化における最近の進展を概説し、異なる複雑性の概念に関してこれらのアプローチを分類し、マイクロステート研究において未だ未開拓の量である余剰エントロピーを評価する。我々は、温度制御された相転移を有する離散統計力学モデルであるPottsモデルのデータを用いて、エントロピーレート、余剰エントロピー、Lempel-Ziv複雑性（LZC）、およびHurst指数を決定した。次に、覚醒時およびノンレム睡眠段階の脳波マイクロステート系列に同じ技術を適用し、1次マルコフサロゲートデータを使用して、どの時間スケールが異なる複雑性指標に寄与しているかを判定した。エントロピーレートとLZCはマイクロステート系列のコルモゴロフ複雑性（ランダム性）を測定するのに対し、余剰エントロピーとHurst指数は中程度のランダム性で最大値に達する統計的複雑性を記述することを実証する。LZ-76アルゴリズムを使用した際のエントロピーレートとLZCの等価性を確認したが、これは以前に神経スパイク列解析で報告された結果である（Amigó et al., Neural Comput 16:717-736, 2004）。サロゲートデータ解析により、エントロピーに基づく量とLZCは短範囲の時間的相関に焦点を当てているのに対し、Hurst指数は短時間および長時間の時間スケールを含むことが証明された。睡眠データの解析により、より深い睡眠段階はコルモゴロフ複雑性の低下と統計的複雑性の増加を伴うことが明らかになった。重複した状態が除去されたマイクロステートジャンプ系列は、より高いランダム性、より低い統計的複雑性、および長期相関の消失を示している。これらの手法の実用的な使用に関して、結合エントロピーの推定を回避する効率的なエントロピーレート推定法としてLZCを使用できることを示唆する一方、結合エントロピーを介したエントロピーレート推定には、同じ線形フィッティングの第2のパラメータとして余剰エントロピーを提供する利点がある。統計的複雑性の指標は、マイクロステート解析に対する有用な追加要素であり、脳研究の他の分野で活発に探索されている一方で既存のマイクロステートアルゴリズムではまだカバーされていない複雑性の概念に対処するものであると結論付ける。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "microstate": {
+      "ipa": "/ˈmaɪkroʊˌsteɪt/",
+      "pos": "noun",
+      "ja": "微小状態 / マイクロステート",
+      "nuance": "脳波トポグラフィにおいて一定期間安定して持続する準安定な電位空間パターンの単位。"
+    },
+    "excess entropy": {
+      "ipa": "/ɪkˈsɛs ˈɛntrəpi/",
+      "pos": "noun",
+      "ja": "余剰エントロピー",
+      "nuance": "過去の系列から未来の系列を予測するために共有される全情報量を示す統計的複雑性の指標。"
+    },
+    "surrogate data": {
+      "ipa": "/ˈsʌrəɡɪt ˈdeɪtə/",
+      "pos": "noun",
+      "ja": "サロゲートデータ",
+      "nuance": "原データの線形特性などを保持したまま非線形構造や高次相関を破壊した仮説検定用データ。"
+    },
+    "kolmogorov complexity": {
+      "ipa": "/kɔlˈmɔːɡərɔf kəmˈplɛksɪti/",
+      "pos": "noun",
+      "ja": "コルモゴロフ複雑性",
+      "nuance": "系列を生成する最小プログラムの長さで定義される、ランダム性の度合いを測る尺度。"
+    },
+    "joint entropy": {
+      "ipa": "/dʒɔɪnt ˈɛntrəpi/",
+      "pos": "noun",
+      "ja": "結合エントロピー",
+      "nuance": "複数の確率変数（または時間遅延ブロック）全体の不確実性を測る情報理論量。"
+    }
+  }
+}

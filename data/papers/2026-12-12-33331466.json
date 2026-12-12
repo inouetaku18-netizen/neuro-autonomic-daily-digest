@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-12-33331466",
+  "entry_type": "daily_paper",
+  "date": "2026-12-12",
+  "pmid": "33331466",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1590/0004-282X20200087",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33331466/",
+  "pmc_url": "",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Arquivos de neuro-psiquiatria (2020)",
+  "impact_factor": 1.9,
+  "doi": "10.1590/0004-282X20200087",
+  "title_en": "Heart rate variability as an autonomic biomarker in ischemic stroke.",
+  "title_ja": "虚血性脳卒中における自律神経バイオマーカーとしての心拍変動",
+  "tags": [
+    "Ischemic stroke",
+    "Heart rate variability",
+    "Brain-heart axis",
+    "Autonomic nervous system"
+  ],
+  "summary": {
+    "problem": "虚血性脳卒中後の自律神経機能不全は心合併症や高死亡率につながるが、中枢自律神経ネットワークと心血管系の相互作用およびその定量的評価法の整理が求められている。",
+    "solution_and_method": "中枢自律神経ネットワークと心血管系の相互作用モデル（脳-心臓軸）に基づき、虚血性脳卒中の急性期および慢性期におけるHRVパラメータの変化と予後予測価値に関する文献をレビュー・要約した。",
+    "formula_block": "$$\\text{LF/HF} = \\frac{P_{\\text{LF}}}{P_{\\text{HF}}}$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33331466</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1590/0004-282X20200087</text>\n</svg>",
+    "key_results": "虚血性脳卒中患者では急性期および慢性期の双方においてHRVパラメータが変化し、これらの指標が患者の予後予測に有用な値を有することが示された。",
+    "discussion_and_implications": "HRVは虚血性脳卒中における心臓自律神経調節の非侵襲的バイオマーカーとして機能し、脳心連関の病態把握と死亡リスク・予後予測に貢献する。",
+    "relevance_to_my_research": "脳卒中急性期・慢性期における心拍変動の変容は、中枢神経系入力と心血管点過程ダイナミクスを連立させた脳心結合モデリングの病態実証ターゲットとなる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33331466</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1590/0004-282X20200087</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Stroke is one of the leading causes of mortality and disability worldwide. Autonomic dysfunction after ischemic stroke is frequently associated with cardiac complications and high mortality. The brain-heart axis is a good model for understanding autonomic interaction between the autonomic central network and the cardiovascular system. Heart rate variability (HRV) analysis is a non-invasive approach for understanding cardiac autonomic regulation. In stroke patients, HRV parameters are altered in the acute and chronic stages of the disease, having a prognostic value. In this literature review we summarize the main concepts about the autonomic nervous system and HRV as autonomic biomarkers in ischemic stroke.",
+            "ja": "脳卒中は、世界中で死亡および障害の主要な原因の1つである。虚血性脳卒中後の自律神経機能不全は、心臓の合併症や高い死亡率と頻繁に関連している。脳-心臓軸は、中枢自律神経ネットワークと心血管系との間の自律神経相互作用を理解するための優れたモデルである。心拍変動（HRV）解析は、心臓の自律神経調節を理解するための非侵襲的アプローチである。脳卒中患者において、HRVパラメータは疾患の急性期および慢性期で変化し、予後予測値を持つ。本文献レビューでは、自律神経系に関する主要な概念と、虚血性脳卒中における自律神経バイオマーカーとしてのHRVについて要約する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "ischemic stroke": {
+      "ipa": "/ɪˈskiːmɪk stroʊk/",
+      "pos": "noun",
+      "ja": "虚血性脳卒中 / 脳梗塞",
+      "nuance": "脳血管の閉塞により神経組織への血流が遮断される病態。"
+    },
+    "autonomic dysfunction": {
+      "ipa": "/ˌɔːtəˈnɒmɪk dɪsˈfʌŋkʃən/",
+      "pos": "noun",
+      "ja": "自律神経機能不全",
+      "nuance": "交感・副交感神経の調節バランスが破綻し、循環動態等に異常を来す状態。"
+    },
+    "brain-heart axis": {
+      "ipa": "/breɪn hɑːrt ˈæksɪs/",
+      "pos": "noun",
+      "ja": "脳-心臓軸",
+      "nuance": "中枢神経系と心血管系が自律神経系などを介して双方向性に調節し合う生体制御経路。"
+    },
+    "central autonomic network": {
+      "ipa": "/ˈsɛntrəl ˌɔːtəˈnɒmɪk ˈnɛtwɜːrk/",
+      "pos": "noun",
+      "ja": "中枢自律神経ネットワーク（CAN）",
+      "nuance": "島皮質や扁桃体、視床下部など自律神経出力を統合・制御する中枢構造群。"
+    },
+    "prognostic value": {
+      "ipa": "/prɒɡˈnɒstɪk ˈvæljuː/",
+      "pos": "noun",
+      "ja": "予後予測能 / 予後的価値",
+      "nuance": "疾患の転帰や死亡率などの将来的な経過を予測する臨床的指標の有用性。"
+    }
+  }
+}
