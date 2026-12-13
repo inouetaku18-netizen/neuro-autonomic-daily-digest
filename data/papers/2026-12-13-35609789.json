@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-13-35609789",
+  "entry_type": "daily_paper",
+  "date": "2026-12-13",
+  "pmid": "35609789",
+  "pmcid": "PMC11073634",
+  "doi_url": "https://doi.org/10.1016/j.jneumeth.2022.109627",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35609789/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11073634/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Journal of neuroscience methods (2022)",
+  "impact_factor": 2.7,
+  "doi": "10.1016/j.jneumeth.2022.109627",
+  "title_en": "An in silico model for determining the influence of neuronal co-activity on rodent spatial behavior.",
+  "title_ja": "齧歯類の空間行動に対する神経共活動の影響を判定するためのイン・シリコモデル",
+  "tags": [
+    "状態空間モデル",
+    "神経スパイク列",
+    "生物物理モデル",
+    "空間行動"
+  ],
+  "summary": {
+    "problem": "既存の実験技術では神経集団の時空間発火パターンの精密制御が困難であり、神経細胞の共活動を入力として生理学的スパイク列と行動を高精度に再構成するイン・シリコ技術が極めて限られている点。",
+    "solution_and_method": "状態空間モデリングを用いてニューロン対間の重み付き相互作用グラフ、スパイク閾値電圧、細胞膜漏れを推定し、これらパラメータで調整した生物物理モデルにより自由行動動物のスパイク列と空間行動を再構成した。",
+    "formula_block": "$$C_m \\frac{dV}{dt} = -g_L (V - E_L) + I_{syn} + I_{ext}$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35609789</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.jneumeth.2022.109627</text>\n</svg>",
+    "key_results": "元のスパイク列に対して98 ± 0.0013%（平均 ± SEM）の類似度でスパイク列を再構成し、動物の位置を9.468 ± 0.240 cm（平均 ± SEM）の誤差で高精度に再現した。",
+    "discussion_and_implications": "実験的に導出したネットワーク結合性を用いて生物物理パラメータを制約し行動を予測する最初の手法であり、特定ニューロン活動および共活動が行動に及ぼす寄与をイン・シリコで定量可能とした。",
+    "relevance_to_my_research": "状態空間モデルによる相互作用グラフ推定と生物物理モデルの同定は、脳心臓点過程のスパイク/イベント系列モデリングやリザーバ計算（RC）およびクープマン作用素を用いたシステム同定・制御に応用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35609789</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.jneumeth.2022.109627</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[BACKGROUND] Neuropsychological and neurophysiological analyses focus on understanding how neuronal activity and co-activity predict behavior. Experimental techniques allow for modulation of neuronal activity, but do not control neuronal ensemble spatiotemporal firing patterns, and there are few, if any, sophisticated in silico techniques which accurately reconstruct physiological neural spike trains and behavior using unit co-activity as an input parameter.\n\n[NEW METHOD] Our approach to simulation of neuronal spike trains is based on using state space modeling to estimate a weighted graph of interaction strengths between pairs of neurons along with separate estimations of spiking threshold voltage and neuronal membrane leakage. These parameters allow us to tune a biophysical model which is then employed to accurately reconstruct spike trains from freely behaving animals and then use these spike trains to estimate an animal's spatial behavior. The reconstructed spatial behavior allows us to confirm the same information is present in both the recorded and simulated spike trains.\n\n[RESULTS] Our method reconstructs spike trains (98 ± 0.0013% like original spike trains, mean ± SEM) and animal position (9.468 ± 0.240 cm, mean ± SEM) with high fidelity.\n\n[COMPARISON WITH EXISTING METHOD(S)] To our knowledge, this is the first method that uses empirically derived network connectivity to constrain biophysical parameters and predict spatial behavior. Together, these methods allow in silico quantification of the contribution of specific unit activity and co-activity to animal spatial behavior.\n\n[CONCLUSIONS] Our novel approach provides a flexible, robust in silico technique for determining the contribution of specific neuronal activity and co-activity to spatial behavior.",
+            "ja": "【背景】神経心理学的および神経生理学的解析は、神経活動および共活動がどのように行動を予測するかを理解することに焦点を当てている。実験手法により神経活動の調節は可能であるが、神経集団の時空間的発火パターンの制御はできず、細胞の共活動を入力パラメータとして使用して生理学的神経スパイク列と行動を正確に再構成する高度なイン・シリコ技術は、あったとしても極めて少ない。【新手法】我々の神経スパイク列シミュレーションアプローチは、スパイク閾値電圧と神経細胞膜漏れ電流の個別推定とともに、状態空間モデリングを用いて神経細胞対間の相互作用強度の重み付きグラフを推定することに基づいている。これらのパラメータにより、自由に運動する動物から得られたスパイク列を正確に再構成し、次いでこれらのスパイク列を用いて動物の空間行動を推定するために採用される生物物理モデルを調整することが可能となる。再構成された空間行動により、記録されたスパイク列とシミュレートされたスパイク列の双方に同一の情報が存在することを確認できる。【結果】本手法は、スパイク列（元のスパイク列と類似度98 ± 0.0013%、平均 ± SEM）および動物の位置（9.468 ± 0.240 cm、平均 ± SEM）を高精度で再構成する。【既存手法との比較】我々の知る限り、実験的に得られたネットワーク結合性を利用して生物物理学的パラメータを拘束し、空間行動を予測する最初の手法である。これらの手法を組み合わせることで、動物の空間行動に対する特定のユニット活動および共活動の寄与をイン・シリコで定量化することが可能になる。【結論】本新規アプローチは、空間行動に対する特定の神経活動および共活動の寄与を判定するための、柔軟で堅牢なイン・シリコ技術を提供する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "state space modeling": {
+      "ipa": "/steɪt speɪs ˈmɒdəlɪŋ/",
+      "pos": "noun",
+      "ja": "状態空間モデリング",
+      "nuance": "観測値の背後にある内部状態変数の遷移と入出力関係を数理モデル化する手法を指す。"
+    },
+    "co-activity": {
+      "ipa": "/kəʊ ækˈtɪvɪti/",
+      "pos": "noun",
+      "ja": "共活動",
+      "nuance": "複数ニューロンが同期あるいは協調して発火する相互作用状態を指す。"
+    },
+    "spike trains": {
+      "ipa": "/spaɪk treɪnz/",
+      "pos": "noun",
+      "ja": "スパイク列",
+      "nuance": "活動電位の時系列イベント（点過程データ）を指す神経科学の標準的表現。"
+    },
+    "in silico": {
+      "ipa": "/ɪn ˈsɪlɪkəʊ/",
+      "pos": "adj",
+      "ja": "イン・シリコ（計算機シミュレーション上の）",
+      "nuance": "生体内（in vivo）や試験管内（in vitro）に対比して、コンピュータモデル上で実施される研究を示す。"
+    },
+    "fidelity": {
+      "ipa": "/fɪˈdɛlɪti/",
+      "pos": "noun",
+      "ja": "忠実度・再現性",
+      "nuance": "再構成信号やモデル出力が元の生体信号をどれほど正確に捉えているかの尺度として用いられる。"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-13-35420372",
+  "entry_type": "daily_paper",
+  "date": "2026-12-13",
+  "pmid": "35420372",
+  "pmcid": "PMC9189055",
+  "doi_url": "https://doi.org/10.1007/s11926-022-01071-9",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35420372/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9189055/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Current rheumatology reports (2022)",
+  "impact_factor": 4.0,
+  "doi": "10.1007/s11926-022-01071-9",
+  "title_en": "Autonomic Nervous System Dysregulation and Osteoarthritis Pain: Mechanisms, Measurement, and Future Outlook.",
+  "title_ja": "自律神経系の機能不全と変形性関節症の疼痛：メカニズム、測定、および将来の展望",
+  "tags": [
+    "自律神経機能不全",
+    "変形性関節症",
+    "中枢自律神経ネットワーク",
+    "迷走神経刺激"
+  ],
+  "summary": {
+    "problem": "自律神経系は慢性疼痛で機能変化を示すが、自律神経機能不全と変形性関節症（OA）の進行および慢性疼痛との関係に関する知見には未解明の隔たりが存在すること。",
+    "solution_and_method": "OA進行、自律神経機能不全、慢性疼痛の重複メカニズム、中枢自律神経ネットワークと疼痛処理中枢の機能的重複、および非薬物療法（迷走神経刺激、瞑想、運動）の介入効果に関する既存文献をレビュー・整理した。",
+    "formula_block": "$$\\text{LF/HF} = \\frac{\\text{LF}}{\\text{HF}}$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35420372</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s11926-022-01071-9</text>\n</svg>",
+    "key_results": "中枢自律神経ネットワークと脳内疼痛処理領域の機能的重複が確認され、迷走神経刺激、マインドフルネス瞑想、運動などの非薬物介入が関節疼痛の症状緩和に有望であり、その効果の一部が自律神経系を介して媒介される可能性が示された。",
+    "discussion_and_implications": "OA進行において自律神経系は機能不全を呈していると考えられ、自律神経機能のバランス再調整（rebalancing）を標的とした介入がOA疼痛治療の新規戦略となり得る。",
+    "relevance_to_my_research": "慢性疼痛時における中枢自律神経ネットワークと末梢機能不全の相互作用は、非線形心拍変動（HRV）解析によるバイオマーカー抽出や、迷走神経刺激による閉ループ自律神経制御の標的指標構築に直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35420372</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s11926-022-01071-9</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[PURPOSE OF REVIEW] The autonomic nervous system is an important regulator of stress responses and exhibits functional changes in chronic pain states. This review discusses potential overlap among autonomic dysregulation, osteoarthritis (OA) progression, and chronic pain. From this foundation, we then discuss preclinical to clinical research opportunities to close gaps in our knowledge of autonomic dysregulation and OA. Finally, we consider the potential to generate new therapies for OA pain via modulation of the autonomic nervous system.\n\n[RECENT FINDINGS] Recent reviews provide a framework for the autonomic nervous system in OA progression; however, research is still limited on the topic. In other chronic pain states, functional overlaps between the central autonomic network and pain processing centers in the brain suggest relationships between concomitant dysregulation of the two systems. Non-pharmacological therapeutics, such as vagus nerve stimulation, mindfulness-based meditation, and exercise, have shown promise in alleviating painful symptoms of joint diseases, and these interventions may be partially mediated through the autonomic nervous system. The autonomic nervous system appears to be dysregulated in OA progression, and further research on rebalancing autonomic function may lead to novel therapeutic strategies for treating OA pain.",
+            "ja": "【総説の目的】自律神経系はストレス反応の重要な調節因子であり、慢性疼痛状態において機能的変化を示す。本総説では、自律神経機能不全、変形性関節症（OA）の進行、および慢性疼痛の間の潜在的な重複について論じる。この基盤から、自律神経機能不全とOAに関する知識の隔たりを埋めるための前臨床から臨床に至る研究機会について考察する。最後に、自律神経系の調節を介したOA疼痛の新規治療法を創出する可能性を検討する。【最近の知見】最近の総説はOA進行における自律神経系の枠組みを提供しているが、本トピックに関する研究は未だ限られている。他の慢性疼痛状態では、中枢自律神経ネットワークと脳の疼痛処理センターとの間の機能的重複が、これら2つのシステムの併発する機能不全の関連性を示唆している。迷走神経刺激、マインドフルネス瞑想、運動などの非薬物療法は関節疾患の疼痛症状の緩和に有望性を示しており、これらの介入は部分的に自律神経系を介して媒介されている可能性がある。自律神経系はOA進行において調節不全に陥っているように見受けられ、自律神経機能の再調整に関するさらなる研究は、OA疼痛を治療するための新規な治療戦略につながる可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "dysregulation": {
+      "ipa": "/ˌdɪsˌrɛɡjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "調節不全",
+      "nuance": "生体の恒常性維持や制御機構が破綻し、正常な自律神経調整が損なわれた状態を表す。"
+    },
+    "autonomic nervous system": {
+      "ipa": "/ˌɔːtəˈnɒmɪk ˈnɜːrvəs ˈsɪstəm/",
+      "pos": "noun",
+      "ja": "自律神経系",
+      "nuance": "交感神経系と副交感神経系からなり、不随意的な内部生理機能を制御するシステムを指す。"
+    },
+    "central autonomic network": {
+      "ipa": "/ˈsɛntrəl ˌɔːtəˈnɒmɪk ˈnɛtwɜːrk/",
+      "pos": "noun",
+      "ja": "中枢自律神経ネットワーク",
+      "nuance": "大脳皮質、扁桃体、視床下部、脳幹などにわたる自律神経出力を統合・制御する神経回路網を示す。"
+    },
+    "vagus nerve stimulation": {
+      "ipa": "/ˈveɪɡəs nɜːrv ˌstɪmjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "迷走神経刺激",
+      "nuance": "迷走神経を電気的等に刺激して副交感神経活動や抗炎症経路を賦活する治療技術を指す。"
+    },
+    "rebalancing": {
+      "ipa": "/riːˈbælənsɪŋ/",
+      "pos": "noun",
+      "ja": "再調整・均衡回復",
+      "nuance": "不均衡や機能不全に陥った自律神経系のトーンを正常な平衡状態へ戻す治療的アプローチを表す。"
+    }
+  }
+}

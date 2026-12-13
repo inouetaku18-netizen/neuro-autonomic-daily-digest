@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-13-33378657",
+  "entry_type": "daily_paper",
+  "date": "2026-12-13",
+  "pmid": "33378657",
+  "pmcid": "PMC7805576",
+  "doi_url": "https://doi.org/10.1016/j.tins.2020.09.010",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33378657/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805576/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Trends in neurosciences (2021)",
+  "impact_factor": 14.6,
+  "doi": "10.1016/j.tins.2020.09.010",
+  "title_en": "Interventions and Manipulations of Interoception.",
+  "title_ja": "内受容感覚への介入と操作",
+  "tags": [
+    "内受容感覚",
+    "迷走神経刺激",
+    "呼吸制御",
+    "マインドフルネス"
+  ],
+  "summary": {
+    "problem": "多様な疾患の症状改善に向け、内受容シグナルの表象や注意を調整し、相互に連関する生理学的システムや適応行動を変容させる介入経路を包括的に整理・体系化すること。",
+    "solution_and_method": "主に呼吸器系の観点を中心に、神経（迷走神経の神経調節）、行動（呼吸数・深さを変える徐呼吸）、心理（マインドフルネス等の気づきのプロセス）の各レベルにおける内受容感覚への介入経路を概説した。",
+    "formula_block": "$$f_R = \\frac{1}{T_{resp}}$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33378657</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.tins.2020.09.010</text>\n</svg>",
+    "key_results": "迷走神経の神経調節、呼吸数や深さを変える徐呼吸、あるいはマインドフルネスに基づく気づきプロセスなどの介入が、内受容感覚シグナルの表象や注意を変化させ、連関する生理系を変化させ機能や適応行動を改善することが示された。",
+    "discussion_and_implications": "提案された枠組みは呼吸器系以外の生理学的システムにも適用可能であり、将来的には複数レベルの操作や身体システムを統合した介入研究の進展が期待される。",
+    "relevance_to_my_research": "迷走神経変調と呼吸ダイナミクスが内受容感覚および生理系連関に及ぼす影響は、脳-心臓連関点過程モデルにおける迷走神経入力や心拍変動（HRV）の閉ループ制御器設計に有用な知見を与える。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 33378657</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.tins.2020.09.010</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Interoceptive pathways may be manipulated at various levels to develop interventions to improve symptoms in a range of disorders. Primarily through the lens of the respiratory system, we outline various pathways that can be manipulated at neural, behavioral, and psychological levels to change the representation of and attention to interoceptive signals, which can alter interconnected physiological systems and improve functioning and adaptive behavior. Interventions can alter interoception via neuromodulation of the vagus nerve, slow breathing to change respiratory rate and depth, or awareness processes such as mindfulness-based interventions. Aspects of this framework may be applied to other physiological systems and future research may integrate interventions across multiple levels of manipulation or bodily systems.",
+            "ja": "内受容感覚経路は、さまざまな疾患における症状を改善するための介入を開発する目的で、多様なレベルで操作される可能性がある。主に呼吸器系の観点を通して、神経、行動、および心理的レベルで操作し、内受容信号の表象やそれへの注意を変化させることができる多様な経路の概要を述べる。これにより、相互に関連する生理学的システムが変化し、機能や適応行動を向上させることができる。介入は、迷走神経の神経調節、呼吸数と深さを変化させる遅い呼吸、あるいはマインドフルネスに基づく介入などの気づきのプロセスを介して、内受容感覚を変化させることができる。この枠組みの側面は他の生理学的システムにも適用可能であり、今後の研究によって複数の操作レベルや身体システムにまたがる介入が統合される可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "interoception": {
+      "ipa": "/ˌɪntərəʊˈsɛpʃən/",
+      "pos": "noun",
+      "ja": "内受容感覚",
+      "nuance": "内臓など身体内部の状態を感知・知覚する生理心理学的概念を表す際に用いられる。"
+    },
+    "interventions": {
+      "ipa": "/ˌɪntərˈvɛnʃənz/",
+      "pos": "noun",
+      "ja": "介入",
+      "nuance": "治療や機能改善を目的に意図的に刺激や治療的処置を加えることを指す。"
+    },
+    "neuromodulation": {
+      "ipa": "/ˌnjʊərəʊˌmɒdjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "神経調節",
+      "nuance": "迷走神経刺激など、電気的または化学的手段で神経伝達経路の活動を調節する文脈で使われる。"
+    },
+    "representation": {
+      "ipa": "/ˌrɛprɪzɛnˈteɪʃən/",
+      "pos": "noun",
+      "ja": "表象",
+      "nuance": "中枢神経系が身体受容シグナルを情報として脳内で符号化・反映する様式を指す。"
+    },
+    "vagus nerve": {
+      "ipa": "/ˈveɪɡəs nɜːrv/",
+      "pos": "noun",
+      "ja": "迷走神経",
+      "nuance": "自律神経系（特に副交感神経）と内臓-脳シグナル伝達を担う重要経路として用いられる。"
+    }
+  }
+}
