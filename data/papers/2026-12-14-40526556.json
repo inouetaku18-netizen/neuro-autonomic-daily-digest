@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-14-40526556",
+  "entry_type": "daily_paper",
+  "date": "2026-12-14",
+  "pmid": "40526556",
+  "pmcid": "PMC12628071",
+  "doi_url": "https://doi.org/10.1109/TMI.2025.3580611",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40526556/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12628071/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "IEEE transactions on medical imaging (2025)",
+  "impact_factor": 10.6,
+  "doi": "10.1109/TMI.2025.3580611",
+  "title_en": "Understanding Brain Functional Dynamics Through Neural Koopman Operator With Control Mechanism.",
+  "title_ja": "制御機構を備えたニューラル・クープマン作用素による脳機能ダイナミクスの解明",
+  "tags": [
+    "クープマン作用素",
+    "脳機能ダイナミクス",
+    "神経制御",
+    "深層学習"
+  ],
+  "summary": {
+    "problem": "脳機能からの認知・行動創発の理解において、従来の深層学習ブラックボックスモデルではダイナミクス機構の解釈が困難であり、一方で単純線形モデルでは非線形・自己組織化ダイナミクスを記述しきれないという課題があった。",
+    "solution_and_method": "非線形系を無限次元（高次元）線形空間に写像するクープマン作用素理論に基づくエンドツーエンド深層学習モデルを構築し、生体模倣型フィードバック制御モジュールを導入して神経活動入力を認知タスクに整合するよう調整するアーキテクチャを提案。大規模神経画像データに適用した。",
+    "formula_block": "$$\\mathcal{K}_t g(x) = g(\\Phi_t(x)), \\quad \\frac{d}{dt}g(x) = \\mathcal{A} g(x) + \u0000B u(t)$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40526556</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1109/TMI.2025.3580611</text>\n</svg>",
+    "key_results": "大規模な神経画像データから機能的変動の潜在ダイナミカルシステムを同定し、認知状態の予測において良好な性能を達成した。これにより説明可能性を備えたシステムレベルの脳ダイナミクス表現が可能となった。",
+    "discussion_and_implications": "クープマン作用素と制御工学的アプローチの融合により、非線形な脳神経動態を線形作用素形式で大域的に扱いつつ、生物学的な入力調整・認知的制御のメカニズムを説明可能な形で解明できる枠組みが提示された。",
+    "relevance_to_my_research": "リザーバコンピューティング（RC）とクープマン作用素を組み合わせた神経制御系や、自律神経-心臓連関の潜在非線形動態を作用素線形化とフィードバック制御機構で同定・介入するモデル構築に直接応用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40526556</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1109/TMI.2025.3580611</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "One of the fundamental scientific problems in neuroscience is to have a good understanding of how cognition and behavior emerge from brain function. Since the neuroscience concept of cognitive control parallels the notion of system control in engineering, many computational models formulate the dynamics neural process into a dynamical system, where the hidden states of the complex neural system are modulated by energetic simulations. However, the human brain is a quintessential complex biological system. Current computation models either use neural networks to approximate the underlying dynamics, which makes it difficult to fully understand the system mechanics, or compromise to simplified linear models with very limited power to characterize non-linear and self-organized dynamics along with complex neural activities. To address this challenge, we devise an end-to-end deep model to identify the underlying brain dynamics based on Koopman operator theory, which allows us to model a complex non-linear system in an infinite-dimensional linear space. In the context of reverse engineering, we further propose a biology-inspired control module that adjusts the input (neural activity data) based on feedback to align brain dynamics with the underlying cognitive task. We have applied our deep model to predict cognitive states from a large scale of existing neuroimaging data by identifying the latent dynamic system of functional fluctuations. Promising results demonstrate the potential of establishing a system-level understanding of the intricate relationship between brain function and cognition through the landscape of explainable deep models.",
+            "ja": "神経科学における基本的な科学的課題の1つは、脳機能から認知や行動がどのように発現するかを深く理解することである。神経科学における認知的制御の概念は工学におけるシステム制御の概念と軌を一にするため、多くの計算モデルはダイナミクス神経プロセスを力学系として定式化し、そこでは複雑な神経系の潜在状態がエネルギーシミュレーションによって変調される。しかし、ヒトの脳は典型的な複雑適応生体システムである。現在の計算モデルは、基礎となるダイナミクスを近似するためにニューラルネットワークを使用することでシステム機構を完全に理解することを困難にしているか、あるいは単純化された線形モデルに甘んじており、複雑な神経活動に伴う非線形で自己組織化されたダイナミクスを特徴付ける能力が非常に限られている。この課題に対処するため、我々はクープマン作用素理論に基づいて基礎となる脳ダイナミクスを同定するエンドツーエンドの深層モデルを考案した。これにより、無限次元の線形空間において複雑な非線形システムをモデル化することが可能になる。リバースエンジニアリングの文脈において、我々はさらに、脳ダイナミクスを基礎となる認知タスクに整合させるためにフィードバックに基づいて入力（神経活動データ）を調整する、生物学に着想を得た制御モジュールを提案する。我々は、機能的揺らぎの潜在的ダイナミカルシステムを同定することにより、既存の大規模な神経画像データから認知状態を予測するために本深層モデルを適用した。有望な結果は、説明可能な深層モデルの枠組みを通じて、脳機能と認知の間の入り組んだ関係についてのシステムレベルの理解を確立する可能性を示している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "koopman operator": {
+      "ipa": "/ˈkoʊpmən ˈɒpəreɪtər/",
+      "pos": "noun",
+      "ja": "クープマン作用素",
+      "nuance": "非線形力学系を可観測量の無限次元ヒルベルト空間上で作用する線形作用素として表現・解析する数学理論。"
+    },
+    "dynamical system": {
+      "ipa": "/daɪˈnæmɪkəl ˈsɪstəm/",
+      "pos": "noun",
+      "ja": "力学系",
+      "nuance": "状態の時間発展が数学的規則（微分方程式や差分方程式）によって記述されるシステム。"
+    },
+    "cognitive control": {
+      "ipa": "/ˈkɒɡnɪtɪv kənˈtroʊl/",
+      "pos": "noun",
+      "ja": "認知的制御",
+      "nuance": "目標志向的な行動を達成するために注意や思考、行動を柔軟に変調・制御する脳機能プロセス。"
+    },
+    "self-organized": {
+      "ipa": "/ˌsɛlf ˈɔːrɡənaɪzd/",
+      "pos": "adjective",
+      "ja": "自己組織化された",
+      "nuance": "外部からの特定の指令なしに、系内部の局所的相互作用から自発的に秩序や構造が形成される性質。"
+    },
+    "reverse engineering": {
+      "ipa": "/rɪˈvɜːrs ˌɛndʒɪˈnɪərɪŋ/",
+      "pos": "noun",
+      "ja": "リバースエンジニアリング",
+      "nuance": "完成した生体機能や出力データからその内部構造、作動原理、制御機構を逆算・推定する工学的手法。"
+    }
+  }
+}

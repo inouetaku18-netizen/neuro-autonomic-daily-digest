@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-14-38654454",
+  "entry_type": "daily_paper",
+  "date": "2026-12-14",
+  "pmid": "38654454",
+  "pmcid": "PMC11109834",
+  "doi_url": "https://doi.org/10.4070/kcj.2024.0050",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38654454/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11109834/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Korean circulation journal (2024)",
+  "impact_factor": 3.2,
+  "doi": "10.4070/kcj.2024.0050",
+  "title_en": "Neuromodulation for Atrial Fibrillation Control.",
+  "title_ja": "心房細動制御のための神経変調術",
+  "tags": [
+    "心房細動",
+    "神経変調術",
+    "迷走神経刺激",
+    "自律神経"
+  ],
+  "summary": {
+    "problem": "心房細動（特に発作性AF）の発生・維持に自律神経トーヌスが深く関与しているが、従来の侵襲的遠心路遮断では再神経支配や不完全性、手技の侵襲性が課題となっていた。",
+    "solution_and_method": "遠心路（自律神経叢へのボツリヌス毒素注入による一時的ブロック、閾値下電気刺激）および求心路（腎デナベーション、非侵襲的外耳迷走神経刺激）を標的とした各種ニューロモデュレーション技術の特性と適応を整理・概説した。",
+    "formula_block": "$$\\Delta \\mathrm{Tone}_{ANS} = f(\\mathrm{Stim}_{afferent}) - g(\\mathrm{Block}_{efferent})$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38654454</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.4070/kcj.2024.0050</text>\n</svg>",
+    "key_results": "自律神経の関与は非発作性AFより発作性AFで顕著である。遠心路の恒久遮断は再神経支配により困難だが術後AFに対するボツリヌス毒素注入は有用。求心路刺激では非侵襲的な外耳迷走神経刺激（auditory vagus nerve stimulation）が有望視されている。",
+    "discussion_and_implications": "自律神経系への介入による心房細動制御は、求心路・遠心路の双方で多様な手段が存在する。特に耳介/外耳を介した非侵襲的求心性迷走神経刺激は、侵襲性を回避しつつ自律神経バランスを調整する治療法として臨床展開の可能性が高い。",
+    "relevance_to_my_research": "非侵襲的迷走神経刺激による心拍・不整脈ダイナミクスへの閉ループ介入や、点過程HRV解析を用いた自律神経トーヌス変化のリアルタイム定量化・制御アルゴリズム開発に合致する臨床的ターゲットを提供する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 38654454</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.4070/kcj.2024.0050</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Trigger and functional substrate are related to the tone of autonomic nervous system, and the role of the autonomic nerve is more significant in paroxysmal atrial fibrillation (AF) compared to non-paroxysmal AF. We have several options for neuromodulation to help to manage patients with AF. Neuromodulation targets can be divided into efferent and afferent pathways. On the efferent side, block would be an intuitive approach. However, permanent block is hard to achieve due to completeness of the procedure and reinnervation issues. Temporary block such as botulinum toxin injection into ganglionated plexi would be a possible option for post-cardiac surgery AF. Low-level subthreshold stimulation could also prevent AF, but the invasiveness of the procedure is the barrier for the general use. On the afferent side, block is also an option. Various renal denervation approaches are currently under investigation. Auditory vagus nerve stimulation is one of the representative low-level afferent stimulation methods. This technique is noninvasive and easy to apply, so it has the potential to be widely utilized if its efficacy is confirmed.",
+            "ja": "トリガーおよび機能的基質は自律神経系のトーヌスに関連しており、自律神経の役割は非発作性心房細動（AF）と比較して発作性心房細動においてより顕著である。我々は、心房細動患者の管理を支援するための神経変調術のいくつかの選択肢を有している。神経変調術の標的は遠心性経路と求心性経路に分けることができる。遠心側では、遮断が直感的なアプローチとなるであろう。しかしながら、手技の完全性や再神経支配の問題があるため、永久的な遮断を達成することは困難である。神経叢へのボツリヌス毒素注入のような一時的遮断は、心臓手術後AFに対する実行可能な選択肢となり得る。低レベルの閾値下刺激もAFを予防できる可能性があるが、手技の侵襲性が一般的な使用に対する障壁となっている。求心側では、遮断もまた選択肢の1つである。様々な腎除神経アプローチが現在研究中である。外耳迷走神経刺激（耳介迷走神経刺激）は、代表的な低レベル求心性刺激法の1つである。この技術は非侵襲的で適用が容易であるため、その有効性が確認されれば広く利用される可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "neuromodulation": {
+      "ipa": "/ˌnjʊəroʊˌmɒdjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "神経変調（術）",
+      "nuance": "電気刺激や薬理学的作用を通じて神経系の活動を直接的に調節・修正する治療技術体系。"
+    },
+    "atrial fibrillation": {
+      "ipa": "/ˈeɪtriəl ˌfɪbrɪˈleɪʃən/",
+      "pos": "noun",
+      "ja": "心房細動 (AF)",
+      "nuance": "心房の異常な電気活動により脈拍が不規則になる代表的な上室性不整脈。"
+    },
+    "ganglionated plexi": {
+      "ipa": "/ˈɡæŋɡliəˌneɪtɪd ˈplɛksaɪ/",
+      "pos": "noun",
+      "ja": "神経節神経叢",
+      "nuance": "心臓周囲の脂肪組織内に局在し、心臓の自律神経入力を中継・統合する神経細胞節の集合体。"
+    },
+    "reinnervation": {
+      "ipa": "/riːˌɪnərˈveɪʃən/",
+      "pos": "noun",
+      "ja": "再神経支配",
+      "nuance": "切除や焼灼等で遮断・破壊された神経組織が再生して再び標的組織を支配すること。"
+    },
+    "vagus nerve stimulation": {
+      "ipa": "/ˈveɪɡəs nɜːrv ˌstɪmjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "迷走神経刺激 (VNS)",
+      "nuance": "第X脳神経である迷走神経に電気的刺激を与え、副交感神経活性の上昇や炎症抑制・抗不整脈効果を誘導する手法。"
+    }
+  }
+}

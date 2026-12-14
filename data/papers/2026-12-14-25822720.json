@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-14-25822720",
+  "entry_type": "daily_paper",
+  "date": "2026-12-14",
+  "pmid": "25822720",
+  "pmcid": "PMC4378923",
+  "doi_url": "https://doi.org/10.1371/journal.pone.0118308",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/25822720/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4378923/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "PloS one (2015)",
+  "impact_factor": 3.7,
+  "doi": "10.1371/journal.pone.0118308",
+  "title_en": "Short-term heart rate variability--influence of gender and age in healthy subjects.",
+  "title_ja": "短時間心拍変動解析――健常者における性別および年齢の影響",
+  "tags": [
+    "心拍変動",
+    "自律神経系",
+    "非線形解析",
+    "加齢性変化"
+  ],
+  "summary": {
+    "problem": "短時間HRV解析（5分間）は迅速に自律神経機能を評価できるが、大規模集団における性別と年齢区分ごとの詳細な線形・非線形指標への影響の全容が明確に規定されていなかった。",
+    "solution_and_method": "KORA S4コホートの健常者1906名（女性782名、男性1124名）を対象に、5分間の心電図データから線形（時間・周波数領域）および非線形（圧縮エントロピー、DFA、ポアンカレプロット、不可逆性、シンボリックダイナミクス、相互情報量など）の短時間HRV指標を算出。2つの年齢クラスター（25-49歳、50-74歳）および5つの年齢10年刻み区分（25-34歳から65-74歳まで）において性差と加齢影響を比較解析した。",
+    "formula_block": "$$SD1^2 = \\frac{1}{2}\\mathrm{Var}(RR_{n+1} - RR_n), \\quad SD2^2 = 2\\mathrm{Var}(RR_n) - \\frac{1}{2}\\mathrm{Var}(RR_{n+1} - RR_n)$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 25822720</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1371/journal.pone.0118308</text>\n</svg>",
+    "key_results": "周波数領域および相関解析を中心に性別による有意な指標変調が確認された。またほぼすべての解析ドメインで年齢依存的な有意な変調が見られた。性差は高年層の2区分（55-74歳）で消失し、年齢依存性も最高齢区分（65-74歳）で消失することが示された。",
+    "discussion_and_implications": "健常者における短時間HRV指標には性差と加齢変化が明確に現れ、特に高齢層ではその差異が収束する傾向がある。臨床モニタリングやHRV評価を行う際には、線形・非線形指標を問わず性別および年齢を十分に補正・考慮して解釈する必要がある。",
+    "relevance_to_my_research": "脳心臓点過程モデルや非線形HRV解析において、被験者の性別および年齢層に応じたベースライン変動やエントロピー/ポアンカレ指標の構造変化をモデルの共変量・ダイナミクスパラメータとして正しく組み込むための統計的基準値として有用である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 25822720</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1371/journal.pone.0118308</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "In the recent years, short-term heart rate variability (HRV) describing complex variations of beat-to-beat interval series that are mainly controlled by the autonomic nervous system (ANS) has been increasingly analyzed to assess the ANS activity in different diseases and under various conditions. In contrast to long-term HRV analysis, short-term investigations (<30 min) provide a test result almost immediately. Thus, short-term HRV analysis is suitable for ambulatory care, patient monitoring and all those applications where the result is urgently needed. In a previous study, we could show significant variations of 5-min HRV indices according to age in almost all domains (linear and nonlinear) in 1906 healthy subjects from the KORA S4 cohort. Based on the same group of subjects, general gender-related influences on HRV indices are to be determined in this study. Short-term 5-min HRV indices from linear time and frequency domain and from nonlinear methods (compression entropy, detrended fluctuation analysis, traditional and segmented Poincaré plot analysis, irreversibility analysis, symbolic dynamics, correlation and mutual information analysis) were determined from 782 females and 1124 males. First, we examined the gender differences in two age clusters (25-49 years and 50-74 years). Secondly, we investigated the gender-specific development of HRV indices in five age decade categories, namely for ages 25-34, 35-44, 45-54, 55-64 and 65-74 years. In this study, significant modifications of the indices according to gender could be obtained, especially in the frequency domain and correlation analyses. Furthermore, there were significant modifications according to age in nearly all of the domains. The gender differences disappeared within the last two age decades and the age dependencies disappeared in the last decade. To summarize gender and age influences need to be considered when performing HRV studies even if these influences only partly differ.",
+            "ja": "近年、主に自律神経系（ANS）によって制御されている拍動間隔時系列の複雑な変動を表す短時間心拍変動（HRV）は、様々な疾患や多様な条件下におけるANS活性を評価するために解析が進められている。長時間HRV解析とは対照的に、短時間の調査（30分未満）は結果がほぼ即座に得られる。したがって、短時間HRV解析は外来診療、患者モニタリング、および結果が緊急に必要とされるすべての用途に適している。先行研究において我々は、KORA S4コホート由来の健常被験者1906名を対象に、ほぼすべてのドメイン（線形および非線形）において年齢に応じた5分間HRV指標の有意な変動を示すことができた。本研究では、同一の被験者群に基づき、HRV指標に対する一般的な性別関連の影響を明らかにすることを目的とする。線形時間領域および周波数領域、ならびに非線形手法（圧縮エントロピー、トレンド除去変動解析、従来型および分割型ポアンカレプロット解析、不可逆性解析、シンボリックダイナミクス、相関および相互情報量解析）から得られた短時間5分間HRV指標を、女性782名および男性1124名から算出した。第一に、我々は2つの年齢クラスター（25〜49歳および50〜74歳）における性差を検証した。第二に、5つの年齢区分（25〜34歳、35〜44歳、45〜54歳、55〜64歳、65〜74歳）におけるHRV指標の性別特異的な変化を調査した。本研究において、特に周波数領域および相関解析において、性別に応じた指標の有意な変調が得られた。さらに、ほぼすべてのドメインにおいて年齢に応じた有意な変調が存在した。性差は最後の2つの年齢区分（55〜74歳）において消失し、年齢依存性は最後の年齢区分（65〜74歳）において消失した。要約すると、たとえこれらの影響が部分的な相違にとどまるとしても、HRV研究を実施する際には性別および年齢の影響を考慮する必要がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "heart rate variability": {
+      "ipa": "/hɑːrt reɪt ˌvɛəriəˈbɪləti/",
+      "pos": "noun",
+      "ja": "心拍変動 (HRV)",
+      "nuance": "心拍間隔（RR間隔）の生理的な揺らぎであり、自律神経機能の指標として広く用いられる。"
+    },
+    "autonomic nervous system": {
+      "ipa": "/ˌɔːtəˈnɒmɪk ˈnɜːrvəs ˈsɪstəm/",
+      "pos": "noun",
+      "ja": "自律神経系 (ANS)",
+      "nuance": "交感神経および副交感神経から構成され、内臓機能や心拍調節を不随意に担う神経系。"
+    },
+    "detrended fluctuation analysis": {
+      "ipa": "/diːˈtrɛndɪd ˌflʌktʃuˈeɪʃən əˈnæləsɪs/",
+      "pos": "noun",
+      "ja": "トレンド除去変動解析 (DFA)",
+      "nuance": "時系列の長距離相関性やフラクタル特性を評価するための代表的な非線形時系列解析手法。"
+    },
+    "symbolic dynamics": {
+      "ipa": "/sɪmˈbɒlɪk daɪˈnæmɪks/",
+      "pos": "noun",
+      "ja": "シンボリックダイナミクス",
+      "nuance": "連続的な時系列データを離散的な記号列に変換してパターンの出現確率やエントロピーを評価する非線形手法。"
+    },
+    "irreversibility": {
+      "ipa": "/ˌɪrɪˌvɜːrsəˈbɪləti/",
+      "pos": "noun",
+      "ja": "不可逆性",
+      "nuance": "時系列の時間反転に対する非対称性を捉える非線形解析特性であり、非線形非平衡ダイナミクスを反映する。"
+    }
+  }
+}
