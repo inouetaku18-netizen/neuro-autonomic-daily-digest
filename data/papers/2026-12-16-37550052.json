@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-16-37550052",
+  "entry_type": "daily_paper",
+  "date": "2026-12-16",
+  "pmid": "37550052",
+  "pmcid": "PMC10513075",
+  "doi_url": "https://doi.org/10.1523/JNEUROSCI.0383-23.2023",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37550052/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10513075/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience (2023)",
+  "impact_factor": 5.3,
+  "doi": "10.1523/JNEUROSCI.0383-23.2023",
+  "title_en": "Perturbed Information Processing Complexity in Experimental Epilepsy.",
+  "title_ja": "実験的てんかんにおける情報処理複雑性の撹乱",
+  "tags": [
+    "てんかん",
+    "海馬・嗅内皮質",
+    "情報理論・情報共有",
+    "神経振動ダイナミクス"
+  ],
+  "summary": {
+    "problem": "てんかんにおける認知障害などの併存症は恒常的な基底状態として存在するが、その基礎にある海馬・嗅内皮質での情報保存や共有といった基本的情報処理過程がどのように永続的に変容しているのかが未解明であった。",
+    "solution_and_method": "成熟雄性Wistarラットの実験的てんかんモデルを用い、徐波およびシータ振動状態における海馬と嗅内皮質間の情報保存（storage）および情報共有（sharing）のサブステート構成と時間的組織化を解析・検証した。",
+    "formula_block": "$$I(X; Y) = \\sum_{x \\in X} \\sum_{y \\in Y} p(x, y) \\log \\frac{p(x, y)}{p(x)p(y)}$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37550052</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1523/JNEUROSCI.0383-23.2023</text>\n</svg>",
+    "key_results": "てんかん群と対照群の双方で情報保存と共有は徐波・シータ振動をまたぐサブステートに組織化されていたが、てんかん群ではその内部組成と時間的組織化が崩壊し、脳状態選択性が部分的に喪失して無秩序な状態へと移行していた。",
+    "discussion_and_implications": "構造と機能の中間に位置するアルゴリズムレベルでの情報処理の撹乱が、てんかん（および他の疾患）に随伴する広範かつ創発的な認知障害などの併存疾患の基盤メカニズムである可能性が示唆された。",
+    "relevance_to_my_research": "脳状態依存的な情報保存・共有ダイナミクスの崩壊という知見は、脳波-心拍点過程モデルにおける脳状態遷移（徐波/シータ）と自律神経情報流の破綻評価、およびリザバー計算を用いた潜在状態推定への適用に応用可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 37550052</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1523/JNEUROSCI.0383-23.2023</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Comorbidities, such as cognitive deficits, which often accompany epilepsies, constitute a basal state, while seizures are rare and transient events. This suggests that neural dynamics, in particular those supporting cognitive function, are altered in a permanent manner in epilepsy. Here, we test the hypothesis that primitive processes of information processing at the core of cognitive function (i.e., storage and sharing of information) are altered in the hippocampus and the entorhinal cortex in experimental epilepsy in adult, male Wistar rats. We find that information storage and sharing are organized into substates across the stereotypic states of slow and theta oscillations in both epilepsy and control conditions. However, their internal composition and organization through time are disrupted in epilepsy, partially losing brain state selectivity compared with controls, and shifting toward a regimen of disorder. We propose that the alteration of information processing at this algorithmic level of computation, the theoretical intermediate level between structure and function, may be a mechanism behind the emergent and widespread comorbidities associated with epilepsy, and perhaps other disorders.SIGNIFICANCE STATEMENT Comorbidities, such as cognitive deficits, which often accompany epilepsies, constitute a basal state, while seizures are rare and transient events. This suggests that neural dynamics, in particular those supporting cognitive function, are altered in a permanent manner in epilepsy. Here, we show that basic processes of information processing at the core of cognitive function (i.e., storage and sharing of information) are altered in the hippocampus and the entorhinal cortex (two regions involved in memory processes) in experimental epilepsy. Such disruption of information processing at the algorithmic level itself could underlie the general performance impairments in epilepsy.",
+            "ja": "てんかんにしばしば伴う認知機能障害などの併存疾患は基底状態を形成する一方で、発作は稀で一過性のイベントである。このことは、神経ダイナミクス、特に認知機能を支えるダイナミクスが、てんかんにおいて恒久的に変化していることを示唆している。本研究では、成熟雄性Wistarラットを用いた実験的てんかんにおいて、認知機能の中核にある情報処理の初期的プロセス（すなわち、情報の保存と共有）が海馬および嗅内皮質で変化しているという仮説を検証する。情報保存と共有は、てんかん条件と対照条件の双方において、徐波およびシータ振動の定型的な状態にわたるサブステートへと組織化されていることが見出された。しかしながら、それらの内部組成および時間を通じた組織化はてんかんにおいて崩壊しており、対照群と比較して脳状態選択性を部分的に失い、無秩序な領域へとシフトしていた。構造と機能の間の理論的中間レベルである計算のこのアルゴリズムレベルでの情報処理の変化が、てんかんや恐らく他の障害に関連する創発的で広範な併存疾患の背後にあるメカニズムである可能性があると提唱する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "comorbidities": {
+      "ipa": "/ˌkoʊmɔːrˈbɪdətiz/",
+      "pos": "noun",
+      "ja": "併存疾患・併存症",
+      "nuance": "主疾患に伴って生じる二次的または並行的な病的状態を指す。"
+    },
+    "primitive": {
+      "ipa": "/ˈprɪmətɪv/",
+      "pos": "adj",
+      "ja": "原始的な・基本単位の",
+      "nuance": "高度な機能の基礎をなす初等的・基底的な処理単位を指す。"
+    },
+    "substates": {
+      "ipa": "/ˈsʌbsteɪts/",
+      "pos": "noun",
+      "ja": "サブステート・下位状態",
+      "nuance": "主要な巨視的状態（マクロ状態）の内部に存在する微細な状態区分。"
+    },
+    "regimen": {
+      "ipa": "/ˈrɛdʒɪmən/",
+      "pos": "noun",
+      "ja": "領域・様式・レジーム",
+      "nuance": "物理的・数理的システムが従う動態の動作領域や法則的枠組み。"
+    },
+    "algorithmic level": {
+      "ipa": "/ˌælɡəˈrɪðmɪk ˈlɛvəl/",
+      "pos": "noun phrase",
+      "ja": "アルゴリズムレベル",
+      "nuance": "デイヴィッド・マーの計算論的神経科学における、ハードウェアと目的機能の中間に位置する計算表現・手順の階層。"
+    }
+  }
+}

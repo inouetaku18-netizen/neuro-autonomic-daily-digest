@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-16-39969545",
+  "entry_type": "daily_paper",
+  "date": "2026-12-16",
+  "pmid": "39969545",
+  "pmcid": "PMC12534353",
+  "doi_url": "https://doi.org/10.1007/s00508-025-02501-1",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39969545/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12534353/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Wiener klinische Wochenschrift (2025)",
+  "impact_factor": 2.0,
+  "doi": "10.1007/s00508-025-02501-1",
+  "title_en": "Feasibility and acceptance of transdermal auricular vagus nerve stimulation using a TENS device in females suffering from long COVID fatigue.",
+  "title_ja": "Long COVID倦怠感に苦しむ女性におけるTENS機器を用いた経皮的耳介迷走神経刺激の実行可能性および受容性",
+  "tags": [
+    "迷走神経刺激(VNS)",
+    "Long COVID",
+    "心拍変動(HRV)",
+    "自律神経機能障害"
+  ],
+  "summary": {
+    "problem": "Long COVIDは女性に多く、自律神経障害や慢性炎症による倦怠感や呼吸困難を引き起こすが、有効な根本的治療法が確立されていない。",
+    "solution_and_method": "女性患者36名を対象に、TENS機器を用いた耳介迷走神経刺激（10 Hz、25 Hz、対照2 Hz）を3ヶ月間実施する前向き盲検無作為化対照試験（RCT）を行い、症状・HRV・唾液コルチゾールを評価した。",
+    "formula_block": "$$\\Delta \\text{Score} = \\text{Score}_{\\text{12 weeks}} - \\text{Score}_{\\text{baseline}}$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39969545</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s00508-025-02501-1</text>\n</svg>",
+    "key_results": "全周波数群で12週後に倦怠感と呼吸困難が軽減し、QOLが改善した。重大な副作用はなく安全性も示された。一方、HRVおよび朝の唾液中コルチゾール値には試験を通じた有意な変動は認められなかった。",
+    "discussion_and_implications": "経皮的耳介VNSはLong COVID女性の倦怠感緩和に安全かつ有効な介入手段になり得るが、HRVや内分泌マーカーへの定量的影響解明にはより大規模な検証が必要である。",
+    "relevance_to_my_research": "耳介VNS刺激がHRVに与える影響のモニタリングや、自律神経系への神経調整フィードバック制御を構築する際の実臨床エビデンスおよび閉ループ刺激プロトコル設計の基礎データとして役立つ。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 39969545</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s00508-025-02501-1</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[BACKGROUND] The COVID-19 pandemic has led to significant health challenges, with some individuals developing long COVID characterized by persistent symptoms such as fatigue, dyspnea and cognitive difficulties lasting weeks or months after infection. This condition predominantly affects women and may involve prolonged inflammation and autonomic nervous system dysfunction. Current treatments focus on symptom relief and vagus nerve stimulation (VNS) is being investigated for its potential therapeutic benefits.\n\n[METHODS] This pilot study was a prospective, blinded, randomized controlled trial involving 36 female long COVID patients aged 18-70 years. Participants were assigned to three groups receiving VNS at frequencies of 10 Hz, 25 Hz, or a control of 2 Hz for 3 months. Outcomes were assessed at baseline, after 4 and 12 weeks.\n\n[RESULTS] The study revealed that all VNS treatment groups experienced reduction in symptoms associated with long COVID, particularly in fatigue and dyspnea, after 12 weeks. Participants across all frequencies reported an improvement in health-related quality of life. Heart rate variability remained stable throughout the trial, and no significant changes in morning salivary cortisol levels were seen across groups.\n\n[DISCUSSION] Vagus nerve stimulation may offer therapeutic benefits for women with long COVID, particularly in reducing fatigue and dyspnea. The treatment was found to be safe, with no significant side effects reported; however, further research with larger study groups is needed to confirm these findings and examine the long-term effects of VNS on autonomic nervous system function.",
+            "ja": "【背景】COVID-19パンデミックは重大な健康上の課題をもたらし、一部の個人は感染後数週間または数ヶ月続く倦怠感、呼吸困難、認知機能障害などの持続的な症状を特徴とするLong COVIDを発症している。この病態は主に女性に影響を及ぼし、長期の炎症や自律神経系機能不全を伴う可能性がある。現在の治療法は症状の緩和に焦点を当てており、迷走神経刺激（VNS）がその潜在的な治療的利益について調査されている。【方法】本パイロット研究は、18〜70歳の女性Long COVID患者36名を対象とした前向き盲検無作為化対照試験であった。参加者は、10 Hz、25 Hzの周波数、または対照として2 Hzで3ヶ月間VNSを受ける3つのグループに割り当てられた。アウトカムはベースライン、4週間後、12週間後に評価された。【結果】本研究により、すべてのVNS治療群で12週間後にLong COVIDに関連する症状、特に倦怠感と呼吸困難の軽減が認められた。すべての周波数の参加者が健康関連生活の質の改善を報告した。心拍変動は試験を通じて安定したままであり、朝の唾液中コルチゾール濃度には群間で有意な変化は見られなかった。【考察】迷走神経刺激は、女性のLong COVID患者において、特に倦怠感や呼吸困難の軽減において治療的利益を提供する可能性がある。重大な副作用は報告されず、治療は安全であることが確認された。しかし、これらの知見を確認し、自律神経系機能に対するVNSの長期的な影響を検証するためには、より大規模な研究グループによるさらなる研究が必要である。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "transdermal auricular vagus nerve stimulation": {
+      "ipa": "/trænzˈdɜːrməl ɔːˈrɪkjələr ˈveɪɡəs nɜːrv ˌstɪmjuˈleɪʃən/",
+      "pos": "noun phrase",
+      "ja": "経皮的耳介迷走神経刺激 (taVNS)",
+      "nuance": "耳介の迷走神経耳介枝領域に皮膚表面から非侵襲的に電気刺激を与える技術。"
+    },
+    "feasibility": {
+      "ipa": "/ˌfiːzəˈbɪləti/",
+      "pos": "noun",
+      "ja": "実行可能性・実現性",
+      "nuance": "臨床試験や治療法が実用・継続可能であるかを評価する指標。"
+    },
+    "dyspnea": {
+      "ipa": "/dɪspˈniːə/",
+      "pos": "noun",
+      "ja": "呼吸困難",
+      "nuance": "呼吸が苦しい自覚症状を指す医学用語。"
+    },
+    "salivary cortisol": {
+      "ipa": "/ˈsæləvɛri ˈkɔːrtəsɔːl/",
+      "pos": "noun phrase",
+      "ja": "唾液中コルチゾール",
+      "nuance": "視床下部-下垂体-副腎（HPA）系のストレス応答活性を反映する非侵襲生体指標。"
+    },
+    "randomized controlled trial": {
+      "ipa": "/ˈrændəmaɪzd kənˈtroʊld ˈtraɪəl/",
+      "pos": "noun phrase",
+      "ja": "無作為化対照試験 (RCT)",
+      "nuance": "被験者を無作為に治療群と比較群に割り当てて効果を検証する科学的根拠レベルの高い研究デザイン。"
+    }
+  }
+}

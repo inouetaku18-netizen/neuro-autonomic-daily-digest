@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-16-40818995",
+  "entry_type": "daily_paper",
+  "date": "2026-12-16",
+  "pmid": "40818995",
+  "pmcid": "PMC12357881",
+  "doi_url": "https://doi.org/10.1038/s42003-025-08685-6",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40818995/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12357881/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Communications biology (2025)",
+  "impact_factor": 5.9,
+  "doi": "10.1038/s42003-025-08685-6",
+  "title_en": "Dynamic brain-heart interaction in sleep characterized by variational phase-amplitude coupling framework.",
+  "title_ja": "変分位相振幅結合フレームワークによって特徴付けられる睡眠時の動的脳心臓相互作用",
+  "tags": [
+    "脳心臓相互作用",
+    "変分位相振幅結合(vPAC)",
+    "睡眠動態",
+    "閉塞性睡眠時無呼吸症(OSA)"
+  ],
+  "summary": {
+    "problem": "中枢神経系（EEG）と自律神経系（心拍変動）の睡眠中における動的相互作用は重要であるにもかかわらず、非線形・非定常性に起因するスプリアス（偽陽性）結合の影響もあり、詳細な結合様態が不明であった。",
+    "solution_and_method": "非線形・非定常データに頑健な変分位相振幅結合（variational PAC）フレームワークを開発し、シミュレーション検証した上で、健常者およびOSA患者の睡眠時のEEG周波数と心拍RR間隔データに適用解析した。",
+    "formula_block": "$$\\text{PAC}(\\phi_{\\text{EEG}}, A_{\\text{HRV}}) = \\mathbb{E}[A_{\\text{HRV}} \\cdot e^{i \\phi_{\\text{EEG}}}]$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40818995</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s42003-025-08685-6</text>\n</svg>",
+    "key_results": "EEGデルタ波がHRVのLFおよびHF双方と頑健に結合することを確認した。また覚醒から睡眠への移行期に脱結合現象が観察された。OSA患者では健常者と比較してLFとδ波の結合が強化され、HFとδ波の結合が減弱していた。",
+    "discussion_and_implications": "皮質デルタ波と心拍成分のカップリングがANS-CNS連関の重要指標であり、覚醒移行期の脱結合やOSAにおける変調不全パターンが病態生理バイオマーカーとして機能することが示された。",
+    "relevance_to_my_research": "EEG位相とHRV振幅の変分PAC手法は、脳-心臓連関点過程モデルにおけるクロスモダリティ結合パラメータの同定、およびクープマン作用素を用いた位相空間ダイナミクスの線形化解析に直接展開できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40818995</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s42003-025-08685-6</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Sleep is a complex physiological state characterized by synchronized cortical and cardiac oscillations, which reflect dynamic communication and interaction between the central (CNS) and autonomic (ANS) nervous systems, crucial for maintaining homeostasis and overall health. However, the dynamic interplay between CNS and ANS rhythmicities in sleep remains unclear. Here, we present a variational phase-amplitude coupling framework that associates frequency modulations of the electroencephalogram and cardiac R-peak intervals across sleep dynamics. We validate the robustness of our method on spurious couplings by nonlinear or nonstationary simulations. Moreover, delta-range slow cortical oscillations exhibit robust coupling with both the low- (HRV-LF) and high-frequency (HRV-HF) constituents of RR-interval heart-rate variability, thereby constituting a cardinal electrophysiological signature of ANS-CNS modulation. Furthermore, we highlight the significance of the \"decoupling phenomenon\" in a transitional period from wake to sleep for sleep preparation, and discover stronger couplings between the HRV-LF component and EEG-δ wave, and weaker couplings between the HRV-HF component and EEG-δ activity for obstructive sleep apnea (OSA) patients compared to healthy individuals, and finally uncover the key patterns of brain-heart interaction in both healthy cohorts and OSA patients during sleep.",
+            "ja": "睡眠は皮質および心臓の同期した振動によって特徴付けられる複雑な生理学的状態であり、中枢神経系（CNS）と自律神経系（ANS）の間の動的な伝達と相互作用を反映しており、恒常性と全体的な健康を維持するために不可欠である。しかしながら、睡眠中におけるCNSとANSのリズム間の動的相互作用は依然として不明である。ここでは、睡眠ダイナミクスにわたる脳波の周波数変調と心臓Rピーク間隔を関連付ける変分位相振幅結合フレームワークを提示する。非線形または非定常シミュレーションにより、スプリアス結合に対する本手法の頑健性を検証する。さらに、デルタ帯域の遅い皮質振動は、RR間隔心拍変動の低周波（HRV-LF）成分および高周波（HRV-HF）成分の双方と頑健な結合を示し、これによりANS-CNS変調の主要な電気生理学的特徴を構成している。さらに、覚醒から睡眠への移行期における睡眠準備のための「脱結合現象」の重要性を強調し、閉塞性睡眠時無呼吸症（OSA）患者では健常人と比較してHRV-LF成分とEEG-δ波の間の結合が強く、HRV-HF成分とEEG-δ活動の間の結合が弱いことを発見し、最終的に睡眠中の健常コホートとOSA患者の双方における脳心臓相互作用の主要パターンを明らかにする。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "phase-amplitude coupling": {
+      "ipa": "/feɪz ˈæmplɪtuːd ˈkʌplɪŋ/",
+      "pos": "noun phrase",
+      "ja": "位相振幅結合 (PAC)",
+      "nuance": "ある低周波信号の位相に高周波信号の振幅（エンベロープ）が変調・同期する現象。"
+    },
+    "spurious couplings": {
+      "ipa": "/ˈspjʊriəs ˈkʌplɪŋz/",
+      "pos": "noun phrase",
+      "ja": "スプリアス結合（見かけの偽結合）",
+      "nuance": "データの非定常性や非線形歪みによって真の相互作用がないにもかかわらず統計的に現れる偽の結合。"
+    },
+    "cardinal": {
+      "ipa": "/ˈkɑːrdɪnl/",
+      "pos": "adj",
+      "ja": "主要な・基本的な",
+      "nuance": "現象やシステムを特徴づける最も根幹的で中核的な性質を修飾する語。"
+    },
+    "decoupling phenomenon": {
+      "ipa": "/diːˈkʌplɪŋ fəˈnɑːmɪnɑːn/",
+      "pos": "noun phrase",
+      "ja": "脱結合現象",
+      "nuance": "連関・同期していた2つの動的システム間の結合が一時的または恒常的に消失・減弱する現象。"
+    },
+    "obstructive sleep apnea": {
+      "ipa": "/əbˈstrʌktɪv sliːp æpˈniːə/",
+      "pos": "noun phrase",
+      "ja": "閉塞性睡眠時無呼吸症 (OSA)",
+      "nuance": "睡眠中に上気道閉塞により無呼吸・低呼吸を反復し、自律神経や脳動態を撹乱する臨床病態。"
+    }
+  }
+}

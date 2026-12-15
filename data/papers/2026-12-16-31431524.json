@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-16-31431524",
+  "entry_type": "daily_paper",
+  "date": "2026-12-16",
+  "pmid": "31431524",
+  "pmcid": "PMC6731666",
+  "doi_url": "https://doi.org/10.1073/pnas.1902653116",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31431524/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6731666/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America (2019)",
+  "impact_factor": 11.1,
+  "doi": "10.1073/pnas.1902653116",
+  "title_en": "Robust computation with rhythmic spike patterns.",
+  "title_ja": "リズミカルなスパイクパターンによるロバストな計算",
+  "tags": [
+    "スパイキングニューラルネットワーク",
+    "アトラクターダイナミクス",
+    "位相-タイミングマッピング",
+    "ニューロモルフィック計算"
+  ],
+  "summary": {
+    "problem": "スパイクタイミングに基づく神経符号化は高速・低消費電力である反面、ノイズや摂動に対して脆弱であり、計算応用や理論モデル構築の大きな制限となっていた。",
+    "solution_and_method": "複素位相角と振幅を固定点アトラクターとして保持する閾値フェーザ連想記憶（TPAM）を理論構築し、そのエネルギー関数を導出。さらにresonate-and-fire型およびシナプス遅延付きintegrate-and-fire型の2種のスパイキング網で実装・シミュレーションした。",
+    "formula_block": "$$E = -\\frac{1}{2} \\sum_{j,k} W_{jk} z_j^* z_k, \\quad z_j = r_j e^{i\\theta_j}$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 31431524</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1073/pnas.1902653116</text>\n</svg>",
+    "key_results": "TPAMは疎なパターンに対して高い記憶容量を達成した。スパイキングネットワークにマッピングされた固定点は、摂動に対して極めてロバストな周期的高精度スパイク発火状態として安定に機能した。",
+    "discussion_and_implications": "複素アトラクターダイナミクスと周期的スパイクタイミングの一致を理論的に解明したことで、生体内スパイク列の解釈枠組みを与え、ロバストな次世代ニューロモルフィック計算基盤を提供できる。",
+    "relevance_to_my_research": "位相-タイミング写像と安定アトラクター形成の理論は、心拍点過程信号の位相復元、リザバー計算（RC）におけるスパイキング入力エンコーディング、およびクープマン作用素を用いた位相同期制御器設計に有用である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 31431524</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1073/pnas.1902653116</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Information coding by precise timing of spikes can be faster and more energy efficient than traditional rate coding. However, spike-timing codes are often brittle, which has limited their use in theoretical neuroscience and computing applications. Here, we propose a type of attractor neural network in complex state space and show how it can be leveraged to construct spiking neural networks with robust computational properties through a phase-to-timing mapping. Building on Hebbian neural associative memories, like Hopfield networks, we first propose threshold phasor associative memory (TPAM) networks. Complex phasor patterns whose components can assume continuous-valued phase angles and binary magnitudes can be stored and retrieved as stable fixed points in the network dynamics. TPAM achieves high memory capacity when storing sparse phasor patterns, and we derive the energy function that governs its fixed-point attractor dynamics. Second, we construct 2 spiking neural networks to approximate the complex algebraic computations in TPAM, a reductionist model with resonate-and-fire neurons and a biologically plausible network of integrate-and-fire neurons with synaptic delays and recurrently connected inhibitory interneurons. The fixed points of TPAM correspond to stable periodic states of precisely timed spiking activity that are robust to perturbation. The link established between rhythmic firing patterns and complex attractor dynamics has implications for the interpretation of spike patterns seen in neuroscience and can serve as a framework for computation in emerging neuromorphic devices.",
+            "ja": "スパイクの正確なタイミングによる情報コーディングは、従来のレートコーディングよりも高速でエネルギー効率に優れている可能性がある。しかし、スパイクタイミングコードは脆弱であることが多く、理論神経科学や計算用途での利用が制限されてきた。ここでは、複素状態空間におけるアトラクターニューラルネットワークの一種を提案し、位相からタイミングへのマッピングを通じて、ロバストな計算特性を持つスパイキングニューラルネットワークを構築するためにそれがどのように活用できるかを示す。Hopfieldネットワークのようなヘッブ型ニューラル連想記憶に基づいて、我々はまず閾値フェーザ連想記憶（TPAM）ネットワークを提案する。成分が連続値の位相角と二値の大きさを取り得る複素フェーザパターンは、ネットワークダイナミクスにおける安定した固定点として保存および想起されることができる。TPAMは疎なフェーザパターンを保存する際に高い記憶容量を達成し、我々はその固定点アトラクターダイナミクスを支配するエネルギー関数を導出する。第2に、TPAMにおける複素代数計算を近似する2つのスパイキングニューラルネットワークを構築する。すなわち、resonate-and-fireニューロンを用いた還元モデルと、シナプス遅延および再帰結合された抑制性介在ニューロンを持つintegrate-and-fireニューロンの生物学的に妥当なネットワークである。TPAMの固定点は、摂動に対して頑健な、正確なタイミングを持つスパイキング活動の安定した周期的状態に対応する。リズミカルな発火パターンと複素アトラクターダイナミクスとの間に確立された関連性は、神経科学で見られるスパイクパターンの解釈に示唆を与え、新しいニューロモルフィックデバイスにおける計算のフレームワークとして機能し得る。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "rate coding": {
+      "ipa": "/reɪt ˈkoʊdɪŋ/",
+      "pos": "noun phrase",
+      "ja": "レートコーディング（発火頻度符号化）",
+      "nuance": "スパイクの個々の発生時刻ではなく、単位時間あたりの発火数・頻度で情報を表現する方式。"
+    },
+    "phasor": {
+      "ipa": "/ˈfeɪzər/",
+      "pos": "noun",
+      "ja": "フェーザ（位相ベクトル）",
+      "nuance": "複素平面上で振幅と位相角によって正弦波振動を表現する数理表現。"
+    },
+    "associative memory": {
+      "ipa": "/əˈsoʊsiətɪv ˈmɛmri/",
+      "pos": "noun phrase",
+      "ja": "連想記憶",
+      "nuance": "入力の一部やノイズを含む情報から、記憶された完全な固定点パターンを想起・復元するネットワーク。"
+    },
+    "resonate-and-fire": {
+      "ipa": "/ˈrɛzəneɪt ænd faɪr/",
+      "pos": "adj / compound noun",
+      "ja": "レゾネート・アンド・ファイア",
+      "nuance": "膜電位の共振（サブスレッショルド振動）特性を利用して発火するニューロン数理モデル。"
+    },
+    "neuromorphic devices": {
+      "ipa": "/ˌnʊroʊˈmɔːrfɪk dɪˈvaɪsɪz/",
+      "pos": "noun phrase",
+      "ja": "ニューロモルフィックデバイス",
+      "nuance": "生体の神経回路網の物理的・スパイク動作特性を模倣した省電力ハードウェア素子。"
+    }
+  }
+}

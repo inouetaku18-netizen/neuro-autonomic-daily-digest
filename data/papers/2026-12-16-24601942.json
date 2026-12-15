@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-16-24601942",
+  "entry_type": "daily_paper",
+  "date": "2026-12-16",
+  "pmid": "24601942",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1080/17461391.2014.884169",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24601942/",
+  "pmc_url": "",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "European journal of sport science (2014)",
+  "impact_factor": 3.8,
+  "doi": "10.1080/17461391.2014.884169",
+  "title_en": "Characterisation of baroreflex sensitivity of recreational ultra-endurance athletes.",
+  "title_ja": "レクリエーション系ウルトラ持久力アスリートの圧受容器反射感受性の特性評価",
+  "tags": [
+    "心拍変動(HRV)",
+    "圧受容器反射感受性(BRS)",
+    "自律神経機能",
+    "持久力運動"
+  ],
+  "summary": {
+    "problem": "過酷なウルトラ持久力イベントが一般・レクリエーション層のアスリートの自律神経系（HRV、BPV、BRS）に及ぼす生理学的影響はエリート選手に比べて解明が進んでいなかった。",
+    "solution_and_method": "レクリエーション系ウルトラ持久力選手25名（レース前後測定）とマッチさせた対照群25名（ベースライン測定）を対象に、HRV、BPV、スペクトル解析によるBRSを計測・比較した。",
+    "formula_block": "$$\\text{BRS} = \\frac{\\Delta \\text{R-R interval}}{\\Delta \\text{SBP}} \\quad [\\text{ms/mmHg}]$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 24601942</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1080/17461391.2014.884169</text>\n</svg>",
+    "key_results": "レース後、選手はLFが50.3±21.6 n.u.から65.9±20.4 n.u.へ有意に上昇(p=0.01)、HFが45.0±22.4 n.u.から23.9±13.1 n.u.へ有意に減少(p<0.001)し、BRSも有意に低下した。ベースラインBRSは対照群と同等（13.96±10.82 vs 11.39±5.33 ms/mmHg）であった。",
+    "discussion_and_implications": "レクリエーション選手でも過酷なレース後には交感神経活動の増大と圧受容体機能低下が生じることが示され、運動負荷による心血管自律神経変調の急性モニタリング指標としてのBRS/HRVの有効性が確認された。",
+    "relevance_to_my_research": "血圧と心拍の連関（BRS）の急激な変化は、非線形心拍変動解析や点過程モデルにおける圧受容反射フィードバックゲインの時間変動パラメータ同定およびロバスト制御器設計の検証例として直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 24601942</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1080/17461391.2014.884169</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Altered autonomic function has been identified following ultra-endurance event participation among elite world-class athletes. Despite dramatic increases in recreational athlete participation in these ultra-endurance events, the physiological effects on these athletes are less known. This investigation sought to characterise changes in surrogate measures of autonomic function: heart rate variability (HRV), blood pressure variability (BPV) and baroreceptor sensitivity (BRS) following ultra-endurance race participation. Further, we sought to compare baseline measures among ultra-endurance athletes and recreationally active controls not participating in the ultra-endurance race. Recreational ultra-endurance athletes (n = 25, 44.6 ± 8.2 years, 8 females) and recreationally active age, sex and body mass index matched controls (n = 25) were evaluated. Measurements of HRV, BPV and BRS were collected pre- and post-race for recreational ultra-endurance athletes and at baseline, for recreationally active controls. Post-race, ultra-endurance athletes demonstrated significantly greater sympathetic modulation [low frequency (LF) power HRV: 50.3 ± 21.6 normalised units (n.u.) to 65.9 ± 20.4 n.u., p = 0.01] and significantly lower parasympathetic modulation [high frequency (HF) power HRV: 45.0 ± 22.4 n.u. to 23.9 ± 13.1 n.u., p < 0.001] and BRS. Baseline measurements BRS (spectral: 13.96 ± 10.82 ms·mmHg(-1) vs. 11.39 ± 5.33 ms·mmHg(-1)) were similar among recreational ultra-endurance athletes and recreationally active controls, though recreational ultra-endurance athletes demonstrated greater parasympathetic modulation of some HRV and BPV measures. Recreational ultra-endurance athletes experienced increased sympathetic tone and declines in BRS post-race, similar to previously reported elite world-class ultra-endurance athletes, though still within normal population ranges.",
+            "ja": "エリート世界クラスのアスリートにおいて、ウルトラ持久力イベント参加後に自律神経機能の変化が確認されている。これらのウルトラ持久力イベントへのレクリエーション系アスリートの参加が劇的に増加しているにもかかわらず、これらアスリートに対する生理学的影響はあまり知られていない。本研究は、ウルトラ持久力レース参加後における自律神経機能の代理指標である心拍変動（HRV）、血圧変動（BPV）、および圧受容器反射感受性（BRS）の変化を特徴付けることを目的とした。さらに、ウルトラ持久力アスリートと、ウルトラ持久力レースに参加しないレクリエーション活動的対照群との間でベースライン測定値を比較することを目的とした。レクリエーション系ウルトラ持久力アスリート（n = 25、44.6 ± 8.2歳、女性8名）および年齢、性別、体格指数をマッチさせたレクリエーション活動的対照群（n = 25）を評価した。HRV、BPV、およびBRSの測定値は、レクリエーション系ウルトラ持久力アスリートについてはレース前後に、レクリエーション活動的対照群についてはベースラインで収集された。レース後、ウルトラ持久力アスリートは有意に高い交感神経変調［HRVの低周波（LF）パワー：50.3 ± 21.6正規化単位（n.u.）から65.9 ± 20.4 n.u.、p = 0.01］と有意に低い副交感神経変調［HRVの高周波（HF）パワー：45.0 ± 22.4 n.u.から23.9 ± 13.1 n.u.、p < 0.001］およびBRSを示した。ベースライン測定値のBRS（スペクトル法：13.96 ± 10.82 ms·mmHg(-1) vs. 11.39 ± 5.33 ms·mmHg(-1)）はレクリエーション系ウルトラ持久力アスリートとレクリエーション活動的対照群の間で同等であったが、レクリエーション系ウルトラ持久力アスリートは一部のHRVおよびBPV指標でより大きな副交感神経変調を示した。レクリエーション系ウルトラ持久力アスリートは、正常な母集団範囲内ではあるものの、過去に報告されたエリート世界クラスのウルトラ持久力アスリートと同様に、レース後に交感神経緊張の増加とBRSの低下を経験した。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "baroreflex sensitivity": {
+      "ipa": "/ˌbæroʊrɪˈflɛks ˌsɛnsəˈtɪvɪti/",
+      "pos": "noun phrase",
+      "ja": "圧受容器反射感受性",
+      "nuance": "血圧変動に対する心拍周期（RR間隔）の緩衝反射能の大きさを示す生理指標。"
+    },
+    "surrogate measures": {
+      "ipa": "/ˈsɜːrəɡɪt ˈmɛʒərz/",
+      "pos": "noun phrase",
+      "ja": "代理指標",
+      "nuance": "直接測定が困難な自律神経活動などを間接的かつ非侵襲的に反映する指標。"
+    },
+    "normalised units": {
+      "ipa": "/ˈnɔːrməlaɪzd ˈjuːnɪts/",
+      "pos": "noun phrase",
+      "ja": "正規化単位",
+      "nuance": "全周波数パワーの変動を除外してLFやHFの相対比率を比較するための規格化単位。"
+    },
+    "parasympathetic modulation": {
+      "ipa": "/ˌpærəsɪmpəˈθɛtɪk ˌmɑːdʒəˈleɪʃən/",
+      "pos": "noun phrase",
+      "ja": "副交感神経性変調",
+      "nuance": "迷走神経を介して心周期長を動的に制御・抑制する自律神経調整作用。"
+    },
+    "sympathetic tone": {
+      "ipa": "/sɪmpəˈθɛtɪk toʊn/",
+      "pos": "noun phrase",
+      "ja": "交感神経緊張",
+      "nuance": "交感神経系の持続的または基底的な興奮水準のこと。"
+    }
+  }
+}
