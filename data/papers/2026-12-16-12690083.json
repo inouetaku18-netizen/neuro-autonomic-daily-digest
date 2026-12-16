@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-16-12690083",
+  "entry_type": "daily_paper",
+  "date": "2026-12-16",
+  "pmid": "12690083",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1038/oby.2003.76",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/12690083/",
+  "pmc_url": "",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "Obesity research (2003)",
+  "impact_factor": 4.0,
+  "doi": "10.1038/oby.2003.76",
+  "title_en": "Assessment of cardiac autonomic modulation during adolescent obesity.",
+  "title_ja": "思春期肥満における心臓自律神経変調の評価",
+  "tags": [
+    "心拍変動",
+    "ポアンカレプロット",
+    "自律神経バランス",
+    "思春期肥満"
+  ],
+  "summary": {
+    "problem": "小児・思春期肥満における心血管自律神経機能障害が、肥満の罹患期間（持続期間）によってどのように進行・変化するか、および非線形HRV解析手法の有効性を明らかにする必要がある。",
+    "solution_and_method": "肥満児50名（期間別にROB、IOB、OBに分類）と痩身対照群12名を対象に、24時間心電図等を用いて時間領域指標（rMSSD、pNN50等）、周波数領域指標（LF、HF、LF/HF等）、および非線形指標（ポアンカレプロットの幅、象限法）を算出して比較検討した。",
+    "formula_block": "$$\\text{RMSSD} = \\sqrt{\\frac{1}{N-1}\\sum_{i=1}^{N-1}(RR_{i+1} - RR_i)^2}$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 12690083</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/oby.2003.76</text>\n</svg>",
+    "key_results": "副交感神経指標（HF、rMSSD、pNN50、散布図幅）は全肥満群で有意に低下。交感神経指標（LF正規化単位、LF/HF）は初期（ROB）で有意に上昇したが長期群（IOB、OB）では対照群と同等となり二相性挙動を示した。一方、非線形指標は肥満期間とともに減少傾向を示した。",
+    "discussion_and_implications": "思春期肥満に伴う自律神経調節の変化は罹患期間に依存しており、交感神経緊張の代償的適応（二相性挙動）が存在する。ポアンカレプロット等の非線形解析は、線形周波数解析とは異なる側面から自律神経バランスの変調を敏感に評価できる。",
+    "relevance_to_my_research": "ポアンカレ散布図幅や象限法といった非線形幾何学的手法と線形周波数解析の差異は、心拍点過程ダイナミクスにおける瞬時非線形結合のモデル化やKoopmanモード解析による状態空間再構成の特徴量抽出に有用である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 12690083</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/oby.2003.76</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[OBJECTIVE] To investigate the cardiovascular autonomic function in pediatric obesity of different duration by using standard time domain, spectral heart rate variability (HRV), and nonlinear methods.\n\n[RESEARCH METHODS AND PROCEDURES] Fifty obese children (13.9 +/- 1.7 years) were compared with 12 lean subjects (12.9 +/- 1.6 years). Obese children were classified as recent obese (ROB) (<4 years), intermediate obese (IOB) (4 to 7 years), and long-term obese (OB) (>7 years). In all participants, we performed blood pressure (BP) measurements, laboratory tests, and 24-hour electrocardiogram/ambulatory BP monitoring. The spectral power was quantified in total power, very low-frequency (LF) power, high-frequency (HF) power, and LF to HF ratio. Total, long-term, and short-term time domain HRV were calculated. Poincaré plot and quadrant methods were used as nonlinear techniques.\n\n[RESULTS] All obese groups had higher casual and ambulatory BP and higher glucose, homeostasis model assessment, and triglyceride levels. All parameters reflecting parasympathetic tone (HF band, root mean square successive difference, proportion of successive normal-to-normal intervals, and scatterplot width) were significantly and persistently reduced in all obese groups in comparison with lean controls. LF normalized units, LF/HF, and cardiac acceleration (reflecting sympathetic activation) were significantly increased in the ROB group. In IOB and OB groups, LF, but not nonlinear, measures were similar to lean controls, suggesting biphasic behavior of sympathetic tone, whereas nonlinear analysis showed a decreasing trend with the duration of obesity. Long-term HRV measures were significantly reduced in ROB and IOB.\n\n[DISCUSSION] Autonomic nervous system changes in adolescent obesity seem to be related to its duration. Nonlinear methods of scatterplot and quadrant analysis permit assessment of autonomic balance, despite measuring different aspects of HRV.",
+            "ja": "[目的] 罹患期間の異なる小児肥満における心血管自律神経機能を、標準的な時間領域法、スペクトル心拍変動（HRV）法、および非線形手法を用いて調査すること。[研究方法および手順] 肥満児50名（13.9±1.7歳）を痩身対照群12名（12.9±1.6歳）と比較した。肥満児は最近の肥満（ROB、4年未満）、中間的肥満（IOB、4〜7年）、長期肥満（OB、7年超）に分類された。全参加者に対し、血圧（BP）測定、臨床検査、24時間心電図/自由行動下血圧モニタリングを実施した。スペクトルパワーは、全パワー、超低周波数（LF）パワー、高周波数（HF）パワー、およびLF/HF比として定量化された。全時間領域、長期時間領域、短期時間領域のHRVが算出された。非線形手法としてポアンカレプロット法および象限法が用いられた。[結果] すべての肥満群で随時血圧および自由行動下血圧が高く、血糖、恒常性モデル評価（HOMA）、中性脂肪値が高かった。副交感神経緊張を反映するすべてのパラメータ（HF帯域、平均二乗差平方根、連続正常間隔差の割合、散布図の幅）は、痩身対照群と比較してすべての肥満群で有意かつ持続的に低下していた。交感神経活性化を反映するLF正規化単位、LF/HF、および心臓加速は、ROB群で有意に増加した。IOB群およびOB群では、非線形指標とは異なりLF指標は痩身対照群と同等であり交感神経緊張の二相性挙動が示唆されたが、非線形解析では肥満期間に伴う減少傾向が示された。長期HRV指標はROB群およびIOB群で有意に低下していた。[考察] 思春期肥満における自律神経系の変化は、その罹患期間に関連しているようである。散布図法および象限法による非線形手法は、HRVの異なる側面を測定しているにもかかわらず、自律神経バランスの評価を可能にする。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "heart rate variability": {
+      "ipa": "/hɑːrt reɪt ˌvɛəriəˈbɪləti/",
+      "pos": "noun",
+      "ja": "心拍変動（HRV）",
+      "nuance": "心拍間隔（RR間隔）の微小な周期変動であり、自律神経活動の非侵襲的指標。"
+    },
+    "poincaré plot": {
+      "ipa": "/pwɛ̃kæˈreɪ plɒt/",
+      "pos": "noun",
+      "ja": "ポアンカレプロット",
+      "nuance": "連続するRR間隔（RR_n vs RR_{n+1}）を2次元平面にプロットする非線形解析手法。"
+    },
+    "parasympathetic tone": {
+      "ipa": "/ˌpærəsɪmpəˈθɛtɪk toʊn/",
+      "pos": "noun",
+      "ja": "副交感神経緊張",
+      "nuance": "迷走神経を介して心拍数を抑制する定常的・活動的な調節作用。"
+    },
+    "biphasic": {
+      "ipa": "/baɪˈfeɪzɪk/",
+      "pos": "adj",
+      "ja": "二相性の",
+      "nuance": "初期上昇と後期低下のように、経過に伴い反応パターンが2段階に分かれる性質。"
+    },
+    "quadrant methods": {
+      "ipa": "/ˈkwɒdrənt ˈmɛθədz/",
+      "pos": "noun",
+      "ja": "象限法",
+      "nuance": "散布図を象限に分割して心拍の加減速ダイナミクスを定量評価する幾何学的解析法。"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-16-31422643",
+  "entry_type": "daily_paper",
+  "date": "2026-12-16",
+  "pmid": "31422643",
+  "pmcid": "PMC6727900",
+  "doi_url": "https://doi.org/10.23876/j.krcp.19.014",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31422643/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6727900/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Kidney research and clinical practice (2019)",
+  "impact_factor": 3.5,
+  "doi": "10.23876/j.krcp.19.014",
+  "title_en": "Neuroimmune interactions and kidney disease.",
+  "title_ja": "神経免疫相互作用と腎疾患",
+  "tags": [
+    "自律神経系",
+    "コリン作動性抗炎症経路",
+    "迷走神経刺激",
+    "腎虚血再灌流傷害"
+  ],
+  "summary": {
+    "problem": "腎虚血再灌流傷害をはじめとする腎疾患の病態進行において、自律神経系（迷走神経および腎交感神経）による免疫調節や組織恒常性維持のメカニズムを統合的に理解すること。",
+    "solution_and_method": "迷走神経刺激・超音波・拘束ストレスによる介入効果の検証、および組織透明化技術CUBICを用いた全腎3次元イメージングによる腎交感神経分布と虚血後動態の可視化、腎交感神経除神経モデルの検討。",
+    "formula_block": "$$\\text{Path: } \\text{Vagus Nerve} \\xrightarrow{\\text{ACh}} \\text{Celiac Ggl} \\xrightarrow{\\text{NE}} \\text{Spleen } \\beta_2\\text{-AR}^+\\text{CD4}^+\\text{T} \\xrightarrow{\\text{ACh}} \\alpha 7\\text{nAChR}^+\\text{Macrophage}$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 31422643</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.23876/j.krcp.19.014</text>\n</svg>",
+    "key_results": "迷走神経刺激や超音波等はコリン作動性抗炎症経路を介して腎虚血再灌流保護をもたらす。CUBIC技術により腎交感神経が動脈周囲に局在し虚血後に脱神経されること、人為的交感神経除神経が腎疾患進行を抑制することが示された。",
+    "discussion_and_implications": "自律神経系は神経免疫連関を通じて腎臓の炎症および血流制御・病態進行に直接関与しており、迷走神経電気刺激や交感神経除神経術が腎疾患に対する新たな治療アプローチになり得る。",
+    "relevance_to_my_research": "迷走神経・交感神経刺激に対する抗炎症・血流調整ダイナミクスは、心臓自律神経系と腎・末梢循環をリンクさせた閉ループ制御（リザーバ計算やKoopman制御を用いた電気神経変調介入）の基盤概念となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 31422643</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.23876/j.krcp.19.014</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The autonomic nervous system plays critical roles in maintaining homeostasis in humans, directly regulating inflammation by altering the activity of the immune system. The cholinergic anti-inflammatory pathway is a well-studied neuroimmune interaction involving the vagus nerve. CD4-positive T cells expressing β2 adrenergic receptors and macrophages expressing the alpha 7 subunit of the nicotinic acetylcholine receptor in the spleen receive neurotransmitters such as norepinephrine and acetylcholine and are key mediators of the cholinergic anti-inflammatory pathway. Recent studies have demonstrated that vagus nerve stimulation, ultrasound, and restraint stress elicit protective effects against renal ischemia-reperfusion injury. These protective effects are induced primarily via activation of the cholinergic anti-inflammatory pathway. In addition to these immunological roles, nervous systems are directly related to homeostasis of renal physiology. Whole-kidney three-dimensional visualization using the tissue clearing technique CUBIC (clear, unobstructed brain/body imaging cocktails and computational analysis) has illustrated that renal sympathetic nerves are primarily distributed around arteries in the kidneys and denervated after ischemia-reperfusion injury. In contrast, artificial renal sympathetic denervation has a protective effect against kidney disease progression in murine models. Further studies are needed to elucidate how neural networks are involved in progression of kidney disease.",
+            "ja": "自律神経系はヒトの恒常性維持において極めて重要な役割を果たしており、免疫系の活性を変化させることによって炎症を直接制御している。コリン作動性抗炎症経路は、迷走神経が関与するよく研究された神経免疫相互作用である。脾臓においてβ2アドレナリン受容体を発現するCD4陽性T細胞およびニコチン性アセチルコリン受容体アルファ7サブユニットを発現するマクロファージは、ノルエピネフリンやアセチルコリンなどの神経伝達物質を受け取り、コリン作動性抗炎症経路の主要な媒介者である。最近の研究では、迷走神経刺激、超音波、および拘束ストレスが腎虚血再灌流傷害に対して保護効果を誘導することが実証されている。これらの保護効果は、主としてコリン作動性抗炎症経路の活性化を介して誘導される。これらの免疫学的役割に加えて、神経系は腎生理機能の恒常性に直接関連している。組織透明化技術CUBIC（clear, unobstructed brain/body imaging cocktails and computational analysis）を用いた腎臓全体の三次元可視化により、腎交感神経は主として腎臓内の動脈周囲に分布し、虚血再灌流傷害後に脱神経されることが明らかにされている。対照的に、人為的な腎交感神経除神経は、マウスモデルにおいて腎疾患の進行に対して保護効果を示す。腎疾患の進行に神経ネットワークがどのように関与しているかを解明するには、さらなる研究が必要である。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "cholinergic anti-inflammatory pathway": {
+      "ipa": "/ˌkoʊlɪˈnɜːrdʒɪk ˌænti ɪnˈflæmətɔːri ˈpæθweɪ/",
+      "pos": "noun",
+      "ja": "コリン作動性抗炎症経路",
+      "nuance": "迷走神経刺激からアセチルコリンを介してマクロファージの炎症性サイトカイン産生を抑制する神経免疫反射弓。"
+    },
+    "vagus nerve stimulation": {
+      "ipa": "/ˈveɪɡəs nɜːrv ˌstɪmjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "迷走神経刺激",
+      "nuance": "第X脳神経を電気的・物理的に刺激して自律神経反応を惹起するバイオ電子医学的手法。"
+    },
+    "ischemia-reperfusion injury": {
+      "ipa": "/ɪˈskiːmiə ˌriːpərˈfjuːʒən ˈɪndʒəri/",
+      "pos": "noun",
+      "ja": "虚血再灌流傷害",
+      "nuance": "血流途絶後の再開通に伴い活性酸素や炎症反応により生じる組織障害。"
+    },
+    "sympathetic denervation": {
+      "ipa": "/ˌsɪmpəˈθɛtɪk ˌdiːnɜːrˈveɪʃən/",
+      "pos": "noun",
+      "ja": "交感神経除神経",
+      "nuance": "交感神経線維を切断または焼灼等により遮断し神経伝達を止める手技。"
+    },
+    "tissue clearing": {
+      "ipa": "/ˈtɪʃuː ˈklɪərɪŋ/",
+      "pos": "noun",
+      "ja": "組織透明化",
+      "nuance": "生物組織の光散乱・吸収を抑えて透明化し、深部まで3次元蛍光観察を可能にする技術。"
+    }
+  }
+}

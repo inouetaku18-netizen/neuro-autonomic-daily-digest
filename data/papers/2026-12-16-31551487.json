@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-16-31551487",
+  "entry_type": "daily_paper",
+  "date": "2026-12-16",
+  "pmid": "31551487",
+  "pmcid": "PMC6760206",
+  "doi_url": "https://doi.org/10.1038/s41598-019-50391-x",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31551487/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6760206/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Scientific reports (2019)",
+  "impact_factor": 4.6,
+  "doi": "10.1038/s41598-019-50391-x",
+  "title_en": "Data Driven Investigation of Bispectral Index Algorithm.",
+  "title_ja": "二重スペクトル指数（BIS）アルゴリズムのデータ駆動型調査",
+  "tags": [
+    "脳波解析",
+    "二重スペクトル指数",
+    "機械学習",
+    "麻酔深度"
+  ],
+  "summary": {
+    "problem": "麻酔深度指標であるBISは脳波サブパラメータの非線形関数による統計的多変量モデルで算出されるが、専売特許（proprietary）アルゴリズムの詳細はその一部しか公開・特定されていない。",
+    "solution_and_method": "全身麻酔患者5,427人の臨床データ（学習80%、検証20%）を対象に、ヒストグラムから5つのBIS範囲を定義。決定木分析で分類サブパラメータおよび閾値を決定し、RANSAC重回帰分析によって各範囲のBIS算出式を導出し、陽性的中率と中央値絶対誤差（MAE）で検証した。",
+    "formula_block": "$$\\text{MAE} = \\text{median}(|y_i - \\hat{y}_i|)$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 31551487</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41598-019-50391-x</text>\n</svg>",
+    "key_results": "バースト抑制比、筋電図パワー、95%スペクトルエッジ周波数、相対ベータ比の4つの指標から4階層の決定木を構築した。5つの範囲における陽性的中率はBIS増加順に100%、80%、80%、85%、89%であり、回帰モデルのMAE平均値はBIS値で4.1であった。",
+    "discussion_and_implications": "BIS値の範囲ごとに異なる重み付けを行う複数の脳波サブパラメータを用いた算出モデルをデータ駆動で構築可能であることが示され、臨床現場で遭遇する異常なBIS値の解釈や原因究明に寄与する。",
+    "relevance_to_my_research": "脳波サブパラメータの非線形重み付け構造やRANSACを用いたロバストな回帰推定は、非線形な脳神経ダイナミクスの状態遷移モデリングやKoopman作用素を用いたデータ駆動型同定・制御の観測関数設計に応用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 31551487</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1038/s41598-019-50391-x</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Bispectral index (BIS), a useful marker of anaesthetic depth, is calculated by a statistical multivariate model using nonlinear functions of electroencephalography-based subparameters. However, only a portion of the proprietary algorithm has been identified. We investigated the BIS algorithm using clinical big data and machine learning techniques. Retrospective data from 5,427 patients who underwent BIS monitoring during general anaesthesia were used, of which 80% and 20% were used as training datasets and test datasets, respectively. A histogram of data points was plotted to define five BIS ranges representing the depth of anaesthesia. Decision tree analysis was performed to determine the electroencephalography subparameters and their thresholds for classifying five BIS ranges. Random sample consensus regression analyses were performed using the subparameters to derive multiple linear regression models of BIS calculation in five BIS ranges. The performance of the decision tree and regression models was externally validated with positive predictive value and median absolute error, respectively. A four-level depth decision tree was built with four subparameters such as burst suppression ratio, power of electromyogram, 95% spectral edge frequency, and relative beta ratio. Positive predictive values were 100%, 80%, 80%, 85% and 89% in the order of increasing BIS in the five BIS ranges. The average of median absolute errors of regression models was 4.1 as BIS value. A data driven BIS calculation algorithm using multiple electroencephalography subparameters with different weights depending on BIS ranges has been proposed. The results may help the anaesthesiologists interpret the erroneous BIS values observed during clinical practice.",
+            "ja": "麻酔深度の有用な指標である二重スペクトル指数（BIS）は、脳波に基づくサブパラメータの非線形関数を用いた統計的多変量モデルによって算出される。しかし、専売特許であるアルゴリズムの一部しか特定されていない。本研究では、臨床ビッグデータと機械学習技術を用いてBISアルゴリズムを調査した。全身麻酔下でBISモニタリングを受けた患者5,427人の後ろ向きデータを使用し、その80%を学習用データセット、20%をテスト用データセットとして使用した。データポイントのヒストグラムをプロットして麻酔深度を表す5つのBIS範囲を定義した。決定木分析を実施し、5つのBIS範囲を分類するための脳波サブパラメータとその閾値を決定した。5つのBIS範囲におけるBIS算出の重回帰モデルを導出するために、サブパラメータを用いたランダムサンプルコンセンサス（RANSAC）回帰分析を実施した。決定木および回帰モデルの性能は、それぞれ陽性的中率および中央値絶対誤差により外部検証された。4つのサブパラメータ（バースト抑制比、筋電図パワー、95%スペクトルエッジ周波数、相対ベータ比）を用いて4階層の深さの決定木が構築された。陽性的中率は、5つのBIS範囲におけるBISの増加順に100%、80%、80%、85%、89%であった。回帰モデルの中央値絶対誤差の平均はBIS値として4.1であった。BIS範囲に応じて異なる重みを持つ複数の脳波サブパラメータを用いたデータ駆動型のBIS算出アルゴリズムが提案された。本結果は、麻酔科医が臨床業務中に観察される誤ったBIS値を解釈するのに役立つ可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "bispectral index": {
+      "ipa": "/baɪˈspɛktrəl ˈɪndɛks/",
+      "pos": "noun",
+      "ja": "二重スペクトル指数",
+      "nuance": "脳波の周波数・位相情報を統合して麻酔深度を0から100で数値化した指標。"
+    },
+    "subparameters": {
+      "ipa": "/sʌbpəˈræmɪtərz/",
+      "pos": "noun",
+      "ja": "サブパラメータ、下位指標",
+      "nuance": "総合スコアを計算するために抽出・入力される個々の構成要素。"
+    },
+    "burst suppression ratio": {
+      "ipa": "/bɜːrst səˈprɛʃən ˈreɪʃioʊ/",
+      "pos": "noun",
+      "ja": "バースト抑制比",
+      "nuance": "深い麻酔時や脳低活動時に現れる等電位（平坦）脳波の出現時間割合。"
+    },
+    "spectral edge frequency": {
+      "ipa": "/ˈspɛktrəl ɛdʒ ˈfriːkwənsi/",
+      "pos": "noun",
+      "ja": "スペクトルエッジ周波数",
+      "nuance": "脳波パワーの全スペクトル中、特定の割合（本研究では95%）が含まれる上限周波数。"
+    },
+    "random sample consensus": {
+      "ipa": "/ˈrændəm ˈsæmpəl kənˈsɛnsəs/",
+      "pos": "noun",
+      "ja": "ランダムサンプルコンセンサス（RANSAC）",
+      "nuance": "外れ値（ノイズ）を含むデータセットからロバストにモデル適合を行う反復的アルゴリズム。"
+    }
+  }
+}
