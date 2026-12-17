@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-17-30377843",
+  "entry_type": "daily_paper",
+  "date": "2026-12-17",
+  "pmid": "30377843",
+  "pmcid": "PMC6459795",
+  "doi_url": "https://doi.org/10.1007/s10286-018-0568-1",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/30377843/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6459795/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Clinical autonomic research : official journal of the Clinical Autonomic Research Society (2019)",
+  "impact_factor": 3.8,
+  "doi": "10.1007/s10286-018-0568-1",
+  "title_en": "Ictal autonomic changes as a tool for seizure detection: a systematic review.",
+  "title_ja": "発作検出ツールとしての発作時自律神経変化：システマティックレビュー",
+  "tags": [
+    "発作検出",
+    "心拍変動",
+    "自律神経系",
+    "システマティックレビュー"
+  ],
+  "summary": {
+    "problem": "てんかん発作に伴う合併症を防ぎ治療を評価するためには早期の自動発作検出が重要であるが、自律神経パラメータを用いたアルゴリズムの性能や研究の質が系統的に評価されていなかった。",
+    "solution_and_method": "PubMedおよびEmbaseを検索し、自律神経機能変化に基づく自動発作検出アルゴリズムの原著論文21件（心拍変動・心拍数・QRS波形の単一モダリティ15件、HR・QTc・SpO2・EDA・加速度のマルチモーダル6件）を対象に、QUADAS-2および報告品質基準を用いて感度と誤報率（FAR）を比較検討した。",
+    "formula_block": "$$\\mathrm{FAR} = \\frac{\\mathrm{Total\\ False\\ Alarms}}{\\mathrm{Monitoring\\ Time\\ (hours)}}$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 30377843</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s10286-018-0568-1</text>\n</svg>",
+    "key_results": "前向き検証を行っていたのはわずか2件であった。後ろ向き検証アルゴリズムでは、マルチモーダルの方が単一モダリティより誤報率が低い傾向を示した（平均感度：71-100% vs 64-96%、平均FAR：0.0-2.4回/時 vs 0.7-5.4回/時）。全体として研究の質は低くサンプルサイズも小さかった。",
+    "discussion_and_implications": "単一モダリティの自律神経指標のみでは誤報率が高すぎて臨床的に許容できる水準に達しないため、今後は多次元の生体信号を組み合わせたマルチモーダル検出アルゴリズムの大規模前向き検証が不可欠である。",
+    "relevance_to_my_research": "点過程モデルや非線形HRV解析を用いた心臓・自律神経動態のリアルタイムモニタリングにおいて、臨床応用時に最大のボトルネックとなる誤報率（FAR）の抑制に向け、マルチモーダルデータ統合手法を設計する動機付けとなる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 30377843</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1007/s10286-018-0568-1</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[PURPOSE] Adequate epileptic seizure detection may have the potential to minimize seizure-related complications and improve treatment evaluation. Autonomic changes often precede ictal electroencephalographic discharges and therefore provide a promising tool for timely seizure detection. We reviewed the literature for seizure detection algorithms using autonomic nervous system parameters.\n\n[METHODS] The PubMed and Embase databases were systematically searched for original human studies that validate an algorithm for automatic seizure detection based on autonomic function alterations. Studies on neonates only and pilot studies without performance data were excluded. Algorithm performance was compared for studies with a similar design (retrospective vs. prospective) reporting both sensitivity and false alarm rate (FAR). Quality assessment was performed using QUADAS-2 and recently reported quality standards on reporting seizure detection algorithms.\n\n[RESULTS] Twenty-one out of 638 studies were included in the analysis. Fifteen studies presented a single-modality algorithm based on heart rate variability (n = 10), heart rate (n = 4), or QRS morphology (n = 1), while six studies assessed multimodal algorithms using various combinations of HR, corrected QT interval, oxygen saturation, electrodermal activity, and accelerometry. Most studies had small sample sizes and a short follow-up period. Only two studies performed a prospective validation. A tendency for a lower FAR was found for retrospectively validated algorithms using multimodal autonomic parameters compared to those using single modalities (mean sensitivity per participant 71-100% vs. 64-96%, and mean FAR per participant 0.0-2.4/h vs. 0.7-5.4/h).\n\n[CONCLUSIONS] The overall quality of studies on seizure detection using autonomic parameters is low. Unimodal autonomic algorithms cannot reach acceptable performance as false alarm rates are still too high. Larger prospective studies are needed to validate multimodal automatic seizure detection.",
+            "ja": "[目的] 適切なてんかん発作検出は、発作関連合併症を最小限に抑え治療評価を向上させる可能性を秘めている。自律神経の変化はしばしば発作時の脳波放電に先行するため、タイムリーな発作検出のための有望なツールとなる。我々は、自律神経系パラメータを用いた発作検出アルゴリズムに関する文献をレビューした。[方法] 自律神経機能の変化に基づく自動発作検出アルゴリズムを検証したヒトを対象とする原著研究を、PubMedおよびEmbaseデータベースで網羅的に検索した。新生児のみを対象とした研究および性能データのないパイロット研究は除外した。感度と誤報率（FAR）の両方を報告している同様のデザイン（後ろ向き vs 前向き）の研究について、アルゴリズムの性能を比較した。品質評価はQUADAS-2および最近報告された発作検出アルゴリズムの報告に関する品質基準を用いて実施した。[結果] 638件の研究のうち21件が解析に対象となった。15件の研究が心拍変動（n = 10）、心拍数（n = 4）、またはQRS波形（n = 1）に基づく単一モダリティアルゴリズムを提示し、6件の研究が心拍数（HR）、補正QT間隔、酸素飽和度、皮膚電気活動、加速度計の様々な組み合わせを用いたマルチモーダルアルゴリズムを評価していた。大部分の研究はサンプルサイズが小さく追跡期間が短かった。前向き検証を実施していたのは2件の研究のみであった。後ろ向きに検証されたアルゴリズムにおいて、マルチモーダル自律神経パラメータを用いたものは、単一モダリティを用いたものと比較してFARが低くなる傾向が認められた（参加者あたりの平均感度は71-100% vs 64-96%、参加者あたりの平均FARは0.0-2.4回/時 vs 0.7-5.4回/時）。[結論] 自律神経パラメータを用いた発作検出に関する研究の全体的な質は低い。誤報率が依然として高すぎるため、単一モダリティの自律神経アルゴリズムでは許容可能な性能に到達できない。マルチモーダル自動発作検出を検証するためには、より大規模な前向き研究が必要である。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "ictal": {
+      "ipa": "/ˈɪktəl/",
+      "pos": "adj",
+      "ja": "発作時の",
+      "nuance": "てんかん発作が実際に発生している最中を指す臨床神経学の専門用語（発作間欠期はinterictal）。"
+    },
+    "false alarm rate": {
+      "ipa": "/fɔːls əˈlɑːrm reɪt/",
+      "pos": "noun",
+      "ja": "誤報率",
+      "nuance": "発作が生じていないのにアルゴリズムが誤って陽性と判定した頻度（通常、回/時などで表される）。"
+    },
+    "heart rate variability": {
+      "ipa": "/hɑːrt reɪt ˌvɛəriəˈbɪlɪti/",
+      "pos": "noun",
+      "ja": "心拍変動",
+      "nuance": "心拍間隔（RR間隔）の周期的な時間的ゆらぎ。自律神経活動の動的バランスを反映する。"
+    },
+    "electrodermal activity": {
+      "ipa": "/ɪˌlɛktroʊˈdɜːrməl ækˈtɪvɪti/",
+      "pos": "noun",
+      "ja": "皮膚電気活動",
+      "nuance": "交感神経刺激に伴う汗腺活動により生じる皮膚の電気伝導度の変化。"
+    },
+    "multimodal": {
+      "ipa": "/ˌmʌltiˈmoʊdəl/",
+      "pos": "adj",
+      "ja": "マルチモーダルの、多態的な",
+      "nuance": "心電図、呼吸、体動、脳波など異なるモダリティの複数の生体信号系列を組み合わせて解析する手法。"
+    }
+  }
+}

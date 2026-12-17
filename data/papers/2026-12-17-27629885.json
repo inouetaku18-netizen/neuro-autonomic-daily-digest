@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-17-27629885",
+  "entry_type": "daily_paper",
+  "date": "2026-12-17",
+  "pmid": "27629885",
+  "pmcid": "PMC5256968",
+  "doi_url": "https://doi.org/10.1152/ajpregu.00101.2016",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/27629885/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5256968/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "American journal of physiology. Regulatory, integrative and comparative physiology (2016)",
+  "impact_factor": 3.1,
+  "doi": "10.1152/ajpregu.00101.2016",
+  "title_en": "Nonlinear identification of the total baroreflex arc: higher-order nonlinearity.",
+  "title_ja": "圧受容器反射全弓の非線形同定：高次非線形性",
+  "tags": [
+    "圧受容器反射",
+    "システム同定",
+    "Volterraモデル",
+    "Urysonモデル"
+  ],
+  "summary": {
+    "problem": "頸動脈洞圧から動脈圧に至る圧受容器反射全弓の非線形特性において、2次非線形モデルを超える3次以上の高次非線形ダイナミクスを導入することの必要性および重要性が明らかになっていなかった。",
+    "solution_and_method": "迷走神経・大動脈減圧神経を切断した正常血圧および高血圧ラットの開ループガウス白色雑音CSP入力データに対し、ノンパラメトリックおよびパラメトリック同定法を用いて3次のVolterraモデルおよびUrysonモデルを構築し、未学習データに対する決定係数R2と閾値・飽和特性の予測能を2次モデルと比較評価した。",
+    "formula_block": "$$y(t) = h_0 + \\sum_{n=1}^{N} \\int \\dots \\int h_n(\\tau_1, \\dots, \\tau_n) \\prod_{i=1}^n x(t - \\tau_i) d\\tau_i$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 27629885</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1152/ajpregu.00101.2016</text>\n</svg>",
+    "key_results": "未学習データに対する予測R2値は、最良の3次Volterraモデルで0.69±0.03（正常血圧）および0.70±0.03（高血圧）、最良の3次Urysonモデルで0.71±0.03および0.73±0.03であり、従来の2次Urysonモデルの値（双方0.71±0.03）と有意差がなかった（P > 0.1）。閾値処理や飽和特性の予測精度も2次モデルを上回らなかった。",
+    "discussion_and_implications": "本実験条件下における交感神経性圧受容器反射全弓の表現には2次Urysonモデルで十分であり、説明不可能な動脈圧変動の要因の一部は上位脳中枢活動に起因することが示唆された。",
+    "relevance_to_my_research": "心血管循環動態の非線形システム同定において、モデル次数（2次 vs 3次以上）の選定根拠となる知見であり、リザーバコンピューティングやKoopman作用素を用いた心血管・血圧制御モデルの複雑性設計に直結する。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 27629885</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1152/ajpregu.00101.2016</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The total baroreflex arc is the open-loop system relating carotid sinus pressure (CSP) to arterial pressure (AP). The nonlinear dynamics of this system were recently characterized. First, Gaussian white noise CSP stimulation was employed in open-loop conditions in normotensive and hypertensive rats with sectioned vagal and aortic depressor nerves. Nonparametric system identification was then applied to measured CSP and AP to establish a second-order nonlinear Uryson model. The aim in this study was to assess the importance of higher-order nonlinear dynamics via development and evaluation of a third-order nonlinear model of the total arc using the same experimental data. Third-order Volterra and Uryson models were developed by employing nonparametric and parametric identification methods. The R2 values between the AP predicted by the best third-order Volterra model and measured AP in response to Gaussian white noise CSP not utilized in developing the model were 0.69 ± 0.03 and 0.70 ± 0.03 for normotensive and hypertensive rats, respectively. The analogous R2 values for the best third-order Uryson model were 0.71 ± 0.03 and 0.73 ± 0.03. These R2 values were not statistically different from the corresponding values for the previously established second-order Uryson model, which were both 0.71 ± 0.03 (P > 0.1). Furthermore, none of the third-order models predicted well-known nonlinear behaviors including thresholding and saturation better than the second-order Uryson model. Additional experiments suggested that the unexplained AP variance was partly due to higher brain center activity. In conclusion, the second-order Uryson model sufficed to represent the sympathetically mediated total arc under the employed experimental conditions.",
+            "ja": "圧受容器反射全弓は、頸動脈洞圧（CSP）を動脈圧（AP）に関連付ける開ループ系である。このシステムの非線形ダイナミクスは最近特徴づけられた。まず、迷走神経および大動脈神経を切断した正常血圧ラットおよび高血圧ラットにおいて、開ループ条件下でガウス性白色雑音CSP刺激を用いた。次に、測定されたCSPおよびAPにノンパラメトリックシステム同定を適用し、2次非線形ウリソン（Uryson）モデルを確立した。本研究の目的は、同一の実験データを用いて全弓の3次非線形モデルを開発および評価することにより、高次非線形ダイナミクスの重要性を評価することであった。ノンパラメトリックおよびパラメトリック同定法を採用して、3次ボルテラ（Volterra）モデルおよびウリソンモデルを開発した。モデル開発に使用されなかったガウス性白色雑音CSPに対する、最良の3次ボルテラモデルによって予測されたAPと測定されたAPとの間のR2値は、正常血圧ラットで0.69 ± 0.03、高血圧ラットで0.70 ± 0.03であった。最良の3次ウリソンモデルに対する同様のR2値は0.71 ± 0.03および0.73 ± 0.03であった。これらのR2値は、以前に確立された2次ウリソンモデルの対応する値（いずれも0.71 ± 0.03）と統計的に差がなかった（P > 0.1）。さらに、いずれの3次モデルも、閾値処理や飽和を含むよく知られた非線形挙動を2次ウリソンモデルより良好に予測しなかった。追加の実験により、説明のつかないAP分散は部分的に上位脳中枢の活動に起因することが示唆された。結論として、2次ウリソンモデルは、採用された実験条件下で交感神経を介した全弓を表現するのに十分であった。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "baroreflex": {
+      "ipa": "/ˌbæroʊˈriːflɛks/",
+      "pos": "noun",
+      "ja": "圧受容器反射",
+      "nuance": "血圧変化を頸動脈洞や大動脈弓の受容器が感知し、自律神経を介して血圧を一定に保つ負帰還制御機構。"
+    },
+    "nonparametric": {
+      "ipa": "/ˌnɒnpærəˈmɛtrɪk/",
+      "pos": "adj",
+      "ja": "ノンパラメトリックな、非母数の",
+      "nuance": "対象システムの構造や伝達関数に特定の固定パラメータ形式を仮定せず、核関数などを直接推定する同定手法。"
+    },
+    "carotid sinus pressure": {
+      "ipa": "/kəˈrɒtɪd ˈsaɪnəs ˈprɛʃər/",
+      "pos": "noun",
+      "ja": "頸動脈洞圧",
+      "nuance": "頸動脈洞内の内圧。圧受容器反射の開ループ実験において主要な入力信号として用いられる。"
+    },
+    "thresholding": {
+      "ipa": "/ˈθrɛʃˌhoʊldɪŋ/",
+      "pos": "noun",
+      "ja": "閾値処理、閾値特性",
+      "nuance": "入力信号がある一定の大きさに達するまで出力が現れない非線形現象。"
+    },
+    "saturation": {
+      "ipa": "/ˌsætʃəˈreɪʃən/",
+      "pos": "noun",
+      "ja": "飽和",
+      "nuance": "入力の増大に対して出力が頭打ちとなり、それ以上変化しなくなる非線形現象。"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-17-32792840",
+  "entry_type": "daily_paper",
+  "date": "2026-12-17",
+  "pmid": "32792840",
+  "pmcid": "PMC7414058",
+  "doi_url": "https://doi.org/10.1016/j.jsps.2020.06.016",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32792840/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7414058/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Saudi pharmaceutical journal : SPJ : the official publication of the Saudi Pharmaceutical Society (2020)",
+  "impact_factor": 4.1,
+  "doi": "10.1016/j.jsps.2020.06.016",
+  "title_en": "Non-pharmacological Interventions for Intractable Epilepsy.",
+  "title_ja": "難治性てんかんに対する非薬物療法的介入",
+  "tags": [
+    "難治性てんかん",
+    "迷走神経刺激",
+    "神経調節療法",
+    "ケトン食"
+  ],
+  "summary": {
+    "problem": "てんかん患者の約30%は抗てんかん薬に抵抗性を示す難治性てんかんであり、外科的手術も術後合併症のリスクから全患者に適応できるわけではないため、発作抑制とQOL向上のための代替治療法が求められている。",
+    "solution_and_method": "ケトン食やアナプレロティック食などの代謝療法、迷走神経刺激（VNS）・応答性神経刺激（RNS）・経頭蓋磁気刺激（TMS）などの神経調節療法、バイオフィードバックや音楽療法などの補完療法の作用機序、限界、臨床的エビデンスを文献レビューにより体系化した。",
+    "formula_block": "$$\\mathrm{Efficacy} = g(\\mathrm{Metabolic\\ Modulation},\\ \\mathrm{Neurostimulation},\\ \\mathrm{Complementary\\ Biofeedback})$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 32792840</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.jsps.2020.06.016</text>\n</svg>",
+    "key_results": "VNS、RNS、TMSといった電気・磁気刺激による神経調節療法や、炭水化物制限によるケトン食療法およびTCAサイクル中間体を回復するアナプレロティック食、さらにバイオフィードバックなどの補完療法が、難治性てんかんに対して有意な発作軽減・消失効果および忍容性を示すことが確認された。",
+    "discussion_and_implications": "多様な非薬物療法的アプローチの統合的メカニズムを理解することで、薬物抵抗性てんかん患者に対する個別化された安全かつ効果的な集学的治療戦略の構築が可能となる。",
+    "relevance_to_my_research": "迷走神経刺激（VNS）による脳-心臓連関の自律神経変調メカニズムや、脳波・バイオフィードバックを活用した非線形閉ループ神経刺激制御の基礎知見として極めて有用である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 32792840</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1016/j.jsps.2020.06.016</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "In 30% of epileptic individuals, intractable epilepsy represents a problem for the management of seizures and severely affects the patient's quality of life due to pharmacoresistance with commonly used antiseizure drugs (ASDs). Surgery is not the best option for all resistant patients due to its post-surgical consequences. Therefore, several alternative or complementary therapies have scientifically proven significant therapeutic potential for the management of seizures in intractable epilepsy patients with seizure-free occurrences. Various non-pharmacological interventions include metabolic therapy, brain stimulation therapy, and complementary therapy. Metabolic therapy works out by altering the energy metabolites and include the ketogenic diets (KD) (that is restricted in carbohydrates and mimics the metabolic state of the body as produced during fasting and exerts its antiepileptic effect) and anaplerotic diet (which revives the level of TCA cycle intermediates and this is responsible for its effect). Neuromodulation therapy includes vagus nerve stimulation (VNS), responsive neurostimulation therapy (RNS) and transcranial magnetic stimulation therapy (TMS). Complementary therapies such as biofeedback and music therapy have demonstrated promising results in pharmacoresistant epilepsies. The current emphasis of the review article is to explore the different integrated mechanisms of various treatments for adequate seizure control, and their limitations, and supportive pieces of evidence that show the efficacy and tolerability of these non-pharmacological options.",
+            "ja": "てんかん患者の30％において、難治性てんかんは発作管理上の課題であり、一般的に使用される抗てんかん薬（ASD）に対する薬剤耐性により患者のQOLを著しく損なっている。外科手術は、術後後遺症のためすべての抵抗性患者にとって最良の選択肢とはいえない。したがって、いくつかの代替療法または補完療法が、発作消失を伴う難治性てんかん患者の発作管理において、有意な治療的可能性を科学的に証明している。様々な非薬物療法的介入には、代謝療法、脳刺激療法、補完療法が含まれる。代謝療法はエネルギー代謝産物を変化させることで作用し、ケトン食療法（KD）（炭水化物を制限し、絶食中に生じる生体の代謝状態を模倣して抗てんかん効果を発揮する）およびアナプレロティック食（TCAサイクル中間体のレベルを回復させ、これが効果をもたらす）が含まれる。神経調節療法には、迷走神経刺激（VNS）、応答性神経刺激療法（RNS）、経頭蓋磁気刺激療法（TMS）が含まれる。バイオフィードバックや音楽療法などの補完療法は、薬剤抵抗性てんかんで有望な結果を示している。本総説の現在の主眼は、適切な発作制御のための様々な治療法の多様な統合的メカニズム、それらの限界、ならびにこれらの非薬物療法の有効性と忍容性を示す支持的証拠を探求することである。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "intractable epilepsy": {
+      "ipa": "/ɪnˈtræktəbəl ˈɛpɪˌlɛpsi/",
+      "pos": "noun",
+      "ja": "難治性てんかん",
+      "nuance": "複数の適切な抗てんかん薬を十分量投与しても発作が抑制されない薬剤抵抗性のてんかん病態。"
+    },
+    "pharmacoresistance": {
+      "ipa": "/ˌfɑːrməkoʊrɪˈzɪstəns/",
+      "pos": "noun",
+      "ja": "薬剤抵抗性",
+      "nuance": "薬物投与に対して生体が治療反応を示さない、または耐性を獲得している状態。"
+    },
+    "anaplerotic": {
+      "ipa": "/ˌænəplɪˈrɒtɪk/",
+      "pos": "adj",
+      "ja": "アナプレロティックな、中間体補充の",
+      "nuance": "生化学においてTCA回路などの中間代謝産物を補充・再生する経路や作用を指す専門用語。"
+    },
+    "neuromodulation": {
+      "ipa": "/ˌnjʊəroʊˌmɒdjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "神経調節（療法）",
+      "nuance": "電気刺激、磁気刺激、または化学物質を用いて神経回路の活動を直接調節・制御する介入技術。"
+    },
+    "vagus nerve stimulation": {
+      "ipa": "/ˈveɪɡəs nɜːrv ˌstɪmjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "迷走神経刺激（法）",
+      "nuance": "頸部迷走神経にパルス状電気刺激を与え、中枢神経系を調節して発作等を抑制する手法。"
+    }
+  }
+}

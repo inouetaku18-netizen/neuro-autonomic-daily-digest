@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-17-40421501",
+  "entry_type": "daily_paper",
+  "date": "2026-12-17",
+  "pmid": "40421501",
+  "pmcid": "PMC12382741",
+  "doi_url": "https://doi.org/10.1097/ACO.0000000000001521",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40421501/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12382741/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Current opinion in anaesthesiology (2025)",
+  "impact_factor": 2.3,
+  "doi": "10.1097/ACO.0000000000001521",
+  "title_en": "Advancing electroencephalography education in anesthesiology.",
+  "title_ja": "麻酔科学における脳波教育の推進",
+  "tags": [
+    "脳波モニタリング",
+    "麻酔深度",
+    "医学教育",
+    "周術期神経認知"
+  ],
+  "summary": {
+    "problem": "脳波モニタリングは麻酔深度の最適化や周術期アウトカムの改善に有用であるにもかかわらず、教育訓練の不足、複雑さに対する認識、処理済みEEG指標への過度な依存により、麻酔領域における実際の活用が制限されている。",
+    "solution_and_method": "短時間集中講義、eラーニング、シミュレーション実習、フィードバック付き臨床応用、自習教材、意図的練習、分散反復、コンピテンシー基盤の進度管理など、最新の教育手法とその有効性に関する文献レビューを実施した。",
+    "formula_block": "$$\\mathrm{Competency} = f(\\mathrm{Deliberate\\ Practice},\\ \\mathrm{Spaced\\ Repetition})$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40421501</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1097/ACO.0000000000001521</text>\n</svg>",
+    "key_results": "研究数は依然として限られているものの、短時間の体系的介入であっても麻酔科医のEEG解釈スキルおよび臨床的習熟度を有意に高めることができるというエビデンスが示されている。",
+    "discussion_and_implications": "EEG教育をレジデントプログラムに体系的に組み込み教員の指導力を強化することが、EEG判読の敷居を下げて標準的な臨床麻酔へ定着させ、患者の予後向上につなげるために重要である。",
+    "relevance_to_my_research": "リアルタイムEEG解析や神経ダイナミクスのモデリング技術を臨床麻酔現場に社会実装する際、生体信号の解釈性向上や医療従事者の教育支援ツールの設計指針として有用である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 40421501</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1097/ACO.0000000000001521</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[PURPOSE OF REVIEW] Electroencephalography (EEG) monitoring is a powerful tool for optimizing anesthesia depth and improving perioperative neurocognitive outcomes. Despite its potential, EEG adoption remains limited in anesthesiology due to training gaps, perceived complexity, and reliance on processed EEG indices. This review examines current educational strategies and highlights the need for structured EEG education in anesthesia training.\n\n[RECENT FINDINGS] Emerging educational methodologies include short, focused teaching sessions, electronic learning modules, simulation-based practice, real-time clinical application with feedback, and self-directed study resources. Deliberate practice, spaced repetition, and competency-based progression have shown significant promise in improving EEG interpretation skills among anesthesiologists. Research remains sparse, but existing evidence indicates that even brief, structured interventions can meaningfully enhance clinical proficiency.\n\n[SUMMARY] Structured, accessible EEG training programs are critical to demystifying EEG interpretation and integrating its use into standard anesthetic practice. Embedding EEG education into residency curricula by relying on modern educational techniques and promoting faculty development will be essential to ensure anesthesiologists are equipped to use EEG monitoring effectively, ultimately improving patient outcomes.",
+            "ja": "[レビューの目的] 脳波（EEG）モニタリングは、麻酔深度の最適化および周術期神経認知機能アウトカムの改善のための強力なツールである。その潜在性にもかかわらず、トレーニングの不足、認知された複雑さ、および処理されたEEG指標への依存により、麻酔科学におけるEEGの導入は依然として限定的である。本レビューでは、現在の教育戦略を調査し、麻酔科研修における体系的なEEG教育の必要性を強調する。[最近の知見] 新たに出現している教育方法論には、焦点を絞った短時間の教育セッション、eラーニングモジュール、シミュレーションベースの実習、フィードバックを伴うリアルタイムの臨床応用、自学自習用リソースが含まれる。意図的練習、分散反復、およびコンピテンシーベースの進行は、麻酔科医のEEG判読スキルの向上において大きな期待が持たれている。研究は依然として少ないものの、既存のエビデンスは、短時間の体系的な介入であっても臨床習熟度を有意に向上させ得ることを示している。[総括] 構造化されアクセスしやすいEEG研修プログラムは、EEG判読の難解さを解消し、その使用を標準的な麻酔診療に統合するために不可欠である。現代的な教育技術に依拠し教員開発を推進することによってEEG教育をレジデンシーのカリキュラムに組み込むことは、麻酔科医がEEGモニタリングを効果的に使用できる備えを確実にするために極めて重要であり、最終的には患者のアウトカムを改善する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "electroencephalography": {
+      "ipa": "/ɪˌlɛktroʊɪnˌsɛfəˈlɒɡrəfi/",
+      "pos": "noun",
+      "ja": "脳波測定、脳波記録法",
+      "nuance": "脳の電気的活動を頭皮上から記録する手法。論文ではEEGモニタリングとして頻出。"
+    },
+    "perioperative": {
+      "ipa": "/ˌpɛriˈɒpərətɪv/",
+      "pos": "adj",
+      "ja": "周術期の",
+      "nuance": "術前・術中・術後の一連の期間を包括して指す臨床医学用語。"
+    },
+    "deliberate practice": {
+      "ipa": "/dɪˈlɪbərət ˈpræktɪs/",
+      "pos": "noun",
+      "ja": "意図的練習",
+      "nuance": "明確な目標とフィードバックを持ち、弱点の克服を目的とする計画的な訓練手法。"
+    },
+    "spaced repetition": {
+      "ipa": "/speɪst ˌrɛpəˈtɪʃən/",
+      "pos": "noun",
+      "ja": "分散反復",
+      "nuance": "時間間隔を空けて復習を繰り返すことで長期記憶への定着を促す学習法。"
+    },
+    "competency-based": {
+      "ipa": "/ˈkɒmpɪtənsi beɪst/",
+      "pos": "adj",
+      "ja": "能力基盤型の、コンピテンシーベースの",
+      "nuance": "一定の時間経過ではなく、特定の技能や知識の習得度合いを基準として進度を評価する枠組み。"
+    }
+  }
+}

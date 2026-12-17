@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-17-30823707",
+  "entry_type": "daily_paper",
+  "date": "2026-12-17",
+  "pmid": "30823707",
+  "pmcid": "",
+  "doi_url": "https://doi.org/10.1063/1.5079686",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/30823707/",
+  "pmc_url": "",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Chaos (Woodbury, N.Y.) (2019)",
+  "impact_factor": 2.7,
+  "doi": "10.1063/1.5079686",
+  "title_en": "Consistency in echo-state networks.",
+  "title_ja": "エコーステートネットワークにおける一貫性",
+  "tags": [
+    "エコーステートネットワーク",
+    "リザーバコンピューティング",
+    "一般化同期",
+    "一貫性"
+  ],
+  "summary": {
+    "problem": "リザーバコンピューティングの基礎原理であるエコーステート特性（入力に駆動されたネットワーク応答の一意性や関数的依存性）を、一般化同期の枠組みから定量的に評価・可視化する手法が求められていた。",
+    "solution_and_method": "非線形力学系における一般化同期の拡張である「一貫性（Consistency）」の概念をエコーステートネットワーク（ESN）に導入し、同一入力を与えた同一パラメータ・異なる初期値の複製ネットワーク応答を比較する「レプリカテスト（replica test）」を用いて高次元ダイナミクスの一貫性レベルを測定した。",
+    "formula_block": "$$\\mathbf{x}(t+1) = (1 - Α)\\mathbf{x}(t) + Α \\tanh(\\mathbf{W}\\mathbf{x}(t) + \\mathbf{W}_{in}\\mathbf{u}(t+1))$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 30823707</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1063/1.5079686</text>\n</svg>",
+    "key_results": "レプリカテストを用いることで、高次元リザーバ層における応答の一貫性レベルが定量的に計測可能となり、エコーステート特性の包括的なプロファイルが得られた。",
+    "discussion_and_implications": "一貫性の概念を介してエコーステート特性を評価することで、リザーバネットワークが外部入力信号の履歴にどの程度一意に拘束されているかを厳密に解析できるようになり、RCの設計や性能評価に理論的基礎を提供する。",
+    "relevance_to_my_research": "生体時系列解析のためのリザーバコンピューティング（RC）やKoopman作用素制御において、非線形ネットワークのダイナミクスが自律神経・心血管・脳波入力に正しく同期しているかを検証・設計する数学的指標として直接応用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 30823707</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1063/1.5079686</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Consistency is an extension to generalized synchronization which quantifies the degree of functional dependency of a driven nonlinear system to its input. We apply this concept to echo-state networks, which are an artificial-neural network version of reservoir computing. Through a replica test, we measure the consistency levels of the high-dimensional response, yielding a comprehensive portrait of the echo-state property.",
+            "ja": "一貫性（Consistency）は、駆動される非線形システムの入力に対する関数的依存性の度合いを定量化する一般化同期の拡張概念である。我々はこの概念を、リザーバコンピューティングの人工ニューラルネットワーク版であるエコーステートネットワーク（ESN）に適用する。レプリカテストを通じて高次元応答の一貫性レベルを測定し、エコーステート特性の包括的な全体像をもたらす。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "consistency": {
+      "ipa": "/kənˈsɪstənsi/",
+      "pos": "noun",
+      "ja": "一貫性、コンシステンシー",
+      "nuance": "非線形力学系において同一入力を受けた際に系が初期値に依存せず一意な応答軌道を示す性質（一般化同期の拡張）。"
+    },
+    "generalized synchronization": {
+      "ipa": "/ˈdʒɛnərəˌlaɪzd ˌsɪŋkrənɪˈzeɪʃən/",
+      "pos": "noun",
+      "ja": "一般化同期",
+      "nuance": "駆動系と応答系の状態変数が恒等一致ではなく、滑らかな関数写像関係をもって同期する現象。"
+    },
+    "echo-state networks": {
+      "ipa": "/ˈɛkoʊ steɪt ˈnɛtwɜːrks/",
+      "pos": "noun",
+      "ja": "エコーステートネットワーク",
+      "nuance": "固定されたランダムな再帰結合層（リザーバ）を持ち、出力重みのみを線形学習する人工ニューラルネットワーク。"
+    },
+    "reservoir computing": {
+      "ipa": "/ˈrɛzərvwɑːr kəmˈpjuːtɪŋ/",
+      "pos": "noun",
+      "ja": "リザーバコンピューティング",
+      "nuance": "非線形力学系を高次元空間への射影器として利用し、出力層の線形回帰のみを学習させる計算パラダイム。"
+    },
+    "replica test": {
+      "ipa": "/ˈrɛplɪkə tɛst/",
+      "pos": "noun",
+      "ja": "レプリカテスト、複製テスト",
+      "nuance": "同一のシステムと入力に対し、異なる初期条件から得られた軌道同士の類似度を比較して同期や一貫性を測る検証法。"
+    }
+  }
+}
