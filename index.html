@@ -3083,11 +3083,7 @@
               for (const n of [...data.studyData.notes].reverse()) {
                 if (!existingIds.has(n.id)) window.englishStudyNotes.unshift(n);
               }
-              try {
-                localStorage.setItem('ACADEMIC_ENGLISH_NOTES', JSON.stringify(window.englishStudyNotes));
-              } catch (e) {
-                console.warn('ACADEMIC_ENGLISH_NOTES save skipped (quota exceeded):', e);
-              }
+              localStorage.setItem('ACADEMIC_ENGLISH_NOTES', JSON.stringify(window.englishStudyNotes));
               updateNoteCountBadge();
             }
             if (Array.isArray(data.studyData.wordbook) && typeof wordbook !== 'undefined' && Array.isArray(wordbook)) {
@@ -3100,11 +3096,7 @@
             }
             if (data.studyData.grammarCache && typeof data.studyData.grammarCache === 'object') {
               window.sentenceGrammarCache = { ...data.studyData.grammarCache, ...(window.sentenceGrammarCache || {}) };
-              try {
-                localStorage.setItem('SENTENCE_GRAMMAR_CACHE', JSON.stringify(window.sentenceGrammarCache));
-              } catch (e) {
-                console.warn('SENTENCE_GRAMMAR_CACHE save skipped (quota exceeded):', e);
-              }
+              localStorage.setItem('SENTENCE_GRAMMAR_CACHE', JSON.stringify(window.sentenceGrammarCache));
             }
           }
 
@@ -4302,23 +4294,26 @@ ${savedNotes ? `【好み表現】\n${savedNotes}` : ''}
       }
 
       function persistCustomImportedPapers() {
-        const customList = items.filter(i => i && i.isCustomPdf).map(paper => {
-          const stripSecs = (secs) => (secs || []).map(sec => ({
-            ...sec,
-            figures: (sec.figures || []).map(f => ({ ...f, imageUrl: '' }))
-          }));
-          return {
-            ...paper,
-            full_text: paper.full_text
-              ? { ...paper.full_text, sections: stripSecs(paper.full_text.sections) }
-              : paper.full_text,
-            sections: Array.isArray(paper.sections) ? stripSecs(paper.sections) : paper.sections
-          };
-        });
+        const customList = items.filter(i => i && i.isCustomPdf);
         try {
           localStorage.setItem('CUSTOM_IMPORTED_PAPERS', JSON.stringify(customList));
         } catch (e) {
-          console.warn('CUSTOM_IMPORTED_PAPERS save skipped (quota exceeded):', e);
+          const liteList = customList.map(paper => ({
+            ...paper,
+            full_text: {
+              sections: (paper.full_text?.sections || paper.sections || []).map(sec => ({
+                ...sec,
+                figures: (sec.figures || []).map(f => ({ ...f, imageUrl: '' }))
+              }))
+            },
+            sections: (paper.sections || []).map(sec => ({
+              ...sec,
+              figures: (sec.figures || []).map(f => ({ ...f, imageUrl: '' }))
+            }))
+          }));
+          try {
+            localStorage.setItem('CUSTOM_IMPORTED_PAPERS', JSON.stringify(liteList));
+          } catch (_) {}
         }
       }
 
@@ -5391,28 +5386,11 @@ ${archiveSummary ? `【根拠論文】\n${archiveSummary}` : ''}
 
         function cleanExtractedPageText(rawPageText) {
           return rawPageText
-            // ダウンロード・閲覧ログ・更新表示
             .replace(/Downloaded from\s+https?:\/\/\S+/gi, ' ')
             .replace(/\bby guest\s+on\s+\d{1,2}\s+[A-Za-z]+\s+\d{4}\b/gi, ' ')
-            .replace(/See the Terms and Conditions[\s\S]{0,120}?rules of use/gi, ' ')
-            .replace(/\bCheck for updates\b/gi, ' ')
-            // 著作権・ライセンス・査読履歴・公開日
-            .replace(/(?:Copyright\s*)?©\s*\d{4}[^.]{0,180}(?:\.|$)/gi, ' ')
-            .replace(/\b(?:Received|Revised|Accepted|Published|Available online)\s*:?\s*\d{1,2}\s+[A-Za-z]+\s+\d{4}[^.]*\.?/gi, ' ')
-            .replace(/\b(?:OPEN ACCESS|Open Access)\b/gi, ' ')
-            .replace(/\bCreative Commons[^.]{0,160}\./gi, ' ')
-            // DOI・URL・メールアドレス
-            .replace(/https?:\/\/doi\.org\/\S+/gi, ' ')
-            .replace(/\bdoi:\s*10\.\d{4,9}\/\S+/gi, ' ')
-            .replace(/https?:\/\/\S+/gi, ' ')
-            .replace(/\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b/gi, ' ')
-            // よくあるジャーナルのランニングヘッダー／フッター
             .replace(/royalsocietypublishing\.org\/journal\/\S+\s+R\.\s*Soc\.\s*Open\s*Sci\.\s*\d+:\s*\d+/gi, ' ')
-            .replace(/Scientific Reports\s*\|\s*\(\d{4}\)\s*\d+:\d+\s*\|\s*\S*/gi, ' ')
+            .replace(/Scientific Reports\s*\|\s*\(\d{4}\)\s*\d+:\d+\s*\|\s*https?:\/\/doi\.org\/\S+/gi, ' ')
             .replace(/www\.nature\.com\/scientificreports\/?/gi, ' ')
-            .replace(/\b(?:Volume|Vol\.)\s*\d{4}\s*,?\s*Article ID\s*\d+/gi, ' ')
-            .replace(/\b(?:Corresponding author|Correspondence should be addressed to)\b[^.]*\.?/gi, ' ')
-            // 行末ハイフネーション結合・空白整形
             .replace(/([a-z])-\s+([a-z])/g, '$1$2')
             .replace(/\s+/g, ' ')
             .trim();
@@ -5430,92 +5408,8 @@ ${archiveSummary ? `【根拠論文】\n${archiveSummary}` : ''}
             const page = await pdf.getPage(i);
             const viewport = page.getViewport({ scale: 1.0 });
             const content = await page.getTextContent();
-            // 上端6%・下端6%にあるヘッダー／フッター（著者名・大学・出版年・ページ番号）を座標で除外
-            const topLimit = viewport.height * 0.94;
-            const bottomLimit = viewport.height * 0.06;
-            const bodyItems = content.items.filter(item => {
-              const y = item.transform ? item.transform[5] : viewport.height * 0.5;
-              return y <= topLimit && y >= bottomLimit;
-            });
-
-            // 2段組・1段組を自動判定し、「上部の全幅 → 左段 → 右段 → 下部の全幅」の順に厳密に並べる
-            const midX = viewport.width * 0.5;
-            const sortByReadingOrder = (arr) =>
-              arr.sort((a, b) => {
-                if (Math.abs(a.y - b.y) > 4) return b.y - a.y;
-                return a.x - b.x;
-              });
-
-            const allItems = bodyItems
-              .filter(item => (item.str || '').trim().length > 0)
-              .map(item => ({
-                str: item.str,
-                x: item.transform ? item.transform[4] : 0,
-                y: item.transform ? item.transform[5] : 0,
-                w: item.width || 0
-              }));
-
-            // 中央線をまたぐ全幅要素（タイトル・著者・所属・全幅Abstractなど）と左右要素を分類
-            const rawLeft = [];
-            const rawRight = [];
-            const rawWide = [];
-
-            for (const it of allItems) {
-              if (it.x < midX - 20 && it.x + it.w > midX + 20) {
-                rawWide.push(it);
-              } else if (it.x < midX) {
-                rawLeft.push(it);
-              } else {
-                rawRight.push(it);
-              }
-            }
-
-            // 左右それぞれに十分な要素があれば2段組ページと判定
-            const isTwoColumn = rawLeft.length > 15 && rawRight.length > 15;
-            let orderedItems;
-
-            if (!isTwoColumn) {
-              orderedItems = sortByReadingOrder(allItems);
-            } else {
-              // 2段組が始まるY座標（左右どちらにもテキストが並ぶ帯の上端）を特定
-              // 全幅要素のうち、より下に左右ペアが続くものは「上部の全幅ブロック」とみなす
-              const bandTopY = rawWide.length > 0
-                ? Math.min(...rawWide.map(w => w.y)) - 2
-                : Infinity;
-
-              const topBlock = [];
-              const leftCol = [];
-              const rightCol = [];
-
-              for (const it of allItems) {
-                // 全幅ブロックより上（同じ高さを含む）の要素は、2段組に分けず上から下・左から右に読む
-                if (it.y >= bandTopY) {
-                  topBlock.push(it);
-                } else if (it.x < midX) {
-                  leftCol.push(it);
-                } else {
-                  rightCol.push(it);
-                }
-              }
-
-              // 下部に全幅の図キャプション等が混ざるのを避けるため、
-              // まず「上部全幅 → 左段 → 右段」の順で連結
-              sortByReadingOrder(topBlock);
-              sortByReadingOrder(leftCol);
-              sortByReadingOrder(rightCol);
-              orderedItems = [...topBlock, ...leftCol, ...rightCol];
-            }
-
-            const rawJoined = orderedItems.map(it => it.str).join(' ');
-            let cleanedPage = cleanExtractedPageText(rawJoined);
-
-            // 1ページ目のみ：Abstract / Introduction より前にある著者名・所属・大学情報を切り落とす
-            if (i === 1) {
-              const startMatch = cleanedPage.match(/\b(Abstract|ABSTRACT|Summary|SUMMARY|1\.\s*Introduction|Introduction|INTRODUCTION)\b/);
-              if (startMatch && typeof startMatch.index === 'number' && startMatch.index < 2500) {
-                cleanedPage = cleanedPage.slice(startMatch.index).trim();
-              }
-            }
+            const rawJoined = content.items.map(item => item.str).join(' ');
+            const cleanedPage = cleanExtractedPageText(rawJoined);
 
             const pageHits = [];
             for (const item of content.items) {
@@ -5679,8 +5573,8 @@ ${rawPdfText.slice(0, 75000)}
 `;
 
             const metaParsed = await callGeminiLowCostJson(apiKey, outlinePrompt, {
-              timeoutMs: 60000,
-              maxOutputTokens: 8192,
+              timeoutMs: 40000,
+              maxOutputTokens: 3072,
               temperature: 0.1
             });
 
@@ -5714,26 +5608,12 @@ ${rawPdfText.slice(0, 75000)}
               }
             }
 
-            // 先頭セクションより前に "ABSTRACT" が存在すれば、自動でAbstractセクションとして追加する
-            if (locatedSections.length > 0 && locatedSections[0].startPos > 200) {
-              const beforeFirst = rawPdfText.slice(0, locatedSections[0].startPos);
-              const absMatch = beforeFirst.match(/\b(ABSTRACT|Abstract|SUMMARY|Summary)\b/);
-              if (absMatch && typeof absMatch.index === 'number') {
-                locatedSections.unshift({
-                  title_en: 'Abstract',
-                  title_ja: '要旨（Abstract）',
-                  startPos: absMatch.index
-                });
-              }
-            } else if (locatedSections.length === 0) {
-              const fallbackStart = rawPdfText.search(/\b(Abstract|Summary|Introduction)\b/i);
-              if (fallbackStart !== -1 && fallbackStart < 4000) {
-                locatedSections.push({
-                  title_en: 'Abstract & Introduction',
-                  title_ja: '要旨・序論（導入部）',
-                  startPos: fallbackStart
-                });
-              }
+            if (locatedSections.length > 0 && locatedSections[0].startPos > 400) {
+              locatedSections.unshift({
+                title_en: 'Abstract & Introduction',
+                title_ja: '要旨・序論（導入部）',
+                startPos: 0
+              });
             }
 
             const backMatterMatch = rawPdfText.slice(cursor).match(/\b(?:Ethics\.|Data accessibility\.|Declaration of AI use\.|Authors' contributions\.|Acknowledgements\.|Author contributions\b|Competing interests\b|Additional information\b)/);
@@ -5780,8 +5660,8 @@ ${rawPdfText.slice(0, 75000)}
               };
             });
 
-            // 1バッチあたり最大40文（約11,000〜14,000文字）にまとめてタスク化
-            const MAX_SENTS_PER_CALL = 40;
+            // 1バッチあたり最大75文（約11,000〜14,000文字）にまとめてタスク化
+            const MAX_SENTS_PER_CALL = 75;
             const translationTasks = [];
 
             for (const sec of preparedSections) {
@@ -5812,14 +5692,14 @@ ${rawPdfText.slice(0, 75000)}
               const numberedLines = task.enList.map((s, i) => `[${i + 1}] ${s}`).join('\n');
 
               const jaOnlyPrompt = `
-生体医工学・神経科学の専門家として、以下の番号付き英文 [1]〜[${task.enList.length}] を1文も省略・結合せずに1対1で忠実な学術日本語へ翻訳してください。
-【重要】英語原文は出力せず、必ず元の番号 "i" と日本語訳 "ja" のペアで出力してください。
+生体医工学・神経科学の専門家として、以下の番号付き英文 [1]〜[${task.enList.length}] をすべて1文も省略せずに忠実な学術日本語へ翻訳してください。
+【重要】コスト削減のため、英語原文は絶対に出力せず、日本語訳の配列 "ja_list"（要素数 ${task.enList.length} 個、順番厳守）だけを出力してください。
 
 以下の単一JSONのみ出力:
 {
-  "translations": [
-    { "i": 1, "ja": "[1]の日本語訳" },
-    { "i": 2, "ja": "[2]の日本語訳" }
+  "ja_list": [
+    "[1]の日本語訳",
+    "[2]の日本語訳"
   ],
   "figure_refs": [
     { "label": "Fig. 1", "caption_ja": "図の簡潔な日本語説明" }
@@ -5838,8 +5718,8 @@ ${figHintText}
 ${numberedLines}
 `;
               const resObj = await callGeminiLowCostJson(apiKey, jaOnlyPrompt, {
-                timeoutMs: 60000,
-                maxOutputTokens: 8192,
+                timeoutMs: 45000,
+                maxOutputTokens: 6144,
                 temperature: 0.1
               });
               taskResults[tIdx] = resObj;
@@ -5875,17 +5755,11 @@ ${numberedLines}
             translationTasks.forEach((task, tIdx) => {
               const secObj = sectionResultMap.get(task.secId);
               const res = taskResults[tIdx] || {};
-              const transArr = Array.isArray(res.translations) ? res.translations : [];
-              const jaByIdx = new Map();
-              for (const item of transArr) {
-                const idx = Number(item?.i);
-                if (Number.isInteger(idx) && idx >= 1 && idx <= task.enList.length) {
-                  jaByIdx.set(idx - 1, String(item.ja || '').replace(/^\[\d+\]\s*/, '').trim());
-                }
-              }
+              const jaArr = Array.isArray(res.ja_list) ? res.ja_list : [];
 
               for (let i = 0; i < task.enList.length; i++) {
-                secObj.jaSentences[task.startIdx + i] = jaByIdx.get(i) || '（※翻訳取得漏れ）';
+                const cleanJa = String(jaArr[i] || '').replace(/^\[\d+\]\s*/, '').trim();
+                secObj.jaSentences[task.startIdx + i] = cleanJa || '（※翻訳取得漏れ）';
               }
               if (Array.isArray(res.figure_refs)) secObj.figRefs.push(...res.figure_refs);
               if (Array.isArray(res.takeaways)) secObj.takeaways.push(...res.takeaways);
