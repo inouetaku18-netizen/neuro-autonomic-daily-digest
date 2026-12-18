@@ -5391,11 +5391,28 @@ ${archiveSummary ? `【根拠論文】\n${archiveSummary}` : ''}
 
         function cleanExtractedPageText(rawPageText) {
           return rawPageText
+            // ダウンロード・閲覧ログ・更新表示
             .replace(/Downloaded from\s+https?:\/\/\S+/gi, ' ')
             .replace(/\bby guest\s+on\s+\d{1,2}\s+[A-Za-z]+\s+\d{4}\b/gi, ' ')
+            .replace(/See the Terms and Conditions[\s\S]{0,120}?rules of use/gi, ' ')
+            .replace(/\bCheck for updates\b/gi, ' ')
+            // 著作権・ライセンス・査読履歴・公開日
+            .replace(/(?:Copyright\s*)?©\s*\d{4}[^.]{0,180}(?:\.|$)/gi, ' ')
+            .replace(/\b(?:Received|Revised|Accepted|Published|Available online)\s*:?\s*\d{1,2}\s+[A-Za-z]+\s+\d{4}[^.]*\.?/gi, ' ')
+            .replace(/\b(?:OPEN ACCESS|Open Access)\b/gi, ' ')
+            .replace(/\bCreative Commons[^.]{0,160}\./gi, ' ')
+            // DOI・URL・メールアドレス
+            .replace(/https?:\/\/doi\.org\/\S+/gi, ' ')
+            .replace(/\bdoi:\s*10\.\d{4,9}\/\S+/gi, ' ')
+            .replace(/https?:\/\/\S+/gi, ' ')
+            .replace(/\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b/gi, ' ')
+            // よくあるジャーナルのランニングヘッダー／フッター
             .replace(/royalsocietypublishing\.org\/journal\/\S+\s+R\.\s*Soc\.\s*Open\s*Sci\.\s*\d+:\s*\d+/gi, ' ')
-            .replace(/Scientific Reports\s*\|\s*\(\d{4}\)\s*\d+:\d+\s*\|\s*https?:\/\/doi\.org\/\S+/gi, ' ')
+            .replace(/Scientific Reports\s*\|\s*\(\d{4}\)\s*\d+:\d+\s*\|\s*\S*/gi, ' ')
             .replace(/www\.nature\.com\/scientificreports\/?/gi, ' ')
+            .replace(/\b(?:Volume|Vol\.)\s*\d{4}\s*,?\s*Article ID\s*\d+/gi, ' ')
+            .replace(/\b(?:Corresponding author|Correspondence should be addressed to)\b[^.]*\.?/gi, ' ')
+            // 行末ハイフネーション結合・空白整形
             .replace(/([a-z])-\s+([a-z])/g, '$1$2')
             .replace(/\s+/g, ' ')
             .trim();
@@ -5413,8 +5430,24 @@ ${archiveSummary ? `【根拠論文】\n${archiveSummary}` : ''}
             const page = await pdf.getPage(i);
             const viewport = page.getViewport({ scale: 1.0 });
             const content = await page.getTextContent();
-            const rawJoined = content.items.map(item => item.str).join(' ');
-            const cleanedPage = cleanExtractedPageText(rawJoined);
+            // 上端6%・下端6%にあるヘッダー／フッター（著者名・大学・出版年・ページ番号）を座標で除外
+            const topLimit = viewport.height * 0.94;
+            const bottomLimit = viewport.height * 0.06;
+            const bodyItems = content.items.filter(item => {
+              const y = item.transform ? item.transform[5] : viewport.height * 0.5;
+              return y <= topLimit && y >= bottomLimit;
+            });
+
+            const rawJoined = bodyItems.map(item => item.str).join(' ');
+            let cleanedPage = cleanExtractedPageText(rawJoined);
+
+            // 1ページ目のみ：Abstract / Introduction より前にある著者名・所属・大学情報を切り落とす
+            if (i === 1) {
+              const startMatch = cleanedPage.match(/\b(Abstract|ABSTRACT|Summary|SUMMARY|1\.\s*Introduction|Introduction|INTRODUCTION)\b/);
+              if (startMatch && typeof startMatch.index === 'number' && startMatch.index < 2500) {
+                cleanedPage = cleanedPage.slice(startMatch.index).trim();
+              }
+            }
 
             const pageHits = [];
             for (const item of content.items) {
@@ -5578,8 +5611,8 @@ ${rawPdfText.slice(0, 75000)}
 `;
 
             const metaParsed = await callGeminiLowCostJson(apiKey, outlinePrompt, {
-              timeoutMs: 40000,
-              maxOutputTokens: 3072,
+              timeoutMs: 60000,
+              maxOutputTokens: 8192,
               temperature: 0.1
             });
 
@@ -5665,8 +5698,8 @@ ${rawPdfText.slice(0, 75000)}
               };
             });
 
-            // 1バッチあたり最大75文（約11,000〜14,000文字）にまとめてタスク化
-            const MAX_SENTS_PER_CALL = 75;
+            // 1バッチあたり最大40文（約11,000〜14,000文字）にまとめてタスク化
+            const MAX_SENTS_PER_CALL = 40;
             const translationTasks = [];
 
             for (const sec of preparedSections) {
@@ -5723,8 +5756,8 @@ ${figHintText}
 ${numberedLines}
 `;
               const resObj = await callGeminiLowCostJson(apiKey, jaOnlyPrompt, {
-                timeoutMs: 45000,
-                maxOutputTokens: 6144,
+                timeoutMs: 60000,
+                maxOutputTokens: 8192,
                 temperature: 0.1
               });
               taskResults[tIdx] = resObj;
