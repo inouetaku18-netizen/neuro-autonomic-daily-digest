@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-18-25893856",
+  "entry_type": "daily_paper",
+  "date": "2026-12-18",
+  "pmid": "25893856",
+  "pmcid": "PMC4404104",
+  "doi_url": "https://doi.org/10.1371/journal.pone.0124458",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/25893856/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4404104/",
+  "category": "heart",
+  "category_label": "② 心臓・非線形HRV",
+  "journal": "PloS one (2015)",
+  "impact_factor": 3.4,
+  "doi": "10.1371/journal.pone.0124458",
+  "title_en": "Are Complexity Metrics Reliable in Assessing HRV Control in Obese Patients During Sleep?",
+  "title_ja": "睡眠中の肥満患者におけるHRV制御評価において複雑性指標は信頼できるか？",
+  "tags": [
+    "Heart Rate Variability",
+    "Obesity",
+    "Sample Entropy",
+    "Sleep Stages"
+  ],
+  "summary": {
+    "problem": "肥満による自律神経性心血管制御障害の解明には非線形HRV解析が有用だが、睡眠段階は短時間であるため短時間信号（10分間）による複雑性指標の信頼性検証と肥満での動態解明が必要とされていた。",
+    "solution_and_method": "肥満患者18名と対照群20名を対象に、覚醒時および各睡眠段階の10分間HRV信号からサンプルエントロピー、Lempel-Ziv複雑性、DFAを算出し、長時間信号との比較および群間比較を実施した。",
+    "formula_block": "$$\\mathrm{SampEn}(m, r, N) = -\\ln\\left(\\frac{A^m(r)}{B^m(r)}\\right)$$",
+    "diagram_caption": "② 心臓・非線形HRV — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 25893856</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1371/journal.pone.0124458</text>\n</svg>",
+    "key_results": "10分間の信号で算出した複雑性指標は長時間信号と有意差がなく信頼性が確認された。肥満群は対照群に比べ、浅い睡眠および深い睡眠においてHRV複雑性が有意に低下していた。",
+    "discussion_and_implications": "10分間の短時間HRVから得られる複雑性指標の妥当性が示され、肥満患者では睡眠中の心血管自律神経制御機構の統合不全が存在することが示唆された。",
+    "relevance_to_my_research": "短時間系列からのSample EntropyやLempel-Ziv等の複雑性抽出は、非定常な点過程心拍変動モデルの局所複雑性追従やクープマン作用素を用いた潜在状態モデリングに直接展開可能である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 25893856</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">② 心臓・非線形HRV</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1371/journal.pone.0124458</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Obesity is associated with cardiovascular mortality. Linear methods, including time domain and frequency domain analysis, are normally applied on the heart rate variability (HRV) signal to investigate autonomic cardiovascular control, whose imbalance might promote cardiovascular disease in these patients. However, given the cardiac activity non-linearities, non-linear methods might provide better insight. HRV complexity was hereby analyzed during wakefulness and different sleep stages in healthy and obese subjects. Given the short duration of each sleep stage, complexity measures, normally extracted from long-period signals, needed be calculated on short-term signals. Sample entropy, Lempel-Ziv complexity and detrended fluctuation analysis were evaluated and results showed no significant differences among the values calculated over ten-minute signals and longer durations, confirming the reliability of such analysis when performed on short-term signals. Complexity parameters were extracted from ten-minute signal portions selected during wakefulness and different sleep stages on HRV signals obtained from eighteen obese patients and twenty controls. The obese group presented significantly reduced complexity during light and deep sleep, suggesting a deficiency in the control mechanisms integration during these sleep stages. To our knowledge, this study reports for the first time on how the HRV complexity changes in obesity during wakefulness and sleep. Further investigation is needed to quantify altered HRV impact on cardiovascular mortality in obesity.",
+            "ja": "肥満は心血管死と関連している。肥満患者において不均衡が生じることで心血管疾患を促進する可能性のある自律神経性心血管制御を調査するために、通常、時間領域および周波数領域解析を含む線形手法が心拍変動（HRV）信号に適用される。しかしながら、心臓活動の非線形性を考慮すると、非線形手法のほうがより優れた知見を提供する可能性がある。本研究では、健常者および肥満者における覚醒時および異なる睡眠段階中のHRV複雑性を分析した。各睡眠段階の持続時間が短いことを考慮し、通常は長時間信号から抽出される複雑性指標を短時間信号上で算出する必要があった。サンプルエントロピー、レンペル・ジブ複雑性、およびトレンド除去変動解析（DFA）を評価したところ、10分間の信号で算出された値とより長い持続時間で算出された値の間に有意差は認められず、短時間信号で実施された場合における本解析の信頼性が確認された。18名の肥満患者と20名の対照群から得られたHRV信号において、覚醒時および異なる睡眠段階中に選択された10分間の信号部分から複雑性パラメータが抽出された。肥満群は、浅い睡眠および深い睡眠において複雑性の有意な低下を示し、これらの睡眠段階における制御機構の統合不全が示唆された。我々の知る限り、本研究は覚醒時および睡眠中に肥満においてHRV複雑性がどのように変化するかを初めて報告するものである。肥満におけるHRVの変化が心血管死に及ぼす影響を定量化するためには、さらなる研究が必要である。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "sample entropy": {
+      "ipa": "/ˈsæmpəl ˈɛntrəpi/",
+      "pos": "noun",
+      "ja": "サンプルエントロピー",
+      "nuance": "時系列の規則性・複雑性を評価する非線形指標で、近似エントロピーよりバイアスが少ない。"
+    },
+    "lempel-ziv complexity": {
+      "ipa": "/ˈlɛmpəl zɪv kəmˈplɛksɪti/",
+      "pos": "noun",
+      "ja": "レンペル・ジブ複雑性",
+      "nuance": "記号系列中の新規パターンの出現率に基づき複雑性を測るアルゴリズム指標。"
+    },
+    "detrended fluctuation analysis": {
+      "ipa": "/diːˈtrɛndɪd ˌflʌktʃuˈeɪʃən əˈnæləsɪs/",
+      "pos": "noun",
+      "ja": "トレンド除去変動解析（DFA）",
+      "nuance": "非定常時系列の長距離相関やフラクタル特性を検出するための手法。"
+    },
+    "autonomic cardiovascular control": {
+      "ipa": "/ˌɔːtəˈnɒmɪk ˌkɑːdioʊˈvæskjələr kənˈtroʊl/",
+      "pos": "noun",
+      "ja": "自律神経性心血管制御",
+      "nuance": "交感神経系および副交感神経系による心拍や血圧の恒常性維持機構。"
+    },
+    "integration": {
+      "ipa": "/ˌɪntɪˈɡreɪʃən/",
+      "pos": "noun",
+      "ja": "統合・統合機構",
+      "nuance": "複数の制御要素やフィードバックループが調和して機能する状態。"
+    }
+  }
+}

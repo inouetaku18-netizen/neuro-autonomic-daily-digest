@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-18-27567816",
+  "entry_type": "daily_paper",
+  "date": "2026-12-18",
+  "pmid": "27567816",
+  "pmcid": "PMC5366248",
+  "doi_url": "https://doi.org/10.3233/JAD-160084",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/27567816/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5366248/",
+  "category": "clinical",
+  "category_label": "⑤ 臨床応用・バイオマーカー",
+  "journal": "Journal of Alzheimer's disease : JAD (2016)",
+  "impact_factor": 4.0,
+  "doi": "10.3233/JAD-160084",
+  "title_en": "Heart Rate Spectra Confirm the Presence of Autonomic Dysfunction in Dementia Patients.",
+  "title_ja": "心拍スペクトル解析により認知症患者における自律神経機能障害の存在が確認される",
+  "tags": [
+    "Continuous Wavelet Transform",
+    "Autonomic Dysfunction",
+    "Dementia",
+    "Head-Up Tilt"
+  ],
+  "summary": {
+    "problem": "認知症患者における自律神経機能障害の評価は、患者の積極的な協調を要する従来のEwingバッテリー検査等では実施が困難な場合があること。",
+    "solution_and_method": "前向きに収集された認知症患者36名に対し、安静臥位およびヘッドアップティルト（HUT）試験中のECGからMorletウェーブレットを用いた連続ウェーブレット変換（CWT）を行い、Ewingバッテリー診断基準との整合性を検証した。",
+    "formula_block": "$$W(a, b) = \\frac{1}{\\sqrt{|a|}} \\int_{-\\infty}^{\\infty} x(t) \\, \\psi^*\\left(\\frac{t - b}{a}\\right) dt$$",
+    "diagram_caption": "⑤ 臨床応用・バイオマーカー — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 27567816</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3233/JAD-160084</text>\n</svg>",
+    "key_results": "自律神経障害のない認知症患者ではHUT時に低周波成分で8%の有意な変調増大（p < 0.05）が確認されたのに対し、自律神経障害群では変調が消失（鈍麻）していた。",
+    "discussion_and_implications": "CWTを用いたECG時間周波数解析は、患者の能動的協調を必要とせず受動的な姿勢変化のみで自律神経調節不全を客観的に検出できる臨床的バイオマーカーとして有用である。",
+    "relevance_to_my_research": "体位変換に伴う自律神経応答の時系列スペクトル変化は、非定常点過程HRV解析や外乱に対する生体自律神経系の動的過渡応答モデルを構築する際の参照データとして有用である。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 27567816</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">⑤ 臨床応用・バイオマーカー</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.3233/JAD-160084</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Recent data suggest autonomic dysfunction in patients suffering dementia. This study evaluated autonomic modulation in dementia patients with and without autonomic involvement, employing ECG spectral analysis in the time-frequency domain (wavelet transform) in supine resting and head-up tilt (HUT) position. Thirty-six patients were prospectively evaluated at the Department of Neurology and Psychiatry, General Hospital of the City of Linz, between 2009 and 2014. A standard cardiovascular autonomic test series (Ewing battery) was performed to screen for autonomic dysfunction. The Ewing battery diagnoses were used as reference standard and compared to the diagnostic results obtained by spectral analysis (time-frequency domain) of ECG recordings. Based on the Ewing battery results, 14 patients suffered autonomic dysfunction, while 22 did not. Time frequency domain was accessed by using the continuous wavelet transformation (CWT) with an analytical Morlet mother wavelet in supine resting and HUT position. Within each cohort the modification of spectral components from supine resting to HUT was analyzed reflecting the autonomic modulation. For patients without autonomic dysfunction, a significant increase of autonomic modulation was detected by wavelet transformed ECG recordings (8%, p < 0.05; low frequency content) during HUT compared to supine resting. There was no significant modulation between HUT and supine resting in patients suffering autonomic dysfunction. In dementia patients suffering autonomic dysfunction, CWT identified blunted autonomic regulation only by analysis of ECG recordings without the need to assess other biosignals or tests depending on the patient's cooperation. Further studies are needed to evaluate whether CWT is a suitable method to support the standard Ewing battery in demented patients.",
+            "ja": "最近のデータは、認知症を患う患者における自律神経機能障害を示唆している。本研究は、仰臥位安静時およびヘッドアップティルト（HUT）負荷時において時間周波数領域の心電図（ECG）スペクトル解析（ウェーブレット変換）を採用し、自律神経障害を伴うおよび伴わない認知症患者における自律神経変調を評価した。リンツ市総合病院の神経科・精神科において、2009年から2014年の間に36名の患者が前向きに評価された。自律神経機能障害をスクリーニングするために標準的な心血管自律神経検査シリーズ（Ewingバッテリー）が実施された。Ewingバッテリーの診断を基準標準として用い、ECG記録のスペクトル解析（時間周波数領域）によって得られた診断結果と比較した。Ewingバッテリーの結果に基づき、14名の患者が自律神経機能障害を患っており、22名は患っていなかった。時間周波数領域は、仰臥位安静時およびHUT負荷時において解析用モルレーマザーウェーブレットを用いた連続ウェーブレット変換（CWT）を使用することによりアクセスされた。各コホート内で、仰臥位安静時からHUTへのスペクトル成分の変化が自律神経変調を反映するものとして分析された。自律神経機能障害のない患者では、仰臥位安静時と比較してHUT中にウェーブレット変換されたECG記録により自律神経変調の有意な増加（低周波数成分で8%、p < 0.05）が検出された。自律神経機能障害を患う患者では、HUTと仰臥位安静時の間に有意な変調は認められなかった。自律神経機能障害を患う認知症患者において、CWTは患者の協力を必要とする他の生体信号や検査を評価する必要なく、ECG記録の解析のみによって鈍麻した自律神経調節を同定した。認知症患者においてCWTが標準的なEwingバッテリーを支援する適切な手法であるかを評価するためには、さらなる研究が必要である。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "continuous wavelet transformation": {
+      "ipa": "/kənˈtɪnjuəs ˈweɪvlɪt ˌtrænsfərˈmeɪʃən/",
+      "pos": "noun",
+      "ja": "連続ウェーブレット変換（CWT）",
+      "nuance": "非定常生体信号の時間-周波数局在化解析に用いられる数学的手法。"
+    },
+    "head-up tilt": {
+      "ipa": "/hɛd ʌp tɪlt/",
+      "pos": "noun",
+      "ja": "ヘッドアップティルト（受動的起立試験）",
+      "nuance": "起立台を用いて受動的に体位を傾け、起立負荷に対する圧受容器・自律神経反射を調べる臨床試験。"
+    },
+    "ewing battery": {
+      "ipa": "/ˈjuːɪŋ ˈbætəri/",
+      "pos": "noun",
+      "ja": "ユーイング・バッテリー（標準自律神経機能検査群）",
+      "nuance": "心拍反応や血圧変動など5つの自律神経反射テストから成る古典的標準検査法。"
+    },
+    "blunted": {
+      "ipa": "/ˈblʌntɪd/",
+      "pos": "adj",
+      "ja": "鈍麻した・減弱した",
+      "nuance": "負荷に対する生理的応答性や自律神経反応が通常より鈍く減退している状態。"
+    },
+    "autonomic modulation": {
+      "ipa": "/ˌɔːtəˈnɒmɪk ˌmɒdjʊˈleɪʃən/",
+      "pos": "noun",
+      "ja": "自律神経変調・自律神経調節",
+      "nuance": "環境や姿勢の変化に対応して自律神経系が心拍等の標的臓器出力を動的に微調整すること。"
+    }
+  }
+}

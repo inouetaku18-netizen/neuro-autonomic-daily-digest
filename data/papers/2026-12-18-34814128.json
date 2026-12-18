@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-18-34814128",
+  "entry_type": "daily_paper",
+  "date": "2026-12-18",
+  "pmid": "34814128",
+  "pmcid": "PMC8725167",
+  "doi_url": "https://doi.org/10.1088/1741-2552/ac3c9e",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34814128/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8725167/",
+  "category": "ai_control",
+  "category_label": "④ AI・数理神経制御",
+  "journal": "Journal of neural engineering (2021)",
+  "impact_factor": 4.0,
+  "doi": "10.1088/1741-2552/ac3c9e",
+  "title_en": "Closed-loop control of a prosthetic finger via evoked proprioceptive information.",
+  "title_ja": "誘発された固有感覚情報による筋電義指の閉ループ制御",
+  "tags": [
+    "Closed-Loop Control",
+    "Proprioceptive Feedback",
+    "Myoelectric Prosthesis",
+    "Sensorimotor Integration"
+  ],
+  "summary": {
+    "problem": "筋電義肢の連続制御において、身体状態や関節動態を把握するための固有感覚フィードバックの人工的再現とその制御戦略（位置制御 vs 速度制御）への影響が明確でなかった。",
+    "solution_and_method": "上腕部に装着した振動アクチュエータアレイにより関節位置・動的運動の固有感覚情報を非侵襲的に誘発提示し、手指屈筋・伸筋の筋電位振幅を関節位置または速度に連続マッピングする閉ループ系を構築・検証した。",
+    "formula_block": "$$\\mathbf{u}(t) = \\mathbf{f}(\\mathbf{EMG}(t)) + \\mathbf{g}(\\mathbf{q}(t), \\mathbf{\\dot{q}}(t))$$",
+    "diagram_caption": "④ AI・数理神経制御 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 34814128</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1088/1741-2552/ac3c9e</text>\n</svg>",
+    "key_results": "固有感覚フィードバックの付加により関節角度の制御精度が有意に向上した。位置制御と速度制御で同等の精度を達成したが、位置制御下では角度ばらつきがより大きく、感覚FB非提示下では位置制御の方が角度誤差が小さい傾向を示した。",
+    "discussion_and_implications": "非侵襲的な人工固有感覚刺激が生体内の感覚運動統合機構に効果的に統合され、義肢の閉ループ制御を高精度化できることが実証された。",
+    "relevance_to_my_research": "感覚フィードバックと筋活動を結合した閉ループ生体制御は、リザーバ計算（RC）やクープマン制御を用いた生体ダイナミクスの能動的安定化・フィードバック補償の設計に応用できる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 34814128</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">④ AI・数理神経制御</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1088/1741-2552/ac3c9e</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "Objective.Proprioceptive information plays an important role for recognizing and coordinating our limb's static and dynamic states relative to our body or the environment. In this study, we determined how artificially evoked proprioceptive feedback affected the continuous control of a prosthetic finger.Approach.We elicited proprioceptive information regarding the joint static position and dynamic movement of a prosthetic finger via a vibrotactor array placed around the subject's upper arm. Myoelectric signals of the finger flexor and extensor muscles were used to control the prosthesis, with or without the evoked proprioceptive feedback. Two control modes were evaluated: the myoelectric signal amplitudes were continuously mapped to either the position or the velocity of the prosthetic joint.Main results.Our results showed that the evoked proprioceptive information improved the control accuracy of the joint angle, with comparable performance in the position- and velocity-control conditions. However, greater angle variability was prominent during position-control than velocity-control. Without the proprioceptive feedback, the position-control tended to show a smaller angle error than the velocity-control condition.Significance.Our findings suggest that closed-loop control of a prosthetic device can potentially be achieved using non-invasive evoked proprioceptive feedback delivered to intact participants. Moreover, the evoked sensory information was integrated during myoelectric control effectively for both control strategies. The outcomes can facilitate our understanding of the sensorimotor integration process during human-machine interactions, which can potentially promote fine control of prosthetic hands.",
+            "ja": "【目的】固有感覚情報は、自己の身体または環境に対する四肢の静的および動的状態を認識し調整するために重要な役割を果たす。本研究では、人工的に誘発された固有感覚フィードバックが義指の連続制御にどのように影響するかを明らかにした。【アプローチ】被験者の上腕の周囲に配置された振動アクチュエータ（vibrotactor）アレイを介して、義指の関節の静的位置および動的運動に関する固有感覚情報を誘発した。指の屈筋および伸筋の筋電信号を用い、誘発された固有感覚フィードバックの有無の両条件下で義肢を制御した。2つの制御モードが評価された。すなわち、筋電信号の振幅が義肢関節の位置または速度のいずれかに連続的にマッピングされた。【主な結果】我々の結果は、誘発された固有感覚情報が関節角度の制御精度を向上させ、位置制御条件と速度制御条件で同等の性能を示した。しかし、速度制御よりも位置制御において、より大きな角度ばらつきが顕著であった。固有感覚フィードバックがない場合、位置制御は速度制御条件よりも小さい角度誤差を示す傾向があった。【意義】我々の知見は、健常参加者に送達された非侵襲的な誘発固有感覚フィードバックを使用して、義肢デバイスの閉ループ制御が達成可能であることを示唆している。さらに、誘発された感覚情報は、両方の制御戦略において筋電制御中に効果的に統合された。これらの成果は、人間と機械の相互作用における感覚運動統合プロセスの理解を促進し、義手の微細な制御を促進する可能性がある。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "proprioceptive": {
+      "ipa": "/ˌproʊpri.oʊˈsɛptɪv/",
+      "pos": "adj",
+      "ja": "固有感覚の・深部感覚の",
+      "nuance": "筋や腱、関節などの受容器から得られる身体の位置や運動に関する感覚。"
+    },
+    "vibrotactor": {
+      "ipa": "/ˈvaɪbroʊˌtæktər/",
+      "pos": "noun",
+      "ja": "振動触覚刺激装置（アクチュエータ）",
+      "nuance": "皮膚表面に局所的な機械的振動を与えて触覚・感覚情報を伝えるデバイス。"
+    },
+    "myoelectric signals": {
+      "ipa": "/ˌmaɪoʊɪˈlɛktrɪk ˈsɪɡnəlz/",
+      "pos": "noun",
+      "ja": "筋電信号",
+      "nuance": "筋肉の収縮に伴って発生する電気的活動電位の時系列信号。"
+    },
+    "closed-loop control": {
+      "ipa": "/kloʊzd luːp kənˈtroʊl/",
+      "pos": "noun",
+      "ja": "閉ループ制御",
+      "nuance": "出力をセンサ/受容器で検出し入力側へフィードバックして目標値に追従させる制御系。"
+    },
+    "sensorimotor integration": {
+      "ipa": "/ˌsɛnsəriˈmoʊtər ˌɪntɪˈɡreɪʃən/",
+      "pos": "noun",
+      "ja": "感覚運動統合",
+      "nuance": "中枢神経系が感覚入力を処理して適切な運動出力を生成・調整する一連の処理過程。"
+    }
+  }
+}

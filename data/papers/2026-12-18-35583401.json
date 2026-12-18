@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-18-35583401",
+  "entry_type": "daily_paper",
+  "date": "2026-12-18",
+  "pmid": "35583401",
+  "pmcid": "PMC9669285",
+  "doi_url": "https://doi.org/10.1097/WNP.0000000000000946",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35583401/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9669285/",
+  "category": "brain",
+  "category_label": "① 脳・神経ダイナミクス",
+  "journal": "Journal of clinical neurophysiology : official publication of the American Electroencephalographic Society (2024)",
+  "impact_factor": 2.1,
+  "doi": "10.1097/WNP.0000000000000946",
+  "title_en": "Measuring Real-Time Medication Effects From Electroencephalography.",
+  "title_ja": "脳波からのリアルタイムな投薬効果の測定",
+  "tags": [
+    "Electroencephalography",
+    "Antiseizure Medication",
+    "Recurrence Quantification Analysis",
+    "Digital Biomarkers"
+  ],
+  "summary": {
+    "problem": "てんかん患者における抗発作薬（ASM）の効果評価は遅く困難であり、リアルタイムかつ客観的に効果を評価できる非侵襲的バイオマーカーが必要とされていること。",
+    "solution_and_method": "長期モニタリングユニットのてんかん患者67名を対象に、薬剤減量前後の30秒EEGセグメントからエントロピーおよび再帰定量解析（RQA）等の非線形指標を算出し、比較解析した。",
+    "formula_block": "$$\\mathrm{RR} = \\frac{1}{N^2} \\sum_{i,j=1}^{N} \\Theta(\\varepsilon - \\|\\mathbf{x}_i - \\mathbf{x}_j\\|)$$",
+    "diagram_caption": "① 脳・神経ダイナミクス — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35583401</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1097/WNP.0000000000000946</text>\n</svg>",
+    "key_results": "薬剤減量前後の比較において、発作領域内の複数の非線形指標で極めて有意な差（P < 1e-11）が確認され、効果量は発作頻度、局在、薬剤数、発作頻度減少率と相関した。",
+    "discussion_and_implications": "脳波を用いた非線形再帰定量解析（RQA）は、抗発作薬の効果およびてんかん原生をリアルタイムかつ定量的に評価するデジタルバイオマーカーとして有望である。",
+    "relevance_to_my_research": "短時間（30秒）の時系列信号からRQAやエントロピーを抽出する手法は、点過程モデルやリザーバ計算（RC）を用いたダイナミクス追従において、潜在状態遷移の評価指標として親和性が高い。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 35583401</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">① 脳・神経ダイナミクス</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1097/WNP.0000000000000946</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "[PURPOSE] Evaluating the effects of antiseizure medication (ASM) on patients with epilepsy remains a slow and challenging process. Quantifiable noninvasive markers that are measurable in real-time and provide objective and useful information could guide clinical decision-making. We examined whether the effect of ASM on patients with epilepsy can be quantitatively measured in real-time from EEGs.\n\n[METHODS] This retrospective analysis was conducted on 67 patients in the long-term monitoring unit at Boston Children's Hospital. Two 30-second EEG segments were selected from each patient premedication and postmedication weaning for analysis. Nonlinear measures including entropy and recurrence quantitative analysis values were computed for each segment and compared before and after medication weaning.\n\n[RESULTS] Our study found that ASM effects on the brain were measurable by nonlinear recurrence quantitative analysis on EEGs. Highly significant differences ( P < 1e-11) were found in several nonlinear measures within the seizure zone in response to antiseizure medication. Moreover, the size of the medication effect correlated with a patient's seizure frequency, seizure localization, number of medications, and reported seizure frequency reduction on medication.\n\n[CONCLUSIONS] Our findings show the promise of digital biomarkers to measure medication effects and epileptogenicity.",
+            "ja": "【目的】てんかん患者における抗発作薬（ASM）の効果の評価は、依然として時間を要し困難なプロセスである。リアルタイムで測定可能かつ客観的で有用な情報を提供する定量可能な非侵襲的マーカーは、臨床的意思決定の指針となり得る。我々は、てんかん患者に対するASMの効果が脳波（EEG）からリアルタイムかつ定量的に測定可能であるかを検討した。【方法】本後ろ向き解析は、ボストン小児病院の長期モニタリングユニットにおける67名の患者を対象に実施された。薬剤減量前および薬剤減量後の各患者から、解析のために2つの30秒間のEEGセグメントが選択された。各セグメントについてエントロピーや再帰定量解析（RQA）値を含む非線形指標が算出され、薬剤減量の前後で比較された。【結果】我々の研究により、脳に対するASMの効果はEEG上の非線形再帰定量解析によって測定可能であることが見出された。抗発作薬に反応して、発作領域（seizure zone）内のいくつかの非線形指標において極めて有意な差（P < 1e-11）が認められた。さらに、投薬効果の大きさは、患者の発作頻度、発作局在、薬剤数、および投薬による報告された発作頻度減少と相関していた。【結論】我々の知見は、投薬効果およびてんかん原生を測定するためのデジタルバイオマーカーの有用性を示している。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "antiseizure medication": {
+      "ipa": "/ˌæntiˈsiːʒər ˌmɛdɪˈkeɪʃən/",
+      "pos": "noun",
+      "ja": "抗発作薬",
+      "nuance": "抗てんかん薬（AED）と同義であり、近年学術論文で好んで用いられる表現。"
+    },
+    "recurrence quantitative analysis": {
+      "ipa": "/rɪˈkʌrəns ˈkwɒntɪˌteɪtɪv əˈnæləsɪs/",
+      "pos": "noun",
+      "ja": "再帰定量解析（RQA）",
+      "nuance": "位相空間における再帰プロット（RP）の特性を定量化する非線形時系列解析法。"
+    },
+    "weaning": {
+      "ipa": "/ˈwiːnɪŋ/",
+      "pos": "noun",
+      "ja": "減量・漸減",
+      "nuance": "薬物投与量を徐々に減らすプロセスのこと。"
+    },
+    "epileptogenicity": {
+      "ipa": "/ˌɛpɪˌlɛptədʒəˈnɪsɪti/",
+      "pos": "noun",
+      "ja": "てんかん原生",
+      "nuance": "脳組織が発作を発生させる素質・傾向を示す専門用語。"
+    },
+    "digital biomarkers": {
+      "ipa": "/ˈdɪdʒɪtəl ˈbaɪoʊˌmɑːrkərz/",
+      "pos": "noun",
+      "ja": "デジタルバイオマーカー",
+      "nuance": "デジタル生体信号から客観的に抽出される疾患状態や治療効果の定量的指標。"
+    }
+  }
+}

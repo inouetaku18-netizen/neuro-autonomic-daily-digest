@@ -1,0 +1,81 @@
+{
+  "id": "paper-2026-12-18-34689620",
+  "entry_type": "daily_paper",
+  "date": "2026-12-18",
+  "pmid": "34689620",
+  "pmcid": "PMC8543048",
+  "doi_url": "https://doi.org/10.1098/rsta.2020.0260",
+  "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34689620/",
+  "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8543048/",
+  "category": "brain_heart",
+  "category_label": "③ 脳-心臓連関・迷走神経",
+  "journal": "Philosophical transactions. Series A, Mathematical, physical, and engineering sciences (2021)",
+  "impact_factor": 4.5,
+  "doi": "10.1098/rsta.2020.0260",
+  "title_en": "Functional brain-heart interplay extends to the multifractal domain.",
+  "title_ja": "機能的脳心臓相互作用はマルチフラクタル領域に拡張される",
+  "tags": [
+    "Brain-Heart Interplay",
+    "Point-Process Model",
+    "Multifractal Analysis",
+    "Maximal Information Coefficient"
+  ],
+  "summary": {
+    "problem": "脳心臓相互作用解析の多くは線形解析に依存しているが、自律神経・中枢神経系が持つ非ガウス性やマルチフラクタル挙動が両者の相互作用にどう関与しているかは未解明であった。",
+    "solution_and_method": "EEGスペクトルの非線形マルチスケール特徴量と、心拍動態を表す非均一点過程モデルから得た特徴量との間の最大情報係数（MIC）解析を統合した新規信号処理フレームワークを開発し、健常者24名の安静時および寒冷昇圧試験データに適用した。",
+    "formula_block": "$$\\mathrm{MIC}(X, Y) = \\max_{|G_X||G_Y| < B} \\frac{I^*(X, Y, G_X, G_Y)}{\\log_2 \\min(|G_X|, |G_Y|)}$$",
+    "diagram_caption": "③ 脳-心臓連関・迷走神経 — Verified Open Access Source",
+    "diagram_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 34689620</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1098/rsta.2020.0260</text>\n</svg>",
+    "key_results": "寒冷刺激下において、脳波の高周波数帯域と心拍のマルチフラクタルスペクトルの間に同期的な変動が非線形・複雑な心血管制御を介して生じることが示された。",
+    "discussion_and_implications": "自律神経刺激による脳心臓相互作用は従来の二次統計量（相関・コヒーレンス等）を超えてマルチフラクタル領域にまで拡張されることが証明され、神経系バイオマーカー構築の基盤となる。",
+    "relevance_to_my_research": "非均一点過程心拍モデル（inhomogeneous point-process model）とEEGの非線形連関をマルチフラクタル領域で評価する枠組みは、脳-心臓点過程カップリングおよびクープマン作用素・リザーバ計算への直接的な理論基盤となる。"
+  },
+  "full_text": {
+    "sections": [
+      {
+        "id": "intro",
+        "title_en": "Abstract (Verified Original Text — Drop PDF to Decode Full Text)",
+        "title_ja": "アブストラクト原文（全文はリンク先からPDFを取得し画面右下の「PDF全文解読」へドロップしてください）",
+        "section_svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"600\" height=\"180\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"24\" y=\"24\" width=\"165\" height=\"56\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"106\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a8a\" font-size=\"12\" font-weight=\"bold\">PubMed / PMC OA</text>\n  <text x=\"106\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"11\">PMID: 34689620</text>\n  <path d=\"M 195 52 L 225 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"232\" y=\"24\" width=\"175\" height=\"56\" rx=\"8\" fill=\"#f0fdfa\" stroke=\"#0d9488\" stroke-width=\"1.5\"/>\n  <text x=\"319\" y=\"48\" text-anchor=\"middle\" fill=\"#115e59\" font-size=\"12\" font-weight=\"bold\">③ 脳-心臓連関・迷走神経</text>\n  <text x=\"319\" y=\"66\" text-anchor=\"middle\" fill=\"#334155\" font-size=\"10\">Verified Abstract Digest</text>\n  <path d=\"M 413 52 L 443 52\" stroke=\"#0d9488\" stroke-width=\"2\"/>\n  <rect x=\"450\" y=\"24\" width=\"126\" height=\"56\" rx=\"8\" fill=\"#1e3a8a\"/>\n  <text x=\"513\" y=\"48\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11\" font-weight=\"bold\">PDF Full-Text</text>\n  <text x=\"513\" y=\"65\" text-anchor=\"middle\" fill=\"#bfdbfe\" font-size=\"10\">Drop PDF to Decode</text>\n  <rect x=\"24\" y=\"102\" width=\"552\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/>\n  <text x=\"38\" y=\"124\" fill=\"#475569\" font-size=\"11\" font-weight=\"bold\">Verified DOI Source:</text>\n  <text x=\"38\" y=\"143\" fill=\"#2563eb\" font-size=\"11\">https://doi.org/10.1098/rsta.2020.0260</text>\n</svg>",
+        "paragraphs": [
+          {
+            "en": "The study of functional brain-heart interplay has provided meaningful insights in cardiology and neuroscience. Regarding biosignal processing, this interplay involves predominantly neural and heartbeat linear dynamics expressed via time and frequency domain-related features. However, the dynamics of central and autonomous nervous systems show nonlinear and multifractal behaviours, and the extent to which this behaviour influences brain-heart interactions is currently unknown. Here, we report a novel signal processing framework aimed at quantifying nonlinear functional brain-heart interplay in the non-Gaussian and multifractal domains that combines electroencephalography (EEG) and heart rate variability series. This framework relies on a maximal information coefficient analysis between nonlinear multiscale features derived from EEG spectra and from an inhomogeneous point-process model for heartbeat dynamics. Experimental results were gathered from 24 healthy volunteers during a resting state and a cold pressor test, revealing that synchronous changes between brain and heartbeat multifractal spectra occur at higher EEG frequency bands and through nonlinear/complex cardiovascular control. We conclude that significant bodily, sympathovagal changes such as those elicited by cold-pressure stimuli affect the functional brain-heart interplay beyond second-order statistics, thus extending it to multifractal dynamics. These results provide a platform to define novel nervous-system-targeted biomarkers. This article is part of the theme issue 'Advanced computation in cardiovascular physiology: new challenges and opportunities'.",
+            "ja": "機能的脳心臓相互作用（brain-heart interplay）の研究は、循環器学および神経科学において有意義な知見を提供してきた。生体信号処理に関して、この相互作用は主として時間および周波数領域関連の特徴量を介して表現される線形な神経および心拍ダイナミクスに関与している。しかし、中枢神経系および自律神経系のダイナミクスは非線形かつマルチフラクタルな挙動を示し、この挙動が脳心臓相互作用にどの程度影響しているかは現在のところ不明である。ここでは、脳波（EEG）と心拍変動系列を統合し、非ガウスおよびマルチフラクタル領域における非線形な機能的脳心臓相互作用を定量化することを目的とした新しい信号処理フレームワークを報告する。このフレームワークは、EEGスペクトルから導出された非線形マルチスケール特徴量と、心拍ダイナミクスに対する非均一（非定常）点過程モデルから得られた特徴量との間の最大情報係数（MIC）解析に依存している。24名の健常ボランティアから安静状態および寒冷昇圧試験（cold pressor test）中に実験結果が収集され、脳と心拍のマルチフラクタルスペクトル間の同期的な変化が、より高いEEG周波数帯域において、かつ非線形／複雑な心血管制御を通じて発生することが明らかになった。我々は、寒冷昇圧刺激によって誘発されるような重大な身体的・自律神経（交感神経・迷走神経）の変化が、2次統計量（二次モーメント）を超えて機能的脳心臓相互作用に影響を与え、マルチフラクタルダイナミクスへと拡張されると結論付ける。これらの結果は、神経系を標的とした新規バイオマーカーを定義するための基盤を提供する。"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "brain-heart interplay": {
+      "ipa": "/breɪn hɑːrt ˈɪntərˌpleɪ/",
+      "pos": "noun",
+      "ja": "脳心臓相互作用",
+      "nuance": "中枢神経系と心血管系・自律神経系との間の双方向的な機能的連関。"
+    },
+    "multifractal": {
+      "ipa": "/ˌmʌltiˈfræktəl/",
+      "pos": "adj",
+      "ja": "マルチフラクタルの",
+      "nuance": "単一のスケーリング指数ではなく、複数のスケール階層で異なるフラクタル次元を持つ性質。"
+    },
+    "inhomogeneous point-process model": {
+      "ipa": "/ˌɪnhɒmədʒiːniəs pɔɪnt ˈprɒsɛs ˈmɒdəl/",
+      "pos": "noun",
+      "ja": "非均一点過程モデル",
+      "nuance": "心拍R波の発生時刻など離散事象の発生確率が時間依存する連続時間確率過程モデル。"
+    },
+    "maximal information coefficient": {
+      "ipa": "/ˈmæksɪməl ˌɪnfərˈmeɪʃən ˌkoʊɪˈfɪʃənt/",
+      "pos": "noun",
+      "ja": "最大情報係数（MIC）",
+      "nuance": "線形・非線形を問わず変数間の強い相関・依存関係を捉える情報理論指標。"
+    },
+    "sympathovagal": {
+      "ipa": "/ˌsɪmpəθoʊˈveɪɡəl/",
+      "pos": "adj",
+      "ja": "交感神経・迷走神経（性）の",
+      "nuance": "自律神経系の両部門（交感神経と副交感/迷走神経）のバランスや活動に関連すること。"
+    }
+  }
+}
