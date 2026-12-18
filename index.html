@@ -5714,12 +5714,26 @@ ${rawPdfText.slice(0, 75000)}
               }
             }
 
-            if (locatedSections.length > 0 && locatedSections[0].startPos > 400) {
-              locatedSections.unshift({
-                title_en: 'Abstract & Introduction',
-                title_ja: '要旨・序論（導入部）',
-                startPos: 0
-              });
+            // 先頭セクションより前に "ABSTRACT" が存在すれば、自動でAbstractセクションとして追加する
+            if (locatedSections.length > 0 && locatedSections[0].startPos > 200) {
+              const beforeFirst = rawPdfText.slice(0, locatedSections[0].startPos);
+              const absMatch = beforeFirst.match(/\b(ABSTRACT|Abstract|SUMMARY|Summary)\b/);
+              if (absMatch && typeof absMatch.index === 'number') {
+                locatedSections.unshift({
+                  title_en: 'Abstract',
+                  title_ja: '要旨（Abstract）',
+                  startPos: absMatch.index
+                });
+              }
+            } else if (locatedSections.length === 0) {
+              const fallbackStart = rawPdfText.search(/\b(Abstract|Summary|Introduction)\b/i);
+              if (fallbackStart !== -1 && fallbackStart < 4000) {
+                locatedSections.push({
+                  title_en: 'Abstract & Introduction',
+                  title_ja: '要旨・序論（導入部）',
+                  startPos: fallbackStart
+                });
+              }
             }
 
             const backMatterMatch = rawPdfText.slice(cursor).match(/\b(?:Ethics\.|Data accessibility\.|Declaration of AI use\.|Authors' contributions\.|Acknowledgements\.|Author contributions\b|Competing interests\b|Additional information\b)/);
@@ -5798,14 +5812,14 @@ ${rawPdfText.slice(0, 75000)}
               const numberedLines = task.enList.map((s, i) => `[${i + 1}] ${s}`).join('\n');
 
               const jaOnlyPrompt = `
-生体医工学・神経科学の専門家として、以下の番号付き英文 [1]〜[${task.enList.length}] をすべて1文も省略せずに忠実な学術日本語へ翻訳してください。
-【重要】コスト削減のため、英語原文は絶対に出力せず、日本語訳の配列 "ja_list"（要素数 ${task.enList.length} 個、順番厳守）だけを出力してください。
+生体医工学・神経科学の専門家として、以下の番号付き英文 [1]〜[${task.enList.length}] を1文も省略・結合せずに1対1で忠実な学術日本語へ翻訳してください。
+【重要】英語原文は出力せず、必ず元の番号 "i" と日本語訳 "ja" のペアで出力してください。
 
 以下の単一JSONのみ出力:
 {
-  "ja_list": [
-    "[1]の日本語訳",
-    "[2]の日本語訳"
+  "translations": [
+    { "i": 1, "ja": "[1]の日本語訳" },
+    { "i": 2, "ja": "[2]の日本語訳" }
   ],
   "figure_refs": [
     { "label": "Fig. 1", "caption_ja": "図の簡潔な日本語説明" }
@@ -5861,11 +5875,17 @@ ${numberedLines}
             translationTasks.forEach((task, tIdx) => {
               const secObj = sectionResultMap.get(task.secId);
               const res = taskResults[tIdx] || {};
-              const jaArr = Array.isArray(res.ja_list) ? res.ja_list : [];
+              const transArr = Array.isArray(res.translations) ? res.translations : [];
+              const jaByIdx = new Map();
+              for (const item of transArr) {
+                const idx = Number(item?.i);
+                if (Number.isInteger(idx) && idx >= 1 && idx <= task.enList.length) {
+                  jaByIdx.set(idx - 1, String(item.ja || '').replace(/^\[\d+\]\s*/, '').trim());
+                }
+              }
 
               for (let i = 0; i < task.enList.length; i++) {
-                const cleanJa = String(jaArr[i] || '').replace(/^\[\d+\]\s*/, '').trim();
-                secObj.jaSentences[task.startIdx + i] = cleanJa || '（※翻訳取得漏れ）';
+                secObj.jaSentences[task.startIdx + i] = jaByIdx.get(i) || '（※翻訳取得漏れ）';
               }
               if (Array.isArray(res.figure_refs)) secObj.figRefs.push(...res.figure_refs);
               if (Array.isArray(res.takeaways)) secObj.takeaways.push(...res.takeaways);
