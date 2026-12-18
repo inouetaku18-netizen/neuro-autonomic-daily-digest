@@ -5438,7 +5438,75 @@ ${archiveSummary ? `【根拠論文】\n${archiveSummary}` : ''}
               return y <= topLimit && y >= bottomLimit;
             });
 
-            const rawJoined = bodyItems.map(item => item.str).join(' ');
+            // 2段組・1段組を自動判定し、「上部の全幅 → 左段 → 右段 → 下部の全幅」の順に厳密に並べる
+            const midX = viewport.width * 0.5;
+            const sortByReadingOrder = (arr) =>
+              arr.sort((a, b) => {
+                if (Math.abs(a.y - b.y) > 4) return b.y - a.y;
+                return a.x - b.x;
+              });
+
+            const allItems = bodyItems
+              .filter(item => (item.str || '').trim().length > 0)
+              .map(item => ({
+                str: item.str,
+                x: item.transform ? item.transform[4] : 0,
+                y: item.transform ? item.transform[5] : 0,
+                w: item.width || 0
+              }));
+
+            // 中央線をまたぐ全幅要素（タイトル・著者・所属・全幅Abstractなど）と左右要素を分類
+            const rawLeft = [];
+            const rawRight = [];
+            const rawWide = [];
+
+            for (const it of allItems) {
+              if (it.x < midX - 20 && it.x + it.w > midX + 20) {
+                rawWide.push(it);
+              } else if (it.x < midX) {
+                rawLeft.push(it);
+              } else {
+                rawRight.push(it);
+              }
+            }
+
+            // 左右それぞれに十分な要素があれば2段組ページと判定
+            const isTwoColumn = rawLeft.length > 15 && rawRight.length > 15;
+            let orderedItems;
+
+            if (!isTwoColumn) {
+              orderedItems = sortByReadingOrder(allItems);
+            } else {
+              // 2段組が始まるY座標（左右どちらにもテキストが並ぶ帯の上端）を特定
+              // 全幅要素のうち、より下に左右ペアが続くものは「上部の全幅ブロック」とみなす
+              const bandTopY = rawWide.length > 0
+                ? Math.min(...rawWide.map(w => w.y)) - 2
+                : Infinity;
+
+              const topBlock = [];
+              const leftCol = [];
+              const rightCol = [];
+
+              for (const it of allItems) {
+                // 全幅ブロックより上（同じ高さを含む）の要素は、2段組に分けず上から下・左から右に読む
+                if (it.y >= bandTopY) {
+                  topBlock.push(it);
+                } else if (it.x < midX) {
+                  leftCol.push(it);
+                } else {
+                  rightCol.push(it);
+                }
+              }
+
+              // 下部に全幅の図キャプション等が混ざるのを避けるため、
+              // まず「上部全幅 → 左段 → 右段」の順で連結
+              sortByReadingOrder(topBlock);
+              sortByReadingOrder(leftCol);
+              sortByReadingOrder(rightCol);
+              orderedItems = [...topBlock, ...leftCol, ...rightCol];
+            }
+
+            const rawJoined = orderedItems.map(it => it.str).join(' ');
             let cleanedPage = cleanExtractedPageText(rawJoined);
 
             // 1ページ目のみ：Abstract / Introduction より前にある著者名・所属・大学情報を切り落とす
