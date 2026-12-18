@@ -3083,7 +3083,11 @@
               for (const n of [...data.studyData.notes].reverse()) {
                 if (!existingIds.has(n.id)) window.englishStudyNotes.unshift(n);
               }
-              localStorage.setItem('ACADEMIC_ENGLISH_NOTES', JSON.stringify(window.englishStudyNotes));
+              try {
+                localStorage.setItem('ACADEMIC_ENGLISH_NOTES', JSON.stringify(window.englishStudyNotes));
+              } catch (e) {
+                console.warn('ACADEMIC_ENGLISH_NOTES save skipped (quota exceeded):', e);
+              }
               updateNoteCountBadge();
             }
             if (Array.isArray(data.studyData.wordbook) && typeof wordbook !== 'undefined' && Array.isArray(wordbook)) {
@@ -3096,7 +3100,11 @@
             }
             if (data.studyData.grammarCache && typeof data.studyData.grammarCache === 'object') {
               window.sentenceGrammarCache = { ...data.studyData.grammarCache, ...(window.sentenceGrammarCache || {}) };
-              localStorage.setItem('SENTENCE_GRAMMAR_CACHE', JSON.stringify(window.sentenceGrammarCache));
+              try {
+                localStorage.setItem('SENTENCE_GRAMMAR_CACHE', JSON.stringify(window.sentenceGrammarCache));
+              } catch (e) {
+                console.warn('SENTENCE_GRAMMAR_CACHE save skipped (quota exceeded):', e);
+              }
             }
           }
 
@@ -4294,26 +4302,23 @@ ${savedNotes ? `【好み表現】\n${savedNotes}` : ''}
       }
 
       function persistCustomImportedPapers() {
-        const customList = items.filter(i => i && i.isCustomPdf);
+        const customList = items.filter(i => i && i.isCustomPdf).map(paper => {
+          const stripSecs = (secs) => (secs || []).map(sec => ({
+            ...sec,
+            figures: (sec.figures || []).map(f => ({ ...f, imageUrl: '' }))
+          }));
+          return {
+            ...paper,
+            full_text: paper.full_text
+              ? { ...paper.full_text, sections: stripSecs(paper.full_text.sections) }
+              : paper.full_text,
+            sections: Array.isArray(paper.sections) ? stripSecs(paper.sections) : paper.sections
+          };
+        });
         try {
           localStorage.setItem('CUSTOM_IMPORTED_PAPERS', JSON.stringify(customList));
         } catch (e) {
-          const liteList = customList.map(paper => ({
-            ...paper,
-            full_text: {
-              sections: (paper.full_text?.sections || paper.sections || []).map(sec => ({
-                ...sec,
-                figures: (sec.figures || []).map(f => ({ ...f, imageUrl: '' }))
-              }))
-            },
-            sections: (paper.sections || []).map(sec => ({
-              ...sec,
-              figures: (sec.figures || []).map(f => ({ ...f, imageUrl: '' }))
-            }))
-          }));
-          try {
-            localStorage.setItem('CUSTOM_IMPORTED_PAPERS', JSON.stringify(liteList));
-          } catch (_) {}
+          console.warn('CUSTOM_IMPORTED_PAPERS save skipped (quota exceeded):', e);
         }
       }
 
